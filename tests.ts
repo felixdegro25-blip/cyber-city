@@ -117,9 +117,14 @@ const rb = returnToBase(vb, "v2", "2026-12-08T18:03:00.000Z");
 if (rb.visas[0].status !== "RETURNED") fail("return to base");
 if (!rb.events.some((e) => e.kind === "RETURN" && e.to === "vance-01")) fail("return event to Lead");
 
-// Recall path
-const rc = recall(vb, "v2", "military", "threat", "2026-12-08T18:02:00.000Z");
+// Recall path on a fresh ACTIVE visa
+let vr: WwwVisa[] = requestClearance([], { id: "v8", agent: "cipher-03", type: "WEB_RECON", destination: "threat feed", ttlSeconds: 600 }, T0).visas;
+vr = governanceApprove(vr, "v8", T0).visas;
+vr = militaryAudit(vr, "v8", true, T0).visas;
+vr = crossBorder(vr, "v8", T0).visas;
+const rc = recall(vr, "v8", "military", "threat", "2026-12-08T18:02:00.000Z");
 if (rc.visas[0].status !== "RECALLED") fail("recall");
+if (!rc.events.some((e) => e.kind === "RECALL")) fail("recall event");
 
 // Denial by Military at audit
 let vd: WwwVisa[] = requestClearance([], { id: "v3", agent: "kora-02", type: "WEB_RECON", destination: "x", ttlSeconds: 300 }, T0).visas;
