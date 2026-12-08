@@ -1,1 +1,308 @@
-<!-- see local file /workspace/user/cyber-city/index.html -->
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Cyber-City Tactical HUD - Squad 01</title>
+<style>
+  :root { --red:#FF0000; --blue:#0000FF; --cyan:#00E5FF; }
+  * { box-sizing: border-box; }
+  html, body { margin:0; min-height:100%; background:#000; color:#fff; font-family: ui-monospace, Menlo, Consolas, monospace; }
+  .hud { display:grid; grid-template-columns: 1fr 340px; gap:12px; padding:12px; }
+  .panel { border:1px solid var(--blue); background:#000; padding:10px; overflow:auto; min-width:0; }
+  h1 { font-size:14px; letter-spacing:.2em; color:var(--cyan); margin:0 0 8px; }
+  .toolbar { display:flex; gap:6px; margin-bottom:8px; flex-wrap:wrap; }
+  button, select { background:#000; color:var(--cyan); border:1px solid var(--blue); padding:4px 8px; font:inherit; cursor:pointer; }
+  button:hover, select:hover { border-color:var(--red); color:var(--red); }
+  .map-wrap { overflow:hidden; }
+  .grid { display:grid; grid-template-columns: repeat(16, 1fr); grid-template-rows: repeat(8, 1fr); gap:2px; aspect-ratio: 2 / 1; width:100%; transition: transform .2s; transform-origin: center; }
+  .cell { border:1px solid #111; }
+  .district { border:1px solid var(--blue); display:flex; flex-direction:column; justify-content:center; align-items:center; font-size:11px; color:#fff; box-shadow: inset 0 0 0 1px var(--red); cursor:pointer; text-align:center; padding:4px; }
+  .district.selected { background:#0a0a1a; box-shadow: inset 0 0 0 2px var(--red); }
+  .district .label { color:var(--cyan); font-weight:bold; }
+  .district .base { width:8px; height:8px; background:var(--red); border-radius:50%; margin-top:4px; }
+  .unassigned { border:1px dashed #333; color:#444; cursor:default; }
+  .pol { opacity:.35; filter:grayscale(1); border-color:#333; box-shadow:none; }
+  .agent { border:1px solid var(--blue); padding:6px; margin-bottom:6px; }
+  .agent .id { color:var(--cyan); font-weight:bold; }
+  .agent .role { color:#aaa; font-size:11px; }
+  .active { color:var(--blue); font-size:11px; }
+  .task { border-left:3px solid var(--blue); padding:4px 6px; margin-bottom:4px; font-size:12px; }
+  .task.issue { border-color:var(--red); }
+  .states { font-size:11px; color:#888; margin-top:4px; line-height:1.5; }
+  .muted { color:#666; font-size:11px; }
+  .terminal { height:320px; overflow:auto; border:1px solid #111; padding:6px; font-size:12px; line-height:1.5; }
+  .entry { margin-bottom:6px; }
+  .ts { color:#666; }
+  .badge { display:inline-block; font-size:10px; padding:1px 5px; border:1px solid; margin-right:4px; }
+  .badge.issue { color:var(--red); border-color:var(--red); }
+  .badge.review { color:var(--blue); border-color:var(--blue); }
+  .badge.info { color:var(--cyan); border-color:var(--cyan); }
+  .controls { display:flex; gap:6px; align-items:center; margin-bottom:6px; flex-wrap:wrap; }
+  .live { color:var(--red); font-size:11px; }
+  .gate { border:1px solid var(--blue); padding:8px; margin-bottom:8px; }
+  .gate.open { border-color:var(--red); box-shadow: inset 0 0 0 1px var(--red); }
+  .gate .state { font-weight:bold; }
+  .gate.secured .state { color:var(--blue); }
+  .gate.open .state { color:var(--red); }
+  .visa { border-left:3px solid var(--blue); padding:4px 6px; margin-bottom:6px; font-size:12px; }
+  .visa.expired { border-color:#333; color:#666; }
+  .visa.active { border-color:var(--red); }
+  .visa .timer { color:var(--cyan); font-weight:bold; }
+  .visa.expired .timer { color:#666; }
+  @media (max-width: 900px) { .hud { grid-template-columns: 1fr; } }
+</style>
+</head>
+<body>
+<div class="hud">
+  <section class="panel">
+    <h1>CYBER-CITY // TACTICAL HUD</h1>
+    <div class="toolbar">
+      <button id="view-top">TOP-DOWN</button>
+      <button id="view-iso">ISOMETRIC</button>
+      <button id="zoom-in">ZOOM +</button>
+      <button id="zoom-out">ZOOM -</button>
+      <button id="reset">RESET</button>
+    </div>
+    <div class="map-wrap"><div id="map" class="grid"></div></div>
+    <p class="muted">Grid 16 x 8. Click a district for telemetry.</p>
+    <h1 style="margin-top:12px">COMMS // ACTIVITY TERMINAL</h1>
+    <div class="controls">
+      <label class="muted" for="filter">FILTER</label>
+      <select id="filter"></select>
+      <span class="live" id="live">LIVE</span>
+    </div>
+    <div id="terminal" class="terminal"></div>
+  </section>
+
+  <aside class="panel">
+    <h1>WWW EXIT GATE</h1>
+    <div id="gate" class="gate secured">
+      <div class="muted">GATE STATUS</div>
+      <div class="state" id="gate-state">SECURED</div>
+      <div class="muted">Double clearance: Governance (District 1) and Military (District 7)</div>
+    </div>
+    <div id="visas"></div>
+
+    <h1 style="margin-top:12px">SQUAD 01 // TEAM ALPHA</h1>
+    <div id="squad"></div>
+    <h1 style="margin-top:12px">TASK STATE</h1>
+    <div class="states">QUEUED -> ASSIGNED -> IN_REVIEW -> DONE<br/>IN_REVIEW -> ISSUE_OPEN -> FIXED -> IN_REVIEW</div>
+    <div id="tasks" style="margin-top:8px"></div>
+    <h1 style="margin-top:12px">DISTRICT TELEMETRY</h1>
+    <div id="telemetry" class="muted">Select a district.</div>
+  </aside>
+</div>
+
+<script>
+const DISTRICTS = [
+  { id: "governance", name: "Governance", col: 0, row: 0, desc: "chambers, archive", population: 120, capacity: 200, resources: 80, stability: 92 },
+  { id: "hospital", name: "Hospital", col: 4, row: 0, desc: "wards, operating rooms", population: 340, capacity: 400, resources: 65, stability: 84 },
+  { id: "open-sandbox", name: "Open Sandbox", col: 8, row: 0, desc: "open zone", population: 210, capacity: 300, resources: 58, stability: 77 },
+  { id: "closed-sandbox", name: "Closed Sandbox", col: 12, row: 0, desc: "sealed zone, barrier", population: 60, capacity: 120, resources: 40, stability: 71 },
+  { id: "factory", name: "Factory", col: 0, row: 4, desc: "assembly lines, warehouse", population: 180, capacity: 260, resources: 95, stability: 88 },
+  { id: "pol", name: "POL", col: 4, row: 4, desc: "stealth shadow facility", population: 25, capacity: 40, resources: 70, stability: 60, hidden: true },
+  { id: "military", name: "Military", col: 8, row: 4, desc: "barracks, command center", population: 290, capacity: 320, resources: 88, stability: 90 },
+  { id: "unassigned", name: "UNASSIGNED", col: 12, row: 4, desc: "unassigned block", unassigned: true },
+];
+
+const AGENTS = [
+  { id: "vance-01", name: "Vance-01", role: "Lead Architect / Supervisor" },
+  { id: "kora-02", name: "Kora-02", role: "Visitor / Code Reviewer" },
+  { id: "cipher-03", name: "Cipher-03", role: "Problemer / Bugfixer" },
+  { id: "torin-04", name: "Torin-04", role: "Dev 1 / Feature Builder" },
+  { id: "nyx-05", name: "Nyx-05", role: "Dev 2 / Feature Builder" },
+];
+
+const TASKS = [
+  { id: "t1", title: "Schema and state", status: "DONE", developer: "torin-04", reviewer: null, fixer: null, qualityScore: 90 },
+  { id: "t2", title: "District rules", status: "IN_REVIEW", developer: "nyx-05", reviewer: "kora-02", fixer: null, qualityScore: null },
+  { id: "t3", title: "Telemetry bridge", status: "ISSUE_OPEN", developer: "torin-04", reviewer: null, fixer: "cipher-03", qualityScore: null },
+  { id: "t4", title: "Hierarchy tree", status: "QUEUED", developer: null, reviewer: null, fixer: null, qualityScore: null },
+];
+
+// WWW visas. status: REQUESTED, GOV_CLEARED, GRANTED, ACTIVE, RETURNED, RECALLED, EXPIRED, DENIED.
+// expiresAt is set when the agent crosses (ACTIVE). Countdown runs against the browser clock.
+// Sample data for layout only; replace with real visa state when wired to the supervisor.
+const SAMPLE_NOW = Date.now();
+const VISAS = [
+  { id: "v-nyx-01", agent: "nyx-05", type: "API_BRIDGE", destination: "Raspberry Pi node (station: Torin-04)", status: "ACTIVE", expiresAt: new Date(SAMPLE_NOW + 17 * 60 * 1000).toISOString() },
+  { id: "v-kora-02", agent: "kora-02", type: "WEB_RECON", destination: "open web: docs review", status: "REQUESTED", expiresAt: null },
+];
+
+// Comms feed. Badges: issue (red) for BUG, RECALL, EXPIRY; review (blue) for REVIEW, FIX, CLEARANCE; info (cyan) otherwise.
+const COMMS = [
+  { ts: "2026-12-08T17:10:00Z", from: "vance-01", to: "torin-04", kind: "ASSIGN", task: "t1", msg: "Task t1 assigned: schema and state." },
+  { ts: "2026-12-08T17:42:00Z", from: "torin-04", to: "vance-01", kind: "STATUS", task: "t1", msg: "t1 complete, ready for review." },
+  { ts: "2026-12-08T17:55:00Z", from: "kora-02", to: "vance-01", kind: "REVIEW", task: "t1", msg: "t1 approved, quality 90." },
+  { ts: "2026-12-08T18:02:00Z", from: "vance-01", to: "nyx-05", kind: "ASSIGN", task: "t2", msg: "Task t2 assigned: district rules." },
+  { ts: "2026-12-08T18:20:00Z", from: "kora-02", to: "torin-04", kind: "BUG", task: "t3", msg: "Telemetry bridge: null district id crash. Issue opened." },
+  { ts: "2026-12-08T18:24:00Z", from: "cipher-03", to: "kora-02", kind: "FIX", task: "t3", msg: "Fix pushed for t3, requesting re-inspection." },
+  { ts: "2026-12-08T18:30:00Z", from: "nyx-05", to: "governance", kind: "CLEARANCE", task: null, msg: "Visa v-nyx-01 requested: API bridge to Raspberry Pi node, station Torin-04." },
+  { ts: "2026-12-08T18:31:00Z", from: "governance", to: "military", kind: "CLEARANCE", task: null, msg: "Governance cleared v-nyx-01; sent to Military audit." },
+  { ts: "2026-12-08T18:33:00Z", from: "military", to: "nyx-05", kind: "CLEARANCE", task: null, msg: "Military audit passed: v-nyx-01 GRANTED." },
+  { ts: "2026-12-08T18:34:00Z", from: "nyx-05", to: "system", kind: "BORDER", task: null, msg: "Nyx-05 crossed the gate to the Raspberry Pi node. TTL started." },
+];
+
+const mapEl = document.getElementById("map");
+const telemetryEl = document.getElementById("telemetry");
+const squadEl = document.getElementById("squad");
+const tasksEl = document.getElementById("tasks");
+const termEl = document.getElementById("terminal");
+const filterEl = document.getElementById("filter");
+const visasEl = document.getElementById("visas");
+const gateEl = document.getElementById("gate");
+const gateStateEl = document.getElementById("gate-state");
+const nameOf = id => {
+  if (id === "system") return "system";
+  if (id === "governance") return "Governance (D1)";
+  if (id === "military") return "Military (D7)";
+  const a = AGENTS.find(x => x.id === id); return a ? a.name : id;
+};
+
+const occupied = {};
+DISTRICTS.forEach(d => { for (let r = 0; r < 4; r++) for (let c = 0; c < 4; c++) occupied[(d.row + r) + "," + (d.col + c)] = d.id; });
+
+function renderMap() {
+  mapEl.innerHTML = "";
+  for (let row = 0; row < 8; row++) {
+    for (let col = 0; col < 16; col++) {
+      const id = occupied[row + "," + col];
+      if (!id) { const c = document.createElement("div"); c.className = "cell"; mapEl.appendChild(c); continue; }
+      const d = DISTRICTS.find(x => x.id === id);
+      if (d.col !== col || d.row !== row) continue;
+      const div = document.createElement("div");
+      div.style.gridColumn = (d.col + 1) + " / span 4";
+      div.style.gridRow = (d.row + 1) + " / span 4";
+      div.className = "district" + (d.hidden ? " pol" : "") + (d.unassigned ? " unassigned" : "");
+      div.dataset.id = d.id;
+      div.innerHTML = '<div class="label">' + d.name + '</div><div class="muted">' + d.desc + '</div>' + (d.unassigned ? "" : '<div class="base"></div>');
+      if (!d.unassigned) div.onclick = () => selectDistrict(d.id);
+      mapEl.appendChild(div);
+    }
+  }
+}
+
+function selectDistrict(id) {
+  const d = DISTRICTS.find(x => x.id === id);
+  document.querySelectorAll(".district").forEach(el => el.classList.toggle("selected", el.dataset.id === id));
+  telemetryEl.innerHTML =
+    "<div class='label' style='color:#00E5FF'>" + d.name + "</div>" +
+    "<div>population: " + d.population + " / " + d.capacity + "</div>" +
+    "<div>resources: " + d.resources + "%</div>" +
+    "<div>stability: " + d.stability + "%</div>";
+}
+
+function renderSquad() {
+  squadEl.innerHTML = AGENTS.map(a =>
+    "<div class='agent'><div class='id'>" + a.name + "</div>" +
+    "<div class='role'>" + a.role + "</div>" +
+    "<div class='active'>status: ACTIVE</div></div>"
+  ).join("");
+}
+
+function renderTasks() {
+  tasksEl.innerHTML = TASKS.map(t =>
+    "<div class='task" + (t.status === "ISSUE_OPEN" ? " issue" : "") + "'>" +
+    "<div>" + t.id + " " + t.title + "</div>" +
+    "<div class='muted'>" + t.status +
+    (t.developer ? " | dev: " + nameOf(t.developer) : "") +
+    (t.reviewer ? " | review: " + nameOf(t.reviewer) : "") +
+    (t.fixer ? " | fix: " + nameOf(t.fixer) : "") +
+    (t.qualityScore !== null ? " | quality: " + t.qualityScore : "") + "</div></div>"
+  ).join("");
+}
+
+function gateOpen() { return VISAS.some(v => v.status === "GRANTED" || v.status === "ACTIVE"); }
+
+function renderGate() {
+  const open = gateOpen();
+  gateEl.className = "gate " + (open ? "open" : "secured");
+  gateStateEl.textContent = open ? "OPEN" : "SECURED";
+}
+
+function fmtRemaining(ms) {
+  if (ms <= 0) return "00:00";
+  const s = Math.floor(ms / 1000);
+  const m = Math.floor(s / 60), r = s % 60;
+  return String(m).padStart(2, "0") + ":" + String(r).padStart(2, "0");
+}
+
+function clearanceLabel(v) {
+  if (v.status === "ACTIVE") return "GRANTED, CROSSED";
+  if (v.status === "GRANTED") return "GRANTED, awaiting crossing";
+  if (v.status === "GOV_CLEARED") return "Gov cleared, Military audit pending";
+  if (v.status === "REQUESTED") return "Governance review pending";
+  return v.status;
+}
+
+function renderVisas() {
+  visasEl.innerHTML = VISAS.map(v => {
+    const cls = v.status === "ACTIVE" ? "active" : (["EXPIRED", "RETURNED", "RECALLED", "DENIED"].includes(v.status) ? "expired" : "");
+    const timer = v.expiresAt ? "<span class='timer' data-exp='" + v.expiresAt + "'>--:--</span>" : "<span class='muted'>not crossed</span>";
+    return "<div class='visa " + cls + "'>" +
+      "<div>" + nameOf(v.agent) + " // " + v.type + "</div>" +
+      "<div class='muted'>" + v.destination + "</div>" +
+      "<div>clearance: " + clearanceLabel(v) + "</div>" +
+      "<div>TTL remaining: " + timer + "</div>" +
+      "</div>";
+  }).join("") || "<div class='muted'>No visas on record.</div>";
+}
+
+function tickVisas() {
+  const now = Date.now();
+  let changed = false;
+  VISAS.forEach(v => {
+    if (v.status === "ACTIVE" && v.expiresAt && Date.parse(v.expiresAt) <= now) { v.status = "EXPIRED"; changed = true; }
+  });
+  document.querySelectorAll(".visa .timer[data-exp]").forEach(el => {
+    el.textContent = fmtRemaining(Date.parse(el.dataset.exp) - now);
+  });
+  if (changed) { renderVisas(); renderGate(); }
+}
+
+function badgeFor(kind) {
+  if (kind === "BUG" || kind === "RECALL" || kind === "EXPIRY") return "<span class='badge issue'>" + kind + "</span>";
+  if (kind === "REVIEW" || kind === "FIX" || kind === "CLEARANCE") return "<span class='badge review'>" + kind + "</span>";
+  return "<span class='badge info'>" + kind + "</span>";
+}
+
+function renderFilter() {
+  filterEl.innerHTML = "<option value=''>ALL AGENTS</option>" +
+    AGENTS.map(a => "<option value='" + a.id + "'>" + a.name + "</option>").join("");
+}
+
+function renderTerminal() {
+  const f = filterEl.value;
+  const rows = COMMS.filter(e => !f || e.from === f || e.to === f);
+  termEl.innerHTML = rows.map(e =>
+    "<div class='entry'><span class='ts'>" + e.ts + "</span> " + badgeFor(e.kind) +
+    "<b>" + nameOf(e.from) + "</b> -> <b>" + nameOf(e.to) + "</b>" +
+    (e.task ? " [" + e.task + "]" : "") + "<br/>" + e.msg + "</div>"
+  ).join("") || "<div class='muted'>No messages for this filter.</div>";
+  termEl.scrollTop = termEl.scrollHeight;
+}
+filterEl.onchange = renderTerminal;
+
+let scale = 1;
+function applyTransform(iso) {
+  mapEl.style.transform = (iso ? "rotateX(55deg) rotateZ(-45deg) " : "") + "scale(" + scale + ")";
+}
+document.getElementById("view-top").onclick = () => applyTransform(false);
+document.getElementById("view-iso").onclick = () => applyTransform(true);
+document.getElementById("zoom-in").onclick = () => { scale = Math.min(2, scale + 0.1); applyTransform(false); };
+document.getElementById("zoom-out").onclick = () => { scale = Math.max(0.5, scale - 0.1); applyTransform(false); };
+document.getElementById("reset").onclick = () => { scale = 1; applyTransform(false); };
+
+renderMap();
+renderSquad();
+renderTasks();
+renderGate();
+renderVisas();
+renderFilter();
+renderTerminal();
+tickVisas();
+setInterval(tickVisas, 1000);
+</script>
+</body>
+</html>
