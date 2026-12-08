@@ -1,7 +1,8 @@
-// Squad 01 / Team Alpha supervisor: decision engine, task delegation, comms logging, and WWW exit gate.
-// Pure functions. The caller applies decisions and appends comms events. No I/O, no agent activation here.
+// Squad 01 / Team Alpha supervisor: decision engine, task delegation, comms logging, WWW exit gate, and simulation tick.
+// Pure functions. No I/O, no timers. The HUD in index.html is a vanilla JS port of this file (same logic, same names);
+// tests.ts runs the parity checks against this module.
 //
-// Agents (Felix, confirmed):
+// Agents:
 //   Vance-01  LEAD        Lead Architect / Supervisor. Allocates tasks, supervises. Gets no build work.
 //   Kora-02   VISITOR     Visitor / Code Reviewer. Inspects code, reports issues to Vance-01.
 //   Cipher-03 PROBLEMER   Problemer / Bugfixer. Fixes reported bugs and blockers.
@@ -51,6 +52,8 @@ export interface Task {
   reviewer: string | null;
   fixer: string | null;
   qualityScore: number | null; // 0..100, set by the Visitor's review
+  progress?: number;           // ticks of work done in the current phase (simulation only)
+  fixes?: number;              // completed fix cycles (simulation only)
 }
 
 export interface SupervisorConfig {
@@ -85,6 +88,9 @@ export const DEFAULT_CONFIG: SupervisorConfig = {
   activeAgents: ["vance-01", "kora-02", "cipher-03", "torin-04", "nyx-05"],
   minQualityScore: 70,
 };
+
+// Simulation: ticks needed for one phase of work (develop, fix, or review).
+export const WORK_TICKS = 2;
 
 export function isReady(task: Task, tasks: Task[]): boolean {
   if (task.status !== "QUEUED") return false;
@@ -127,7 +133,7 @@ export function superviseOnce(tasks: Task[], cfg: SupervisorConfig = DEFAULT_CON
 
   // 2. Open issues go to Cipher-03 first.
   for (const t of tasks) {
-    if (t.status === "ISSUE_OPEN" && free(PROBLEMER)) {
+    if (t.status === "ISSUE_OPEN" && !t.fixer && free(PROBLEMER)) {
       out.push({ kind: "ASSIGN_FIX", taskId: t.id, agent: PROBLEMER, reason: "open issue" });
       busy.add(PROBLEMER);
     }
@@ -135,7 +141,7 @@ export function superviseOnce(tasks: Task[], cfg: SupervisorConfig = DEFAULT_CON
 
   // 3. Work awaiting inspection (new or re-fixed) goes to Kora-02.
   for (const t of tasks) {
-    if ((t.status === "IN_REVIEW" || t.status === "FIXED") && free(VISITOR)) {
+    if ((t.status === "IN_REVIEW" || t.status === "FIXED") && !t.reviewer && free(VISITOR)) {
       out.push({ kind: "REVIEW", taskId: t.id, agent: VISITOR, reason: t.status === "FIXED" ? "fix ready for re-inspection" : "awaiting inspection" });
       busy.add(VISITOR);
     }
@@ -161,19 +167,21 @@ export function applyDecision(tasks: Task[], d: Decision): Task[] {
     if (t.id !== d.taskId) return t;
     if (d.kind === "ASSIGN") {
       if (!canTransition(t.status, "ASSIGNED")) throw new Error("illegal " + t.status + " -> ASSIGNED");
-      return { ...t, status: "ASSIGNED", developer: d.agent! };
+      return { ...t, status: "ASSIGNED", developer: d.agent!, progress: 0 };
     }
     if (d.kind === "REVIEW") {
-      if (!canTransition(t.status, "IN_REVIEW")) throw new Error("illegal " + t.status + " -> IN_REVIEW");
-      return { ...t, status: "IN_REVIEW", reviewer: d.agent! };
+      // IN_REVIEW with no reviewer yet is the state after dev work completes: this only attaches the reviewer.
+      const attach = t.status === "IN_REVIEW" && !t.reviewer;
+      if (!attach && !canTransition(t.status, "IN_REVIEW")) throw new Error("illegal " + t.status + " -> IN_REVIEW");
+      return { ...t, status: "IN_REVIEW", reviewer: d.agent!, progress: 0 };
     }
     if (d.kind === "ASSIGN_FIX") {
-      if (!canTransition(t.status, "FIXED")) throw new Error("illegal " + t.status + " -> FIXED");
-      return { ...t, fixer: d.agent! };
+      if (t.status !== "ISSUE_OPEN") throw new Error("fix needs ISSUE_OPEN, got " + t.status);
+      return { ...t, fixer: d.agent!, progress: 0 };
     }
     if (d.kind === "REOPEN") {
       if (!canTransition(t.status, "ISSUE_OPEN")) throw new Error("illegal " + t.status + " -> ISSUE_OPEN");
-      return { ...t, status: "ISSUE_OPEN", fixer: null, reviewer: null };
+      return { ...t, status: "ISSUE_OPEN", fixer: null, reviewer: null, progress: 0 };
     }
     return t;
   });
@@ -222,9 +230,7 @@ export function filterComms(log: CommsEvent[], agent: string): CommsEvent[] {
 // The TTL countdown starts at the border crossing (ACTIVE).
 //
 // Clearance types:
-//   API_BRIDGE: exit to a connected external node (e.g. Raspberry Pi, PC via API key).
-//               Rule: an agent must always be stationed at the node. The request must name a
-//               different known agent as the station, and the crossing is refused without one.
+//   API_BRIDGE: exit to a connected external node. An agent must always be stationed at the node.
 //   WEB_RECON:  time-limited mission into the open web.
 //
 // TTL limits are defaults chosen for this build, not values from Felix. Change them in TTL_LIMITS.
@@ -437,4 +443,119 @@ export function activeSessions(visas: WwwVisa[], nowIso: string): ActiveSession[
 // Gate status for the HUD. OPEN when a visa is GRANTED or ACTIVE, otherwise SECURED.
 export function gateStatus(visas: WwwVisa[]): "SECURED" | "OPEN" {
   return visas.some((v) => v.status === "GRANTED" || v.status === "ACTIVE") ? "OPEN" : "SECURED";
+}
+
+// ---- Simulation: state, seed, and the tick that advances everything ----
+
+export interface SimState {
+  tick: number;
+  tasks: Task[];
+  visas: WwwVisa[];
+  comms: CommsEvent[];
+}
+
+export function createSimState(tasks: Task[], visas: WwwVisa[], comms: CommsEvent[] = []): SimState {
+  return { tick: 0, tasks, visas, comms };
+}
+
+// Deterministic quality for a review: base from the task id, raised by each completed fix cycle.
+export function reviewScore(t: Task): number {
+  let h = 0;
+  for (let i = 0; i < t.id.length; i++) h = (h * 31 + t.id.charCodeAt(i)) % 1000;
+  return 60 + (h % 20) + 15 * (t.fixes || 0);
+}
+
+// Work progression for one tick. Each active phase counts WORK_TICKS ticks, then moves forward.
+function progressWork(tasks: Task[], nowIso: string, tickId: string, minQ: number): { tasks: Task[]; events: CommsEvent[] } {
+  const events: CommsEvent[] = [];
+  const next = tasks.map((t, idx) => {
+    const ev = (kind: CommsKind, from: string, to: string, msg: string): void => {
+      events.push({ id: tickId + "-w" + idx, ts: nowIso, from, to, kind, taskId: t.id, message: msg });
+    };
+    if (t.status === "ASSIGNED" && t.developer) {
+      const p = (t.progress || 0) + 1;
+      if (p < WORK_TICKS) return { ...t, progress: p };
+      ev("STATUS", t.developer, LEAD, t.id + " complete, ready for review.");
+      return { ...t, status: "IN_REVIEW" as TaskStatus, progress: 0, reviewer: null };
+    }
+    if (t.status === "ISSUE_OPEN" && t.fixer) {
+      const p = (t.progress || 0) + 1;
+      if (p < WORK_TICKS) return { ...t, progress: p };
+      ev("FIX", t.fixer, VISITOR, "Fix pushed for " + t.id + ", requesting re-inspection.");
+      return { ...t, status: "FIXED" as TaskStatus, progress: 0, fixes: (t.fixes || 0) + 1 };
+    }
+    if (t.status === "IN_REVIEW" && t.reviewer) {
+      const p = (t.progress || 0) + 1;
+      if (p < WORK_TICKS) return { ...t, progress: p };
+      const score = reviewScore(t);
+      if (score >= minQ) {
+        ev("REVIEW", t.reviewer, LEAD, t.id + " approved, quality " + score + ".");
+        return { ...t, status: "DONE" as TaskStatus, qualityScore: score, progress: 0 };
+      }
+      ev("BUG", t.reviewer, LEAD, t.id + " inspection found issues, quality " + score + ". Issue opened.");
+      return { ...t, status: "ISSUE_OPEN" as TaskStatus, qualityScore: score, progress: 0, reviewer: null, fixer: null };
+    }
+    return t;
+  });
+  return { tasks: next, events };
+}
+
+// Advance the simulation by one step at time nowIso. Pure: returns a new state.
+//   1. sweep visas whose TTL has ended
+//   2. progress active work by one tick (completions and reviews)
+//   3. run one supervisory pass and apply its decisions
+//   4. log all comms. A repeated system idle report is not logged twice in a row.
+export function simTick(s: SimState, nowIso: string, cfg: SupervisorConfig = DEFAULT_CONFIG, cap = 200): SimState {
+  const tickId = "tick" + (s.tick + 1);
+  const swept = sweepVisas(s.visas, nowIso);
+  const worked = progressWork(s.tasks, nowIso, tickId, cfg.minQualityScore);
+  let tasks = worked.tasks;
+  const decisions = superviseOnce(tasks, cfg);
+  for (const d of decisions) {
+    if (d.kind === "HOLD" || d.kind === "IDLE_REPORT") continue;
+    tasks = applyDecision(tasks, d);
+  }
+  let events = decisionsToComms(decisions, nowIso, tickId);
+  const lastSystem = [...s.comms].reverse().find((e) => e.from === "system");
+  events = events.filter((e) => !(e.from === "system" && lastSystem && lastSystem.message === e.message));
+  return {
+    tick: s.tick + 1,
+    tasks,
+    visas: swept.visas,
+    comms: appendComms(s.comms, swept.events.concat(worked.events, events), cap),
+  };
+}
+
+// Sample starting state for the HUD (same data the HUD showed before wiring). Times are relative to nowIso.
+export function seedState(nowIso: string): SimState {
+  const now = Date.parse(nowIso);
+  const at = (minutesFromNow: number) => new Date(now + minutesFromNow * 60000).toISOString();
+  const tasks: Task[] = [
+    { id: "t1", title: "Schema and state", dependsOn: [], status: "DONE", developer: "torin-04", reviewer: "kora-02", fixer: null, qualityScore: 90, progress: 0, fixes: 0 },
+    { id: "t2", title: "District rules", dependsOn: ["t1"], status: "IN_REVIEW", developer: "nyx-05", reviewer: "kora-02", fixer: null, qualityScore: null, progress: 0, fixes: 0 },
+    { id: "t3", title: "Telemetry bridge", dependsOn: [], status: "ISSUE_OPEN", developer: "torin-04", reviewer: null, fixer: "cipher-03", qualityScore: null, progress: 0, fixes: 0 },
+    { id: "t4", title: "Hierarchy tree", dependsOn: ["t2"], status: "QUEUED", developer: null, reviewer: null, fixer: null, qualityScore: null, progress: 0, fixes: 0 },
+  ];
+  const visas: WwwVisa[] = [
+    { id: "v-nyx-01", agent: "nyx-05", type: "API_BRIDGE", destination: "Raspberry Pi node (station: Torin-04)", status: "ACTIVE", ttlSeconds: 1200,
+      requestedAt: at(-6), govApprovedAt: at(-5), militaryAuditAt: at(-4), crossedAt: at(-3), expiresAt: at(17), returnedAt: null, nodeStation: "torin-04", reason: null },
+    { id: "v-kora-02", agent: "kora-02", type: "WEB_RECON", destination: "open web: docs review", status: "REQUESTED", ttlSeconds: 600,
+      requestedAt: at(-1), govApprovedAt: null, militaryAuditAt: null, crossedAt: null, expiresAt: null, returnedAt: null, nodeStation: null, reason: null },
+  ];
+  const seedComms: [string, string, CommsKind, string | null, string][] = [
+    ["vance-01", "torin-04", "ASSIGN", "t1", "Task t1 assigned: schema and state."],
+    ["torin-04", "vance-01", "STATUS", "t1", "t1 complete, ready for review."],
+    ["kora-02", "vance-01", "REVIEW", "t1", "t1 approved, quality 90."],
+    ["vance-01", "nyx-05", "ASSIGN", "t2", "Task t2 assigned: district rules."],
+    ["kora-02", "torin-04", "BUG", "t3", "Telemetry bridge: null district id crash. Issue opened."],
+    ["cipher-03", "kora-02", "FIX", "t3", "Fix pushed for t3, requesting re-inspection."],
+    ["nyx-05", "governance", "CLEARANCE", null, "Visa v-nyx-01 requested: API bridge to Raspberry Pi node, station Torin-04."],
+    ["governance", "military", "CLEARANCE", null, "Governance cleared v-nyx-01; sent to Military audit."],
+    ["military", "nyx-05", "CLEARANCE", null, "Military audit passed: v-nyx-01 GRANTED."],
+    ["nyx-05", "system", "BORDER", null, "Nyx-05 crossed the gate to the Raspberry Pi node. TTL started."],
+  ];
+  const comms: CommsEvent[] = seedComms.map((c, i) => ({
+    id: "seed-" + i, ts: at(-(seedComms.length - i) * 5), from: c[0], to: c[1], kind: c[2], taskId: c[3], message: c[4],
+  }));
+  return createSimState(tasks, visas, comms);
 }
