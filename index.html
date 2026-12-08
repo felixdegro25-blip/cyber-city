@@ -3,36 +3,44 @@
 <head>
 <meta charset="utf-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1" />
-<title>Cyber-City Tactical HUD - Team Alpha</title>
+<title>Cyber-City Tactical HUD - Squad 01</title>
 <style>
-  :root { --red:#FF0000; --blue:#0000FF; --cyan:#00E5FF; --dim:#1a1a1a; }
+  :root { --red:#FF0000; --blue:#0000FF; --cyan:#00E5FF; }
   * { box-sizing: border-box; }
-  html, body { margin:0; height:100%; background:#000; color:#fff; font-family: ui-monospace, Menlo, Consolas, monospace; }
-  .hud { display:grid; grid-template-columns: 1fr 320px; gap:12px; height:100%; padding:12px; }
-  .panel { border:1px solid var(--blue); background:#000; padding:10px; overflow:auto; }
+  html, body { margin:0; min-height:100%; background:#000; color:#fff; font-family: ui-monospace, Menlo, Consolas, monospace; }
+  .hud { display:grid; grid-template-columns: 1fr 340px; gap:12px; padding:12px; }
+  .panel { border:1px solid var(--blue); background:#000; padding:10px; overflow:auto; min-width:0; }
   h1 { font-size:14px; letter-spacing:.2em; color:var(--cyan); margin:0 0 8px; }
   .toolbar { display:flex; gap:6px; margin-bottom:8px; flex-wrap:wrap; }
-  button { background:#000; color:var(--cyan); border:1px solid var(--blue); padding:4px 8px; font:inherit; cursor:pointer; }
-  button:hover { border-color:var(--red); color:var(--red); }
-  .grid { display:grid; grid-template-columns: repeat(16, 1fr); grid-template-rows: repeat(8, 1fr); gap:2px; aspect-ratio: 2 / 1; width:100%; }
+  button, select { background:#000; color:var(--cyan); border:1px solid var(--blue); padding:4px 8px; font:inherit; cursor:pointer; }
+  button:hover, select:hover { border-color:var(--red); color:var(--red); }
+  .map-wrap { overflow:hidden; }
+  .grid { display:grid; grid-template-columns: repeat(16, 1fr); grid-template-rows: repeat(8, 1fr); gap:2px; aspect-ratio: 2 / 1; width:100%; transition: transform .2s; transform-origin: center; }
   .cell { border:1px solid #111; }
-  .district { border:1px solid var(--blue); display:flex; flex-direction:column; justify-content:center; align-items:center; font-size:11px; color:#fff; box-shadow: inset 0 0 0 1px var(--red); cursor:pointer; text-align:center; }
+  .district { border:1px solid var(--blue); display:flex; flex-direction:column; justify-content:center; align-items:center; font-size:11px; color:#fff; box-shadow: inset 0 0 0 1px var(--red); cursor:pointer; text-align:center; padding:4px; }
   .district.selected { background:#0a0a1a; box-shadow: inset 0 0 0 2px var(--red); }
   .district .label { color:var(--cyan); font-weight:bold; }
   .district .base { width:8px; height:8px; background:var(--red); border-radius:50%; margin-top:4px; }
-  .unassigned { border:1px dashed #333; color:#444; display:flex; align-items:center; justify-content:center; font-size:11px; }
+  .unassigned { border:1px dashed #333; color:#444; cursor:default; }
   .pol { opacity:.35; filter:grayscale(1); border-color:#333; box-shadow:none; }
   .agent { border:1px solid var(--blue); padding:6px; margin-bottom:6px; }
   .agent .id { color:var(--cyan); font-weight:bold; }
   .agent .role { color:#aaa; font-size:11px; }
-  .status { font-size:11px; color:var(--red); }
-  .active { color:var(--blue); }
-  .tasks { margin-top:8px; }
+  .active { color:var(--blue); font-size:11px; }
   .task { border-left:3px solid var(--blue); padding:4px 6px; margin-bottom:4px; font-size:12px; }
   .task.issue { border-color:var(--red); }
   .states { font-size:11px; color:#888; margin-top:4px; line-height:1.5; }
   .muted { color:#666; font-size:11px; }
-  @media (max-width: 800px) { .hud { grid-template-columns: 1fr; } }
+  .terminal { height:320px; overflow:auto; border:1px solid #111; padding:6px; font-size:12px; line-height:1.5; }
+  .entry { margin-bottom:6px; }
+  .ts { color:#666; }
+  .badge { display:inline-block; font-size:10px; padding:1px 5px; border:1px solid; margin-right:4px; }
+  .badge.issue { color:var(--red); border-color:var(--red); }
+  .badge.review { color:var(--blue); border-color:var(--blue); }
+  .badge.info { color:var(--cyan); border-color:var(--cyan); }
+  .controls { display:flex; gap:6px; align-items:center; margin-bottom:6px; flex-wrap:wrap; }
+  .live { color:var(--red); font-size:11px; }
+  @media (max-width: 900px) { .hud { grid-template-columns: 1fr; } }
 </style>
 </head>
 <body>
@@ -46,25 +54,30 @@
       <button id="zoom-out">ZOOM -</button>
       <button id="reset">RESET</button>
     </div>
-    <div id="map-wrap" style="overflow:hidden;">
-      <div id="map" class="grid"></div>
+    <div class="map-wrap"><div id="map" class="grid"></div></div>
+    <p class="muted">Grid 16 x 8. Click a district for telemetry.</p>
+    <h1 style="margin-top:12px">COMMS // ACTIVITY TERMINAL</h1>
+    <div class="controls">
+      <label class="muted" for="filter">FILTER</label>
+      <select id="filter"></select>
+      <span class="live" id="live">LIVE</span>
     </div>
-    <p class="muted">Grid 16 x 8. Click a district for telemetry. Districts and squads are driven by the data arrays in this file.</p>
+    <div id="terminal" class="terminal"></div>
   </section>
 
   <aside class="panel">
-    <h1>TEAM ALPHA // SQUAD 01</h1>
+    <h1>SQUAD 01 // TEAM ALPHA</h1>
     <div id="squad"></div>
     <h1 style="margin-top:12px">TASK STATE</h1>
     <div class="states">QUEUED -> ASSIGNED -> IN_REVIEW -> DONE<br/>IN_REVIEW -> ISSUE_OPEN -> FIXED -> IN_REVIEW</div>
-    <div id="tasks" class="tasks"></div>
+    <div id="tasks" style="margin-top:8px"></div>
     <h1 style="margin-top:12px">DISTRICT TELEMETRY</h1>
     <div id="telemetry" class="muted">Select a district.</div>
   </aside>
 </div>
 
 <script>
-// Data arrays: edit these to change the map and squad. Nothing else needs changing.
+// ---- Data arrays. Edit these to change the map, squad, tasks, and comms. ----
 const DISTRICTS = [
   { id: "governance", name: "Governance", col: 0, row: 0, desc: "chambers, archive", population: 120, capacity: 200, resources: 80, stability: 92 },
   { id: "hospital", name: "Hospital", col: 4, row: 0, desc: "wards, operating rooms", population: 340, capacity: 400, resources: 65, stability: 84 },
@@ -75,28 +88,43 @@ const DISTRICTS = [
   { id: "military", name: "Military", col: 8, row: 4, desc: "barracks, command center", population: 290, capacity: 320, resources: 88, stability: 90 },
   { id: "unassigned", name: "UNASSIGNED", col: 12, row: 4, desc: "unassigned block", unassigned: true },
 ];
-// 4x4 blocks: col/row are the top-left cell on the 16x8 grid.
 
-const SQUAD = [
-  { id: "alpha-01", role: "Leader", label: "LEADER", note: "allocates tasks, supervises, distributes information" },
-  { id: "alpha-02", role: "Visitor", label: "VISITOR", note: "code inspection, reports issues to Leader" },
-  { id: "alpha-03", role: "Problemer", label: "PROBLEM SOLVER", note: "fixes bugs and blockers, delivers to Leader" },
-  { id: "alpha-04", role: "Dev", label: "DEVELOPER", note: "core feature implementation" },
-  { id: "alpha-05", role: "Dev", label: "DEVELOPER", note: "core feature implementation" },
+const AGENTS = [
+  { id: "vance-01", name: "Vance-01", role: "Lead Architect / Supervisor" },
+  { id: "kora-02", name: "Kora-02", role: "Visitor / Code Reviewer" },
+  { id: "cipher-03", name: "Cipher-03", role: "Problemer / Bugfixer" },
+  { id: "torin-04", name: "Torin-04", role: "Dev 1 / Feature Builder" },
+  { id: "nyx-05", name: "Nyx-05", role: "Dev 2 / Feature Builder" },
 ];
 
 const TASKS = [
-  { id: "t1", title: "Schema and state", status: "DONE", developer: "alpha-04", reviewer: null, fixer: null, qualityScore: 90, dependsOn: [] },
-  { id: "t2", title: "District rules", status: "IN_REVIEW", developer: "alpha-05", reviewer: "alpha-02", fixer: null, qualityScore: null, dependsOn: ["t1"] },
-  { id: "t3", title: "Telemetry bridge", status: "ISSUE_OPEN", developer: "alpha-04", reviewer: null, fixer: "alpha-03", qualityScore: null, dependsOn: ["t1"] },
-  { id: "t4", title: "Hierarchy tree", status: "QUEUED", developer: null, reviewer: null, fixer: null, qualityScore: null, dependsOn: ["t1"] },
+  { id: "t1", title: "Schema and state", status: "DONE", developer: "torin-04", reviewer: null, fixer: null, qualityScore: 90 },
+  { id: "t2", title: "District rules", status: "IN_REVIEW", developer: "nyx-05", reviewer: "kora-02", fixer: null, qualityScore: null },
+  { id: "t3", title: "Telemetry bridge", status: "ISSUE_OPEN", developer: "torin-04", reviewer: null, fixer: "cipher-03", qualityScore: null },
+  { id: "t4", title: "Hierarchy tree", status: "QUEUED", developer: null, reviewer: null, fixer: null, qualityScore: null },
 ];
 
-// Map rendering: a 16x8 grid. Each district block is 4x4 cells.
+// Comms feed. Kinds: ASSIGN, HANDOFF, BUG, REVIEW, FIX, STATUS.
+// Badge: issue (red) for BUG/errors, review (blue) for REVIEW/FIX, info (cyan) otherwise.
+const COMMS = [
+  { ts: "2026-12-08T17:10:00Z", from: "vance-01", to: "torin-04", kind: "ASSIGN", task: "t1", msg: "Task t1 assigned: schema and state." },
+  { ts: "2026-12-08T17:42:00Z", from: "torin-04", to: "vance-01", kind: "STATUS", task: "t1", msg: "t1 complete, ready for review." },
+  { ts: "2026-12-08T17:44:00Z", from: "vance-01", to: "kora-02", kind: "HANDOFF", task: "t1", msg: "t1 sent to Kora-02 for review." },
+  { ts: "2026-12-08T17:55:00Z", from: "kora-02", to: "vance-01", kind: "REVIEW", task: "t1", msg: "t1 approved, quality 90." },
+  { ts: "2026-12-08T18:02:00Z", from: "vance-01", to: "nyx-05", kind: "ASSIGN", task: "t2", msg: "Task t2 assigned: district rules." },
+  { ts: "2026-12-08T18:20:00Z", from: "kora-02", to: "torin-04", kind: "BUG", task: "t3", msg: "Telemetry bridge: null district id crash. Issue opened." },
+  { ts: "2026-12-08T18:21:00Z", from: "vance-01", to: "cipher-03", kind: "BUG", task: "t3", msg: "Issue on t3 sent to Cipher-03 to fix." },
+  { ts: "2026-12-08T18:24:00Z", from: "cipher-03", to: "kora-02", kind: "FIX", task: "t3", msg: "Fix pushed for t3, requesting re-inspection." },
+];
+
+// ---- Rendering ----
 const mapEl = document.getElementById("map");
 const telemetryEl = document.getElementById("telemetry");
 const squadEl = document.getElementById("squad");
 const tasksEl = document.getElementById("tasks");
+const termEl = document.getElementById("terminal");
+const filterEl = document.getElementById("filter");
+const nameOf = id => { const a = AGENTS.find(x => x.id === id); return a ? a.name : "system"; };
 
 const occupied = {};
 DISTRICTS.forEach(d => { for (let r = 0; r < 4; r++) for (let c = 0; c < 4; c++) occupied[(d.row + r) + "," + (d.col + c)] = d.id; });
@@ -105,21 +133,18 @@ function renderMap() {
   mapEl.innerHTML = "";
   for (let row = 0; row < 8; row++) {
     for (let col = 0; col < 16; col++) {
-      const key = row + "," + col;
-      const id = occupied[key];
-      const div = document.createElement("div");
-      if (!id) { div.className = "cell"; mapEl.appendChild(div); continue; }
+      const id = occupied[row + "," + col];
+      if (!id) { const c = document.createElement("div"); c.className = "cell"; mapEl.appendChild(c); continue; }
       const d = DISTRICTS.find(x => x.id === id);
-      if (d.col === col && d.row === row) {
-        // Draw the whole 4x4 district block once, spanning its cells.
-        div.style.gridColumn = (d.col + 1) + " / span 4";
-        div.style.gridRow = (d.row + 1) + " / span 4";
-        div.className = "district" + (d.hidden ? " pol" : "") + (d.unassigned ? " unassigned" : "");
-        div.dataset.id = d.id;
-        div.innerHTML = '<div class="label">' + d.name + '</div><div class="muted">' + d.desc + '</div>' + (d.unassigned ? "" : '<div class="base"></div>');
-        div.onclick = () => selectDistrict(d.id);
-        mapEl.appendChild(div);
-      }
+      if (d.col !== col || d.row !== row) continue; // draw each block once, at its top-left cell
+      const div = document.createElement("div");
+      div.style.gridColumn = (d.col + 1) + " / span 4";
+      div.style.gridRow = (d.row + 1) + " / span 4";
+      div.className = "district" + (d.hidden ? " pol" : "") + (d.unassigned ? " unassigned" : "");
+      div.dataset.id = d.id;
+      div.innerHTML = '<div class="label">' + d.name + '</div><div class="muted">' + d.desc + '</div>' + (d.unassigned ? "" : '<div class="base"></div>');
+      if (!d.unassigned) div.onclick = () => selectDistrict(d.id);
+      mapEl.appendChild(div);
     }
   }
 }
@@ -127,7 +152,6 @@ function renderMap() {
 function selectDistrict(id) {
   const d = DISTRICTS.find(x => x.id === id);
   document.querySelectorAll(".district").forEach(el => el.classList.toggle("selected", el.dataset.id === id));
-  if (d.unassigned) { telemetryEl.textContent = "Unassigned block. No telemetry."; return; }
   telemetryEl.innerHTML =
     "<div class='label' style='color:#00E5FF'>" + d.name + "</div>" +
     "<div>population: " + d.population + " / " + d.capacity + "</div>" +
@@ -136,10 +160,10 @@ function selectDistrict(id) {
 }
 
 function renderSquad() {
-  squadEl.innerHTML = SQUAD.map(a =>
-    "<div class='agent'><div class='id'>" + a.id.toUpperCase() + " // " + a.label + "</div>" +
-    "<div class='role'>" + a.role + " - " + a.note + "</div>" +
-    "<div class='status active'>status: ACTIVE</div></div>"
+  squadEl.innerHTML = AGENTS.map(a =>
+    "<div class='agent'><div class='id'>" + a.name + "</div>" +
+    "<div class='role'>" + a.role + "</div>" +
+    "<div class='active'>status: ACTIVE</div></div>"
   ).join("");
 }
 
@@ -147,18 +171,41 @@ function renderTasks() {
   tasksEl.innerHTML = TASKS.map(t =>
     "<div class='task" + (t.status === "ISSUE_OPEN" ? " issue" : "") + "'>" +
     "<div>" + t.id + " " + t.title + "</div>" +
-    "<div class='muted'>" + t.status + (t.developer ? " | dev: " + t.developer : "") +
-    (t.reviewer ? " | visitor: " + t.reviewer : "") + (t.fixer ? " | fixer: " + t.fixer : "") +
+    "<div class='muted'>" + t.status +
+    (t.developer ? " | dev: " + nameOf(t.developer) : "") +
+    (t.reviewer ? " | review: " + nameOf(t.reviewer) : "") +
+    (t.fixer ? " | fix: " + nameOf(t.fixer) : "") +
     (t.qualityScore !== null ? " | quality: " + t.qualityScore : "") + "</div></div>"
   ).join("");
 }
 
-// View and zoom controls.
+function badgeFor(kind) {
+  if (kind === "BUG") return "<span class='badge issue'>ISSUE</span>";
+  if (kind === "REVIEW" || kind === "FIX") return "<span class='badge review'>" + kind + "</span>";
+  return "<span class='badge info'>" + kind + "</span>";
+}
+
+function renderFilter() {
+  filterEl.innerHTML = "<option value=''>ALL AGENTS</option>" +
+    AGENTS.map(a => "<option value='" + a.id + "'>" + a.name + "</option>").join("");
+}
+
+function renderTerminal() {
+  const f = filterEl.value;
+  const rows = COMMS.filter(e => !f || e.from === f || e.to === f);
+  termEl.innerHTML = rows.map(e =>
+    "<div class='entry'><span class='ts'>" + e.ts + "</span> " + badgeFor(e.kind) +
+    "<b>" + nameOf(e.from) + "</b> -> <b>" + nameOf(e.to) + "</b>" +
+    (e.task ? " [" + e.task + "]" : "") + "<br/>" + e.msg + "</div>"
+  ).join("") || "<div class='muted'>No messages for this filter.</div>";
+  termEl.scrollTop = termEl.scrollHeight;
+}
+filterEl.onchange = renderTerminal;
+
+// ---- View and zoom ----
 let scale = 1;
-const wrap = document.getElementById("map-wrap");
 function applyTransform(iso) {
   mapEl.style.transform = (iso ? "rotateX(55deg) rotateZ(-45deg) " : "") + "scale(" + scale + ")";
-  mapEl.style.transformOrigin = "center";
 }
 document.getElementById("view-top").onclick = () => applyTransform(false);
 document.getElementById("view-iso").onclick = () => applyTransform(true);
@@ -169,6 +216,8 @@ document.getElementById("reset").onclick = () => { scale = 1; applyTransform(fal
 renderMap();
 renderSquad();
 renderTasks();
+renderFilter();
+renderTerminal();
 </script>
 </body>
 </html>
