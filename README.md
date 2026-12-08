@@ -1,23 +1,30 @@
-# Cyber-City Tactical HUD and Team Alpha
+# Cyber-City Tactical HUD and Squad 01
 
 Files:
-- index.html: standalone HUD. OLED black (#000000), neon red (#FF0000), neon blue (#0000FF). 16x8 grid with 7 districts and 1 unassigned block. Team Alpha telemetry panel and task state view. Data lives in the DISTRICTS, SQUAD, and TASKS arrays.
-- supervisor.ts: Squad 01 decision engine (roles, task state machine, supervise pass, applyDecision).
-- tests.ts: checks for the supervisor logic.
+- index.html: standalone HUD. OLED black (#000000), neon red (#FF0000), neon blue (#0000FF). 16x8 grid with 7 districts and 1 unassigned block. Squad panel, task state view, and a filterable comms and activity terminal. Data lives in the DISTRICTS, AGENTS, TASKS, and COMMS arrays.
+- supervisor.ts: Squad 01 decision engine (agents, task state machine, supervise pass, applyDecision, comms logging helpers).
+- tests.ts: checks for the supervisor logic, agent names and roles, and comms logging.
 
-Roles: Alpha-01 Leader, Alpha-02 Visitor, Alpha-03 Problem Solver, Alpha-04 and Alpha-05 Developers.
+Agents:
+- Vance-01: Lead Architect / Supervisor
+- Kora-02: Visitor / Code Reviewer
+- Cipher-03: Problemer / Bugfixer
+- Torin-04: Dev 1 / Feature Builder
+- Nyx-05: Dev 2 / Feature Builder
 
-Task states: QUEUED -> ASSIGNED -> IN_REVIEW -> DONE. IN_REVIEW -> ISSUE_OPEN -> FIXED -> IN_REVIEW. DONE -> ISSUE_OPEN when the Leader reopens low-quality work.
+Task states: QUEUED -> ASSIGNED -> IN_REVIEW -> DONE. IN_REVIEW -> ISSUE_OPEN -> FIXED -> IN_REVIEW. DONE -> ISSUE_OPEN when Vance-01 reopens low-quality work.
+
+Comms badges: red for issues and bugs, blue for reviews and fixes, cyan for other messages.
 
 ## Run locally
 Open index.html in a browser. No build step, no dependencies.
 
 Run the supervisor tests (requires js-exec in the Poke sandbox):
-  js-exec /workspace/user/cyber-city/tests.ts
+  js-exec tests.ts
 
 ## Vite (optional)
   npm create vite@latest cyber-city -- --template vanilla
-  copy index.html and supervisor.ts into the project root (index.html goes in the root, supervisor.ts in src/)
+  copy index.html into the project root and supervisor.ts into src/
   npm install
   npm run dev        # local dev server
   npm run build      # output in dist/
@@ -28,6 +35,5 @@ Static site: build command "npm run build", publish directory "dist" (Vite) or t
 ## GitHub
   git init && git add . && git commit -m "Cyber-City HUD"
   git remote add origin <your-repo-url> && git push -u origin main
-Then connect the repo to Render or Railway as above.
 
 Note: This is a standalone HUD. The live cyber-city-map and dr-snail.poke.site deployments are not updated by these files.
