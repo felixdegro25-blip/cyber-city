@@ -1,0 +1,174 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Cyber-City Tactical HUD - Team Alpha</title>
+<style>
+  :root { --red:#FF0000; --blue:#0000FF; --cyan:#00E5FF; --dim:#1a1a1a; }
+  * { box-sizing: border-box; }
+  html, body { margin:0; height:100%; background:#000; color:#fff; font-family: ui-monospace, Menlo, Consolas, monospace; }
+  .hud { display:grid; grid-template-columns: 1fr 320px; gap:12px; height:100%; padding:12px; }
+  .panel { border:1px solid var(--blue); background:#000; padding:10px; overflow:auto; }
+  h1 { font-size:14px; letter-spacing:.2em; color:var(--cyan); margin:0 0 8px; }
+  .toolbar { display:flex; gap:6px; margin-bottom:8px; flex-wrap:wrap; }
+  button { background:#000; color:var(--cyan); border:1px solid var(--blue); padding:4px 8px; font:inherit; cursor:pointer; }
+  button:hover { border-color:var(--red); color:var(--red); }
+  .grid { display:grid; grid-template-columns: repeat(16, 1fr); grid-template-rows: repeat(8, 1fr); gap:2px; aspect-ratio: 2 / 1; width:100%; }
+  .cell { border:1px solid #111; }
+  .district { border:1px solid var(--blue); display:flex; flex-direction:column; justify-content:center; align-items:center; font-size:11px; color:#fff; box-shadow: inset 0 0 0 1px var(--red); cursor:pointer; text-align:center; }
+  .district.selected { background:#0a0a1a; box-shadow: inset 0 0 0 2px var(--red); }
+  .district .label { color:var(--cyan); font-weight:bold; }
+  .district .base { width:8px; height:8px; background:var(--red); border-radius:50%; margin-top:4px; }
+  .unassigned { border:1px dashed #333; color:#444; display:flex; align-items:center; justify-content:center; font-size:11px; }
+  .pol { opacity:.35; filter:grayscale(1); border-color:#333; box-shadow:none; }
+  .agent { border:1px solid var(--blue); padding:6px; margin-bottom:6px; }
+  .agent .id { color:var(--cyan); font-weight:bold; }
+  .agent .role { color:#aaa; font-size:11px; }
+  .status { font-size:11px; color:var(--red); }
+  .active { color:var(--blue); }
+  .tasks { margin-top:8px; }
+  .task { border-left:3px solid var(--blue); padding:4px 6px; margin-bottom:4px; font-size:12px; }
+  .task.issue { border-color:var(--red); }
+  .states { font-size:11px; color:#888; margin-top:4px; line-height:1.5; }
+  .muted { color:#666; font-size:11px; }
+  @media (max-width: 800px) { .hud { grid-template-columns: 1fr; } }
+</style>
+</head>
+<body>
+<div class="hud">
+  <section class="panel">
+    <h1>CYBER-CITY // TACTICAL HUD</h1>
+    <div class="toolbar">
+      <button id="view-top">TOP-DOWN</button>
+      <button id="view-iso">ISOMETRIC</button>
+      <button id="zoom-in">ZOOM +</button>
+      <button id="zoom-out">ZOOM -</button>
+      <button id="reset">RESET</button>
+    </div>
+    <div id="map-wrap" style="overflow:hidden;">
+      <div id="map" class="grid"></div>
+    </div>
+    <p class="muted">Grid 16 x 8. Click a district for telemetry. Districts and squads are driven by the data arrays in this file.</p>
+  </section>
+
+  <aside class="panel">
+    <h1>TEAM ALPHA // SQUAD 01</h1>
+    <div id="squad"></div>
+    <h1 style="margin-top:12px">TASK STATE</h1>
+    <div class="states">QUEUED -> ASSIGNED -> IN_REVIEW -> DONE<br/>IN_REVIEW -> ISSUE_OPEN -> FIXED -> IN_REVIEW</div>
+    <div id="tasks" class="tasks"></div>
+    <h1 style="margin-top:12px">DISTRICT TELEMETRY</h1>
+    <div id="telemetry" class="muted">Select a district.</div>
+  </aside>
+</div>
+
+<script>
+// Data arrays: edit these to change the map and squad. Nothing else needs changing.
+const DISTRICTS = [
+  { id: "governance", name: "Governance", col: 0, row: 0, desc: "chambers, archive", population: 120, capacity: 200, resources: 80, stability: 92 },
+  { id: "hospital", name: "Hospital", col: 4, row: 0, desc: "wards, operating rooms", population: 340, capacity: 400, resources: 65, stability: 84 },
+  { id: "open-sandbox", name: "Open Sandbox", col: 8, row: 0, desc: "open zone", population: 210, capacity: 300, resources: 58, stability: 77 },
+  { id: "closed-sandbox", name: "Closed Sandbox", col: 12, row: 0, desc: "sealed zone, barrier", population: 60, capacity: 120, resources: 40, stability: 71 },
+  { id: "factory", name: "Factory", col: 0, row: 4, desc: "assembly lines, warehouse", population: 180, capacity: 260, resources: 95, stability: 88 },
+  { id: "pol", name: "POL", col: 4, row: 4, desc: "stealth shadow facility", population: 25, capacity: 40, resources: 70, stability: 60, hidden: true },
+  { id: "military", name: "Military", col: 8, row: 4, desc: "barracks, command center", population: 290, capacity: 320, resources: 88, stability: 90 },
+  { id: "unassigned", name: "UNASSIGNED", col: 12, row: 4, desc: "unassigned block", unassigned: true },
+];
+// 4x4 blocks: col/row are the top-left cell on the 16x8 grid.
+
+const SQUAD = [
+  { id: "alpha-01", role: "Leader", label: "LEADER", note: "allocates tasks, supervises, distributes information" },
+  { id: "alpha-02", role: "Visitor", label: "VISITOR", note: "code inspection, reports issues to Leader" },
+  { id: "alpha-03", role: "Problemer", label: "PROBLEM SOLVER", note: "fixes bugs and blockers, delivers to Leader" },
+  { id: "alpha-04", role: "Dev", label: "DEVELOPER", note: "core feature implementation" },
+  { id: "alpha-05", role: "Dev", label: "DEVELOPER", note: "core feature implementation" },
+];
+
+const TASKS = [
+  { id: "t1", title: "Schema and state", status: "DONE", developer: "alpha-04", reviewer: null, fixer: null, qualityScore: 90, dependsOn: [] },
+  { id: "t2", title: "District rules", status: "IN_REVIEW", developer: "alpha-05", reviewer: "alpha-02", fixer: null, qualityScore: null, dependsOn: ["t1"] },
+  { id: "t3", title: "Telemetry bridge", status: "ISSUE_OPEN", developer: "alpha-04", reviewer: null, fixer: "alpha-03", qualityScore: null, dependsOn: ["t1"] },
+  { id: "t4", title: "Hierarchy tree", status: "QUEUED", developer: null, reviewer: null, fixer: null, qualityScore: null, dependsOn: ["t1"] },
+];
+
+// Map rendering: a 16x8 grid. Each district block is 4x4 cells.
+const mapEl = document.getElementById("map");
+const telemetryEl = document.getElementById("telemetry");
+const squadEl = document.getElementById("squad");
+const tasksEl = document.getElementById("tasks");
+
+const occupied = {};
+DISTRICTS.forEach(d => { for (let r = 0; r < 4; r++) for (let c = 0; c < 4; c++) occupied[(d.row + r) + "," + (d.col + c)] = d.id; });
+
+function renderMap() {
+  mapEl.innerHTML = "";
+  for (let row = 0; row < 8; row++) {
+    for (let col = 0; col < 16; col++) {
+      const key = row + "," + col;
+      const id = occupied[key];
+      const div = document.createElement("div");
+      if (!id) { div.className = "cell"; mapEl.appendChild(div); continue; }
+      const d = DISTRICTS.find(x => x.id === id);
+      if (d.col === col && d.row === row) {
+        // Draw the whole 4x4 district block once, spanning its cells.
+        div.style.gridColumn = (d.col + 1) + " / span 4";
+        div.style.gridRow = (d.row + 1) + " / span 4";
+        div.className = "district" + (d.hidden ? " pol" : "") + (d.unassigned ? " unassigned" : "");
+        div.dataset.id = d.id;
+        div.innerHTML = '<div class="label">' + d.name + '</div><div class="muted">' + d.desc + '</div>' + (d.unassigned ? "" : '<div class="base"></div>');
+        div.onclick = () => selectDistrict(d.id);
+        mapEl.appendChild(div);
+      }
+    }
+  }
+}
+
+function selectDistrict(id) {
+  const d = DISTRICTS.find(x => x.id === id);
+  document.querySelectorAll(".district").forEach(el => el.classList.toggle("selected", el.dataset.id === id));
+  if (d.unassigned) { telemetryEl.textContent = "Unassigned block. No telemetry."; return; }
+  telemetryEl.innerHTML =
+    "<div class='label' style='color:#00E5FF'>" + d.name + "</div>" +
+    "<div>population: " + d.population + " / " + d.capacity + "</div>" +
+    "<div>resources: " + d.resources + "%</div>" +
+    "<div>stability: " + d.stability + "%</div>";
+}
+
+function renderSquad() {
+  squadEl.innerHTML = SQUAD.map(a =>
+    "<div class='agent'><div class='id'>" + a.id.toUpperCase() + " // " + a.label + "</div>" +
+    "<div class='role'>" + a.role + " - " + a.note + "</div>" +
+    "<div class='status active'>status: ACTIVE</div></div>"
+  ).join("");
+}
+
+function renderTasks() {
+  tasksEl.innerHTML = TASKS.map(t =>
+    "<div class='task" + (t.status === "ISSUE_OPEN" ? " issue" : "") + "'>" +
+    "<div>" + t.id + " " + t.title + "</div>" +
+    "<div class='muted'>" + t.status + (t.developer ? " | dev: " + t.developer : "") +
+    (t.reviewer ? " | visitor: " + t.reviewer : "") + (t.fixer ? " | fixer: " + t.fixer : "") +
+    (t.qualityScore !== null ? " | quality: " + t.qualityScore : "") + "</div></div>"
+  ).join("");
+}
+
+// View and zoom controls.
+let scale = 1;
+const wrap = document.getElementById("map-wrap");
+function applyTransform(iso) {
+  mapEl.style.transform = (iso ? "rotateX(55deg) rotateZ(-45deg) " : "") + "scale(" + scale + ")";
+  mapEl.style.transformOrigin = "center";
+}
+document.getElementById("view-top").onclick = () => applyTransform(false);
+document.getElementById("view-iso").onclick = () => applyTransform(true);
+document.getElementById("zoom-in").onclick = () => { scale = Math.min(2, scale + 0.1); applyTransform(false); };
+document.getElementById("zoom-out").onclick = () => { scale = Math.max(0.5, scale - 0.1); applyTransform(false); };
+document.getElementById("reset").onclick = () => { scale = 1; applyTransform(false); };
+
+renderMap();
+renderSquad();
+renderTasks();
+</script>
+</body>
+</html>
