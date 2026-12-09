@@ -1,0 +1,1493 @@
+[
+  {
+    "seq": 1,
+    "ts": "2026-12-09T10:05:20.000Z",
+    "speaker": "gf-01",
+    "kind": "PROTOCOL",
+    "text": "Sitzung S13 eröffnet: Tagesplenum 13, Gesamtdebatte über M-001 bis M-015. Vorsitz: gf-01. Protokollführer: sf-01, sf-02, sf-03. Alle Redebeiträge werden auf Deutsch protokolliert."
+  },
+  {
+    "seq": 2,
+    "ts": "2026-12-09T10:05:40.000Z",
+    "speaker": "gf-01",
+    "kind": "PROTOCOL",
+    "text": "Verfahren: Antrag, Debatte, Abstimmung, Ratifizierung. Stimmen sind JA, NEIN oder ENTHALTUNG. Ein Antrag gilt als angenommen, wenn JA die NEIN-Stimmen übersteigt."
+  },
+  {
+    "seq": 3,
+    "ts": "2026-12-09T10:06:00.000Z",
+    "speaker": "gf-01",
+    "kind": "PROTOCOL",
+    "text": "Antrag M-001: Geschäftsordnung der Versammlung. Redezeitregeln, Redeordnung und Abstimmungsverfahren der Versammlung werden festgelegt. Antragsteller: gf-02."
+  },
+  {
+    "seq": 4,
+    "ts": "2026-12-09T10:06:20.000Z",
+    "speaker": "gf-02",
+    "kind": "MOTION",
+    "text": "Antrag M-001: Geschäftsordnung der Versammlung. Redezeitregeln, Redeordnung und Abstimmungsverfahren der Versammlung werden festgelegt."
+  },
+  {
+    "seq": 5,
+    "ts": "2026-12-09T10:06:40.000Z",
+    "speaker": "dl-industry-1",
+    "kind": "SPEECH",
+    "text": "[Industrie] Wir stimmen M-001 nur bedingt zu: Für Produktion, Lieferketten und Fabrikausstoß braucht es eine Ausnahmeregel."
+  },
+  {
+    "seq": 6,
+    "ts": "2026-12-09T10:07:00.000Z",
+    "speaker": "dl-security-1",
+    "kind": "SPEECH",
+    "text": "[Sicherheit] Wir unterstützen M-001, sofern Grenztor, Visa und militärische Prüfung geschützt bleibt."
+  },
+  {
+    "seq": 7,
+    "ts": "2026-12-09T10:07:20.000Z",
+    "speaker": "dl-tech-1",
+    "kind": "SPEECH",
+    "text": "[Technik] Wir unterstützen M-001, sofern Build-Pipeline, Schnittstellen und Systemintegrität geschützt bleibt."
+  },
+  {
+    "seq": 8,
+    "ts": "2026-12-09T10:07:40.000Z",
+    "speaker": "dl-citizens-1",
+    "kind": "SPEECH",
+    "text": "[Bürger] Wir unterstützen M-001, sofern Bürgerrechte, Bezirke und Bevölkerungswohl geschützt bleibt."
+  },
+  {
+    "seq": 9,
+    "ts": "2026-12-09T10:08:00.000Z",
+    "speaker": "dl-health-1",
+    "kind": "SPEECH",
+    "text": "[Gesundheit] Wir stimmen M-001 nur bedingt zu: Für medizinische Versorgung, Absturzwiederherstellung und Ressourcen braucht es eine Ausnahmeregel."
+  },
+  {
+    "seq": 10,
+    "ts": "2026-12-09T10:08:20.000Z",
+    "speaker": "dl-recon-1",
+    "kind": "SPEECH",
+    "text": "[Aufklärung] Wir unterstützen M-001, sofern externe Aufklärung und API-Brücken geschützt bleibt."
+  },
+  {
+    "seq": 11,
+    "ts": "2026-12-09T10:08:40.000Z",
+    "speaker": "dl-tech-1",
+    "kind": "SPEECH",
+    "text": "Fehlerhinweis zu M-001: Die Frist für Abstimmungen fehlt im Entwurf; ohne sie kann eine Sitzung unbegrenzt laufen."
+  },
+  {
+    "seq": 12,
+    "ts": "2026-12-09T10:09:00.000Z",
+    "speaker": "dl-security-1",
+    "kind": "SPEECH",
+    "text": "Abwägung zu M-001: Feste Redezeiten sichern Ordnung, können aber schnelle Krisenentscheidungen verzögern."
+  },
+  {
+    "seq": 13,
+    "ts": "2026-12-09T10:09:20.000Z",
+    "speaker": "dl-citizens-1",
+    "kind": "CONSULT",
+    "text": "Konsultation: Industrie und Technik wurden vor der Abstimmung zu M-001 konsultiert."
+  },
+  {
+    "seq": 14,
+    "ts": "2026-12-09T10:09:40.000Z",
+    "speaker": "gf-01",
+    "kind": "VOTE_CALL",
+    "text": "Abstimmung über M-001 wird eröffnet. Delegierte stimmen JA, NEIN oder ENTHALTUNG."
+  },
+  {
+    "seq": 15,
+    "ts": "2026-12-09T10:10:00.000Z",
+    "speaker": "sf-01",
+    "kind": "VOTE_RESULT",
+    "text": "Ergebnis M-001: JA 26, NEIN 0, ENTHALTUNG 4. ANGENOMMEN."
+  },
+  {
+    "seq": 16,
+    "ts": "2026-12-09T10:10:20.000Z",
+    "speaker": "sf-01",
+    "kind": "RATIFY",
+    "text": "Gesetz GBl. 001 ratifiziert: Geschäftsordnung der Versammlung."
+  },
+  {
+    "seq": 17,
+    "ts": "2026-12-09T10:10:40.000Z",
+    "speaker": "gf-01",
+    "kind": "PROTOCOL",
+    "text": "Antrag M-002: Doppelte Freigabe für WWW-Ausgänge. Jeder WWW-Ausgangsvisum braucht die Freigabe durch Governance und Militär, bevor das Tor öffnet. Antragsteller: gf-03."
+  },
+  {
+    "seq": 18,
+    "ts": "2026-12-09T10:11:00.000Z",
+    "speaker": "gf-03",
+    "kind": "MOTION",
+    "text": "Antrag M-002: Doppelte Freigabe für WWW-Ausgänge. Jeder WWW-Ausgangsvisum braucht die Freigabe durch Governance und Militär, bevor das Tor öffnet."
+  },
+  {
+    "seq": 19,
+    "ts": "2026-12-09T10:11:20.000Z",
+    "speaker": "dl-industry-1",
+    "kind": "SPEECH",
+    "text": "[Industrie] Wir lehnen M-002 ab, weil Produktion, Lieferketten und Fabrikausstoß dadurch gefährdet wird."
+  },
+  {
+    "seq": 20,
+    "ts": "2026-12-09T10:11:40.000Z",
+    "speaker": "dl-security-1",
+    "kind": "SPEECH",
+    "text": "[Sicherheit] Wir unterstützen M-002, sofern Grenztor, Visa und militärische Prüfung geschützt bleibt."
+  },
+  {
+    "seq": 21,
+    "ts": "2026-12-09T10:12:00.000Z",
+    "speaker": "dl-tech-1",
+    "kind": "SPEECH",
+    "text": "[Technik] Wir stimmen M-002 nur bedingt zu: Für Build-Pipeline, Schnittstellen und Systemintegrität braucht es eine Ausnahmeregel."
+  },
+  {
+    "seq": 22,
+    "ts": "2026-12-09T10:12:20.000Z",
+    "speaker": "dl-citizens-1",
+    "kind": "SPEECH",
+    "text": "[Bürger] Wir lehnen M-002 ab, weil Bürgerrechte, Bezirke und Bevölkerungswohl dadurch gefährdet wird."
+  },
+  {
+    "seq": 23,
+    "ts": "2026-12-09T10:12:40.000Z",
+    "speaker": "dl-health-1",
+    "kind": "SPEECH",
+    "text": "[Gesundheit] Wir stimmen M-002 nur bedingt zu: Für medizinische Versorgung, Absturzwiederherstellung und Ressourcen braucht es eine Ausnahmeregel."
+  },
+  {
+    "seq": 24,
+    "ts": "2026-12-09T10:13:00.000Z",
+    "speaker": "dl-recon-1",
+    "kind": "SPEECH",
+    "text": "[Aufklärung] Wir unterstützen M-002, sofern externe Aufklärung und API-Brücken geschützt bleibt."
+  },
+  {
+    "seq": 25,
+    "ts": "2026-12-09T10:13:20.000Z",
+    "speaker": "dl-tech-1",
+    "kind": "SPEECH",
+    "text": "Fehlerhinweis zu M-002: Das Visum läuft in der Prüfzeit ab, wenn die zweite Freigabe ausbleibt; die Ablauflogik ist unklar."
+  },
+  {
+    "seq": 26,
+    "ts": "2026-12-09T10:13:40.000Z",
+    "speaker": "dl-security-1",
+    "kind": "SPEECH",
+    "text": "Abwägung zu M-002: Doppelprüfung erhöht die Sicherheit, verlangsamt aber Ausgänge für Notfälle und Versorgung."
+  },
+  {
+    "seq": 27,
+    "ts": "2026-12-09T10:14:00.000Z",
+    "speaker": "dl-citizens-1",
+    "kind": "CONSULT",
+    "text": "Konsultation: Sicherheit und Gesundheit wurden vor der Abstimmung zu M-002 konsultiert."
+  },
+  {
+    "seq": 28,
+    "ts": "2026-12-09T10:14:20.000Z",
+    "speaker": "gf-01",
+    "kind": "VOTE_CALL",
+    "text": "Abstimmung über M-002 wird eröffnet. Delegierte stimmen JA, NEIN oder ENTHALTUNG."
+  },
+  {
+    "seq": 29,
+    "ts": "2026-12-09T10:14:40.000Z",
+    "speaker": "sf-02",
+    "kind": "VOTE_RESULT",
+    "text": "Ergebnis M-002: JA 16, NEIN 10, ENTHALTUNG 4. ANGENOMMEN."
+  },
+  {
+    "seq": 30,
+    "ts": "2026-12-09T10:15:00.000Z",
+    "speaker": "sf-02",
+    "kind": "RATIFY",
+    "text": "Gesetz GBl. 002 ratifiziert: Doppelte Freigabe für WWW-Ausgänge."
+  },
+  {
+    "seq": 31,
+    "ts": "2026-12-09T10:15:20.000Z",
+    "speaker": "gf-01",
+    "kind": "PROTOCOL",
+    "text": "Antrag M-003: Gesundheitsvorrang bei Wiederherstellung. Gesundheitsdelegierte erhalten Vorrang bei Absturz- und Speicherleck-Wiederherstellungsplänen im Bezirk D2. Antragsteller: gf-04."
+  },
+  {
+    "seq": 32,
+    "ts": "2026-12-09T10:15:40.000Z",
+    "speaker": "gf-04",
+    "kind": "MOTION",
+    "text": "Antrag M-003: Gesundheitsvorrang bei Wiederherstellung. Gesundheitsdelegierte erhalten Vorrang bei Absturz- und Speicherleck-Wiederherstellungsplänen im Bezirk D2."
+  },
+  {
+    "seq": 33,
+    "ts": "2026-12-09T10:16:00.000Z",
+    "speaker": "dl-industry-1",
+    "kind": "SPEECH",
+    "text": "[Industrie] Wir lehnen M-003 ab, weil Produktion, Lieferketten und Fabrikausstoß dadurch gefährdet wird."
+  },
+  {
+    "seq": 34,
+    "ts": "2026-12-09T10:16:20.000Z",
+    "speaker": "dl-security-1",
+    "kind": "SPEECH",
+    "text": "[Sicherheit] Wir stimmen M-003 nur bedingt zu: Für Grenztor, Visa und militärische Prüfung braucht es eine Ausnahmeregel."
+  },
+  {
+    "seq": 35,
+    "ts": "2026-12-09T10:16:40.000Z",
+    "speaker": "dl-tech-1",
+    "kind": "SPEECH",
+    "text": "[Technik] Wir stimmen M-003 nur bedingt zu: Für Build-Pipeline, Schnittstellen und Systemintegrität braucht es eine Ausnahmeregel."
+  },
+  {
+    "seq": 36,
+    "ts": "2026-12-09T10:17:00.000Z",
+    "speaker": "dl-citizens-1",
+    "kind": "SPEECH",
+    "text": "[Bürger] Wir unterstützen M-003, sofern Bürgerrechte, Bezirke und Bevölkerungswohl geschützt bleibt."
+  },
+  {
+    "seq": 37,
+    "ts": "2026-12-09T10:17:20.000Z",
+    "speaker": "dl-health-1",
+    "kind": "SPEECH",
+    "text": "[Gesundheit] Wir stimmen M-003 nur bedingt zu: Für medizinische Versorgung, Absturzwiederherstellung und Ressourcen braucht es eine Ausnahmeregel."
+  },
+  {
+    "seq": 38,
+    "ts": "2026-12-09T10:17:40.000Z",
+    "speaker": "dl-recon-1",
+    "kind": "SPEECH",
+    "text": "[Aufklärung] Wir stimmen M-003 nur bedingt zu: Für externe Aufklärung und API-Brücken braucht es eine Ausnahmeregel."
+  },
+  {
+    "seq": 39,
+    "ts": "2026-12-09T10:18:00.000Z",
+    "speaker": "dl-tech-1",
+    "kind": "SPEECH",
+    "text": "Fehlerhinweis zu M-003: Der Entwurf definiert nicht, wer bei gleichzeitigen Gesundheits- und Sicherheitsfällen entscheidet."
+  },
+  {
+    "seq": 40,
+    "ts": "2026-12-09T10:18:20.000Z",
+    "speaker": "dl-security-1",
+    "kind": "SPEECH",
+    "text": "Abwägung zu M-003: Vorrang rettet Leben und Systeme schneller, benachteiligt aber Produktionsaufträge im selben Bezirk."
+  },
+  {
+    "seq": 41,
+    "ts": "2026-12-09T10:18:40.000Z",
+    "speaker": "dl-citizens-1",
+    "kind": "CONSULT",
+    "text": "Konsultation: Gesundheit und Industrie wurden vor der Abstimmung zu M-003 konsultiert."
+  },
+  {
+    "seq": 42,
+    "ts": "2026-12-09T10:19:00.000Z",
+    "speaker": "gf-01",
+    "kind": "VOTE_CALL",
+    "text": "Abstimmung über M-003 wird eröffnet. Delegierte stimmen JA, NEIN oder ENTHALTUNG."
+  },
+  {
+    "seq": 43,
+    "ts": "2026-12-09T10:19:20.000Z",
+    "speaker": "sf-03",
+    "kind": "VOTE_RESULT",
+    "text": "Ergebnis M-003: JA 17, NEIN 5, ENTHALTUNG 8. ANGENOMMEN."
+  },
+  {
+    "seq": 44,
+    "ts": "2026-12-09T10:19:40.000Z",
+    "speaker": "sf-03",
+    "kind": "RATIFY",
+    "text": "Gesetz GBl. 003 ratifiziert: Gesundheitsvorrang bei Wiederherstellung."
+  },
+  {
+    "seq": 45,
+    "ts": "2026-12-09T10:20:00.000Z",
+    "speaker": "gf-01",
+    "kind": "PROTOCOL",
+    "text": "Antrag M-004: Pflichtprüfung von Build-Artefakten. Jedes Build-Artefakt wird vor dem Deployment durch eine automatisierte Prüfung und einen Review-Schritt geprüft. Antragsteller: gf-05."
+  },
+  {
+    "seq": 46,
+    "ts": "2026-12-09T10:20:20.000Z",
+    "speaker": "gf-05",
+    "kind": "MOTION",
+    "text": "Antrag M-004: Pflichtprüfung von Build-Artefakten. Jedes Build-Artefakt wird vor dem Deployment durch eine automatisierte Prüfung und einen Review-Schritt geprüft."
+  },
+  {
+    "seq": 47,
+    "ts": "2026-12-09T10:20:40.000Z",
+    "speaker": "dl-industry-1",
+    "kind": "SPEECH",
+    "text": "[Industrie] Wir stimmen M-004 nur bedingt zu: Für Produktion, Lieferketten und Fabrikausstoß braucht es eine Ausnahmeregel."
+  },
+  {
+    "seq": 48,
+    "ts": "2026-12-09T10:21:00.000Z",
+    "speaker": "dl-security-1",
+    "kind": "SPEECH",
+    "text": "[Sicherheit] Wir unterstützen M-004, sofern Grenztor, Visa und militärische Prüfung geschützt bleibt."
+  },
+  {
+    "seq": 49,
+    "ts": "2026-12-09T10:21:20.000Z",
+    "speaker": "dl-tech-1",
+    "kind": "SPEECH",
+    "text": "[Technik] Wir unterstützen M-004, sofern Build-Pipeline, Schnittstellen und Systemintegrität geschützt bleibt."
+  },
+  {
+    "seq": 50,
+    "ts": "2026-12-09T10:21:40.000Z",
+    "speaker": "dl-citizens-1",
+    "kind": "SPEECH",
+    "text": "[Bürger] Wir stimmen M-004 nur bedingt zu: Für Bürgerrechte, Bezirke und Bevölkerungswohl braucht es eine Ausnahmeregel."
+  },
+  {
+    "seq": 51,
+    "ts": "2026-12-09T10:22:00.000Z",
+    "speaker": "dl-health-1",
+    "kind": "SPEECH",
+    "text": "[Gesundheit] Wir unterstützen M-004, sofern medizinische Versorgung, Absturzwiederherstellung und Ressourcen geschützt bleibt."
+  },
+  {
+    "seq": 52,
+    "ts": "2026-12-09T10:22:20.000Z",
+    "speaker": "dl-recon-1",
+    "kind": "SPEECH",
+    "text": "[Aufklärung] Wir unterstützen M-004, sofern externe Aufklärung und API-Brücken geschützt bleibt."
+  },
+  {
+    "seq": 53,
+    "ts": "2026-12-09T10:22:40.000Z",
+    "speaker": "dl-tech-1",
+    "kind": "SPEECH",
+    "text": "Fehlerhinweis zu M-004: Der Review-Schritt kann bei leerem Prüfpool blockieren; es fehlt ein Eskalationspfad."
+  },
+  {
+    "seq": 54,
+    "ts": "2026-12-09T10:23:00.000Z",
+    "speaker": "dl-security-1",
+    "kind": "SPEECH",
+    "text": "Abwägung zu M-004: Mehr Prüfung senkt Fehlerrisiken, verlängert aber die Auslieferung und kostet Durchsatz."
+  },
+  {
+    "seq": 55,
+    "ts": "2026-12-09T10:23:20.000Z",
+    "speaker": "dl-citizens-1",
+    "kind": "CONSULT",
+    "text": "Konsultation: Technik und Sicherheit wurden vor der Abstimmung zu M-004 konsultiert."
+  },
+  {
+    "seq": 56,
+    "ts": "2026-12-09T10:23:40.000Z",
+    "speaker": "gf-01",
+    "kind": "VOTE_CALL",
+    "text": "Abstimmung über M-004 wird eröffnet. Delegierte stimmen JA, NEIN oder ENTHALTUNG."
+  },
+  {
+    "seq": 57,
+    "ts": "2026-12-09T10:24:00.000Z",
+    "speaker": "sf-01",
+    "kind": "VOTE_RESULT",
+    "text": "Ergebnis M-004: JA 26, NEIN 0, ENTHALTUNG 4. ANGENOMMEN."
+  },
+  {
+    "seq": 58,
+    "ts": "2026-12-09T10:24:20.000Z",
+    "speaker": "sf-01",
+    "kind": "RATIFY",
+    "text": "Gesetz GBl. 004 ratifiziert: Pflichtprüfung von Build-Artefakten."
+  },
+  {
+    "seq": 59,
+    "ts": "2026-12-09T10:24:40.000Z",
+    "speaker": "gf-01",
+    "kind": "PROTOCOL",
+    "text": "Antrag M-005: Einsichtsrecht der Bürger in Protokolle. Bürger erhalten Einsicht in alle Protokolle der Versammlung, mit Schwärzung sicherheitsrelevanter Passagen. Antragsteller: gf-01."
+  },
+  {
+    "seq": 60,
+    "ts": "2026-12-09T10:25:00.000Z",
+    "speaker": "gf-01",
+    "kind": "MOTION",
+    "text": "Antrag M-005: Einsichtsrecht der Bürger in Protokolle. Bürger erhalten Einsicht in alle Protokolle der Versammlung, mit Schwärzung sicherheitsrelevanter Passagen."
+  },
+  {
+    "seq": 61,
+    "ts": "2026-12-09T10:25:20.000Z",
+    "speaker": "dl-industry-1",
+    "kind": "SPEECH",
+    "text": "[Industrie] Wir lehnen M-005 ab, weil Produktion, Lieferketten und Fabrikausstoß dadurch gefährdet wird."
+  },
+  {
+    "seq": 62,
+    "ts": "2026-12-09T10:25:40.000Z",
+    "speaker": "dl-security-1",
+    "kind": "SPEECH",
+    "text": "[Sicherheit] Wir lehnen M-005 ab, weil Grenztor, Visa und militärische Prüfung dadurch gefährdet wird."
+  },
+  {
+    "seq": 63,
+    "ts": "2026-12-09T10:26:00.000Z",
+    "speaker": "dl-tech-1",
+    "kind": "SPEECH",
+    "text": "[Technik] Wir stimmen M-005 nur bedingt zu: Für Build-Pipeline, Schnittstellen und Systemintegrität braucht es eine Ausnahmeregel."
+  },
+  {
+    "seq": 64,
+    "ts": "2026-12-09T10:26:20.000Z",
+    "speaker": "dl-citizens-1",
+    "kind": "SPEECH",
+    "text": "[Bürger] Wir unterstützen M-005, sofern Bürgerrechte, Bezirke und Bevölkerungswohl geschützt bleibt."
+  },
+  {
+    "seq": 65,
+    "ts": "2026-12-09T10:26:40.000Z",
+    "speaker": "dl-health-1",
+    "kind": "SPEECH",
+    "text": "[Gesundheit] Wir unterstützen M-005, sofern medizinische Versorgung, Absturzwiederherstellung und Ressourcen geschützt bleibt."
+  },
+  {
+    "seq": 66,
+    "ts": "2026-12-09T10:27:00.000Z",
+    "speaker": "dl-recon-1",
+    "kind": "SPEECH",
+    "text": "[Aufklärung] Wir stimmen M-005 nur bedingt zu: Für externe Aufklärung und API-Brücken braucht es eine Ausnahmeregel."
+  },
+  {
+    "seq": 67,
+    "ts": "2026-12-09T10:27:20.000Z",
+    "speaker": "dl-tech-1",
+    "kind": "SPEECH",
+    "text": "Fehlerhinweis zu M-005: Die Schwärzungsregel ist nicht eindeutig; zwei Protokollführer könnten unterschiedlich entscheiden."
+  },
+  {
+    "seq": 68,
+    "ts": "2026-12-09T10:27:40.000Z",
+    "speaker": "dl-security-1",
+    "kind": "SPEECH",
+    "text": "Abwägung zu M-005: Transparenz stärkt Vertrauen, Schwärzungen können aber zu willkürlicher Auslegung führen."
+  },
+  {
+    "seq": 69,
+    "ts": "2026-12-09T10:28:00.000Z",
+    "speaker": "dl-citizens-1",
+    "kind": "CONSULT",
+    "text": "Konsultation: Bürger und Sicherheit wurden vor der Abstimmung zu M-005 konsultiert."
+  },
+  {
+    "seq": 70,
+    "ts": "2026-12-09T10:28:20.000Z",
+    "speaker": "gf-01",
+    "kind": "VOTE_CALL",
+    "text": "Abstimmung über M-005 wird eröffnet. Delegierte stimmen JA, NEIN oder ENTHALTUNG."
+  },
+  {
+    "seq": 71,
+    "ts": "2026-12-09T10:28:40.000Z",
+    "speaker": "sf-02",
+    "kind": "VOTE_RESULT",
+    "text": "Ergebnis M-005: JA 16, NEIN 10, ENTHALTUNG 4. ANGENOMMEN."
+  },
+  {
+    "seq": 72,
+    "ts": "2026-12-09T10:29:00.000Z",
+    "speaker": "sf-02",
+    "kind": "RATIFY",
+    "text": "Gesetz GBl. 005 ratifiziert: Einsichtsrecht der Bürger in Protokolle."
+  },
+  {
+    "seq": 73,
+    "ts": "2026-12-09T10:29:20.000Z",
+    "speaker": "gf-01",
+    "kind": "PROTOCOL",
+    "text": "Antrag M-006: Schutzkontingent für Produktionsausfälle. Ein Teil der Fabrikkapazität wird als Reserve für Produktionsausfälle gesperrt. Antragsteller: gf-02."
+  },
+  {
+    "seq": 74,
+    "ts": "2026-12-09T10:29:40.000Z",
+    "speaker": "gf-02",
+    "kind": "MOTION",
+    "text": "Antrag M-006: Schutzkontingent für Produktionsausfälle. Ein Teil der Fabrikkapazität wird als Reserve für Produktionsausfälle gesperrt."
+  },
+  {
+    "seq": 75,
+    "ts": "2026-12-09T10:30:00.000Z",
+    "speaker": "dl-industry-1",
+    "kind": "SPEECH",
+    "text": "[Industrie] Wir unterstützen M-006, sofern Produktion, Lieferketten und Fabrikausstoß geschützt bleibt."
+  },
+  {
+    "seq": 76,
+    "ts": "2026-12-09T10:30:20.000Z",
+    "speaker": "dl-security-1",
+    "kind": "SPEECH",
+    "text": "[Sicherheit] Wir stimmen M-006 nur bedingt zu: Für Grenztor, Visa und militärische Prüfung braucht es eine Ausnahmeregel."
+  },
+  {
+    "seq": 77,
+    "ts": "2026-12-09T10:30:40.000Z",
+    "speaker": "dl-tech-1",
+    "kind": "SPEECH",
+    "text": "[Technik] Wir lehnen M-006 ab, weil Build-Pipeline, Schnittstellen und Systemintegrität dadurch gefährdet wird."
+  },
+  {
+    "seq": 78,
+    "ts": "2026-12-09T10:31:00.000Z",
+    "speaker": "dl-citizens-1",
+    "kind": "SPEECH",
+    "text": "[Bürger] Wir lehnen M-006 ab, weil Bürgerrechte, Bezirke und Bevölkerungswohl dadurch gefährdet wird."
+  },
+  {
+    "seq": 79,
+    "ts": "2026-12-09T10:31:20.000Z",
+    "speaker": "dl-health-1",
+    "kind": "SPEECH",
+    "text": "[Gesundheit] Wir stimmen M-006 nur bedingt zu: Für medizinische Versorgung, Absturzwiederherstellung und Ressourcen braucht es eine Ausnahmeregel."
+  },
+  {
+    "seq": 80,
+    "ts": "2026-12-09T10:31:40.000Z",
+    "speaker": "dl-recon-1",
+    "kind": "SPEECH",
+    "text": "[Aufklärung] Wir stimmen M-006 nur bedingt zu: Für externe Aufklärung und API-Brücken braucht es eine Ausnahmeregel."
+  },
+  {
+    "seq": 81,
+    "ts": "2026-12-09T10:32:00.000Z",
+    "speaker": "dl-tech-1",
+    "kind": "SPEECH",
+    "text": "Fehlerhinweis zu M-006: Die Höhe der Reserve ist nicht begründet; ein Schwellenwert fehlt."
+  },
+  {
+    "seq": 82,
+    "ts": "2026-12-09T10:32:20.000Z",
+    "speaker": "dl-security-1",
+    "kind": "SPEECH",
+    "text": "Abwägung zu M-006: Die Reserve sichert Ausfallsicherheit, senkt aber kurzfristig die Ausstoßzahlen."
+  },
+  {
+    "seq": 83,
+    "ts": "2026-12-09T10:32:40.000Z",
+    "speaker": "dl-citizens-1",
+    "kind": "CONSULT",
+    "text": "Konsultation: Industrie und Bürger wurden vor der Abstimmung zu M-006 konsultiert."
+  },
+  {
+    "seq": 84,
+    "ts": "2026-12-09T10:33:00.000Z",
+    "speaker": "gf-01",
+    "kind": "VOTE_CALL",
+    "text": "Abstimmung über M-006 wird eröffnet. Delegierte stimmen JA, NEIN oder ENTHALTUNG."
+  },
+  {
+    "seq": 85,
+    "ts": "2026-12-09T10:33:20.000Z",
+    "speaker": "sf-03",
+    "kind": "VOTE_RESULT",
+    "text": "Ergebnis M-006: JA 14, NEIN 10, ENTHALTUNG 6. ANGENOMMEN."
+  },
+  {
+    "seq": 86,
+    "ts": "2026-12-09T10:33:40.000Z",
+    "speaker": "sf-03",
+    "kind": "RATIFY",
+    "text": "Gesetz GBl. 006 ratifiziert: Schutzkontingent für Produktionsausfälle."
+  },
+  {
+    "seq": 87,
+    "ts": "2026-12-09T10:34:00.000Z",
+    "speaker": "gf-01",
+    "kind": "PROTOCOL",
+    "text": "Antrag M-007: Begrenzung externer API-Brücken. Externe API-Brücken werden auf eine feste Anzahl pro Bezirk begrenzt und jährlich geprüft. Antragsteller: gf-03."
+  },
+  {
+    "seq": 88,
+    "ts": "2026-12-09T10:34:20.000Z",
+    "speaker": "gf-03",
+    "kind": "MOTION",
+    "text": "Antrag M-007: Begrenzung externer API-Brücken. Externe API-Brücken werden auf eine feste Anzahl pro Bezirk begrenzt und jährlich geprüft."
+  },
+  {
+    "seq": 89,
+    "ts": "2026-12-09T10:34:40.000Z",
+    "speaker": "dl-industry-1",
+    "kind": "SPEECH",
+    "text": "[Industrie] Wir stimmen M-007 nur bedingt zu: Für Produktion, Lieferketten und Fabrikausstoß braucht es eine Ausnahmeregel."
+  },
+  {
+    "seq": 90,
+    "ts": "2026-12-09T10:35:00.000Z",
+    "speaker": "dl-security-1",
+    "kind": "SPEECH",
+    "text": "[Sicherheit] Wir unterstützen M-007, sofern Grenztor, Visa und militärische Prüfung geschützt bleibt."
+  },
+  {
+    "seq": 91,
+    "ts": "2026-12-09T10:35:20.000Z",
+    "speaker": "dl-tech-1",
+    "kind": "SPEECH",
+    "text": "[Technik] Wir unterstützen M-007, sofern Build-Pipeline, Schnittstellen und Systemintegrität geschützt bleibt."
+  },
+  {
+    "seq": 92,
+    "ts": "2026-12-09T10:35:40.000Z",
+    "speaker": "dl-citizens-1",
+    "kind": "SPEECH",
+    "text": "[Bürger] Wir lehnen M-007 ab, weil Bürgerrechte, Bezirke und Bevölkerungswohl dadurch gefährdet wird."
+  },
+  {
+    "seq": 93,
+    "ts": "2026-12-09T10:36:00.000Z",
+    "speaker": "dl-health-1",
+    "kind": "SPEECH",
+    "text": "[Gesundheit] Wir lehnen M-007 ab, weil medizinische Versorgung, Absturzwiederherstellung und Ressourcen dadurch gefährdet wird."
+  },
+  {
+    "seq": 94,
+    "ts": "2026-12-09T10:36:20.000Z",
+    "speaker": "dl-recon-1",
+    "kind": "SPEECH",
+    "text": "[Aufklärung] Wir unterstützen M-007, sofern externe Aufklärung und API-Brücken geschützt bleibt."
+  },
+  {
+    "seq": 95,
+    "ts": "2026-12-09T10:36:40.000Z",
+    "speaker": "dl-tech-1",
+    "kind": "SPEECH",
+    "text": "Fehlerhinweis zu M-007: Eine Brücke über dem Limit wird nicht automatisch geschlossen; der Entwurf nennt keine Durchsetzung."
+  },
+  {
+    "seq": 96,
+    "ts": "2026-12-09T10:37:00.000Z",
+    "speaker": "dl-security-1",
+    "kind": "SPEECH",
+    "text": "Abwägung zu M-007: Begrenzung reduziert Angriffsfläche, bremst aber die Aufklärung und Integrationen."
+  },
+  {
+    "seq": 97,
+    "ts": "2026-12-09T10:37:20.000Z",
+    "speaker": "dl-citizens-1",
+    "kind": "CONSULT",
+    "text": "Konsultation: Aufklärung und Technik wurden vor der Abstimmung zu M-007 konsultiert."
+  },
+  {
+    "seq": 98,
+    "ts": "2026-12-09T10:37:40.000Z",
+    "speaker": "gf-01",
+    "kind": "VOTE_CALL",
+    "text": "Abstimmung über M-007 wird eröffnet. Delegierte stimmen JA, NEIN oder ENTHALTUNG."
+  },
+  {
+    "seq": 99,
+    "ts": "2026-12-09T10:38:00.000Z",
+    "speaker": "sf-01",
+    "kind": "VOTE_RESULT",
+    "text": "Ergebnis M-007: JA 18, NEIN 10, ENTHALTUNG 2. ANGENOMMEN."
+  },
+  {
+    "seq": 100,
+    "ts": "2026-12-09T10:38:20.000Z",
+    "speaker": "sf-01",
+    "kind": "RATIFY",
+    "text": "Gesetz GBl. 007 ratifiziert: Begrenzung externer API-Brücken."
+  },
+  {
+    "seq": 101,
+    "ts": "2026-12-09T10:38:40.000Z",
+    "speaker": "gf-01",
+    "kind": "PROTOCOL",
+    "text": "Antrag M-008: Notfall-Freigabe bei Gesundheitsgefahr. Bei unmittelbarer Gesundheitsgefahr kann die Gesundheitsdelegation Tore und Ausgänge ohne doppelte Freigabe öffnen. Antragsteller: gf-04."
+  },
+  {
+    "seq": 102,
+    "ts": "2026-12-09T10:39:00.000Z",
+    "speaker": "gf-04",
+    "kind": "MOTION",
+    "text": "Antrag M-008: Notfall-Freigabe bei Gesundheitsgefahr. Bei unmittelbarer Gesundheitsgefahr kann die Gesundheitsdelegation Tore und Ausgänge ohne doppelte Freigabe öffnen."
+  },
+  {
+    "seq": 103,
+    "ts": "2026-12-09T10:39:20.000Z",
+    "speaker": "dl-industry-1",
+    "kind": "SPEECH",
+    "text": "[Industrie] Wir lehnen M-008 ab, weil Produktion, Lieferketten und Fabrikausstoß dadurch gefährdet wird."
+  },
+  {
+    "seq": 104,
+    "ts": "2026-12-09T10:39:40.000Z",
+    "speaker": "dl-security-1",
+    "kind": "SPEECH",
+    "text": "[Sicherheit] Wir stimmen M-008 nur bedingt zu: Für Grenztor, Visa und militärische Prüfung braucht es eine Ausnahmeregel."
+  },
+  {
+    "seq": 105,
+    "ts": "2026-12-09T10:40:00.000Z",
+    "speaker": "dl-tech-1",
+    "kind": "SPEECH",
+    "text": "[Technik] Wir stimmen M-008 nur bedingt zu: Für Build-Pipeline, Schnittstellen und Systemintegrität braucht es eine Ausnahmeregel."
+  },
+  {
+    "seq": 106,
+    "ts": "2026-12-09T10:40:20.000Z",
+    "speaker": "dl-citizens-1",
+    "kind": "SPEECH",
+    "text": "[Bürger] Wir unterstützen M-008, sofern Bürgerrechte, Bezirke und Bevölkerungswohl geschützt bleibt."
+  },
+  {
+    "seq": 107,
+    "ts": "2026-12-09T10:40:40.000Z",
+    "speaker": "dl-health-1",
+    "kind": "SPEECH",
+    "text": "[Gesundheit] Wir unterstützen M-008, sofern medizinische Versorgung, Absturzwiederherstellung und Ressourcen geschützt bleibt."
+  },
+  {
+    "seq": 108,
+    "ts": "2026-12-09T10:41:00.000Z",
+    "speaker": "dl-recon-1",
+    "kind": "SPEECH",
+    "text": "[Aufklärung] Wir stimmen M-008 nur bedingt zu: Für externe Aufklärung und API-Brücken braucht es eine Ausnahmeregel."
+  },
+  {
+    "seq": 109,
+    "ts": "2026-12-09T10:41:20.000Z",
+    "speaker": "dl-tech-1",
+    "kind": "SPEECH",
+    "text": "Fehlerhinweis zu M-008: Die Definition der unmittelbaren Gefahr ist unscharf; eine Nachprüfung fehlt."
+  },
+  {
+    "seq": 110,
+    "ts": "2026-12-09T10:41:40.000Z",
+    "speaker": "dl-security-1",
+    "kind": "SPEECH",
+    "text": "Abwägung zu M-008: Schnelle Öffnung rettet Leben, eröffnet aber Missbrauchsmöglichkeiten für Gesundheitsbegründungen."
+  },
+  {
+    "seq": 111,
+    "ts": "2026-12-09T10:42:00.000Z",
+    "speaker": "dl-citizens-1",
+    "kind": "CONSULT",
+    "text": "Konsultation: Gesundheit und Sicherheit wurden vor der Abstimmung zu M-008 konsultiert."
+  },
+  {
+    "seq": 112,
+    "ts": "2026-12-09T10:42:20.000Z",
+    "speaker": "gf-01",
+    "kind": "VOTE_CALL",
+    "text": "Abstimmung über M-008 wird eröffnet. Delegierte stimmen JA, NEIN oder ENTHALTUNG."
+  },
+  {
+    "seq": 113,
+    "ts": "2026-12-09T10:42:40.000Z",
+    "speaker": "sf-02",
+    "kind": "VOTE_RESULT",
+    "text": "Ergebnis M-008: JA 19, NEIN 5, ENTHALTUNG 6. ANGENOMMEN."
+  },
+  {
+    "seq": 114,
+    "ts": "2026-12-09T10:43:00.000Z",
+    "speaker": "sf-02",
+    "kind": "RATIFY",
+    "text": "Gesetz GBl. 008 ratifiziert: Notfall-Freigabe bei Gesundheitsgefahr."
+  },
+  {
+    "seq": 115,
+    "ts": "2026-12-09T10:43:20.000Z",
+    "speaker": "gf-01",
+    "kind": "PROTOCOL",
+    "text": "Antrag M-009: Verpflichtende Rotation der Lehrkräfte. Lehrkräfte rotieren alle zwölf Monate zwischen Lehrfächern, um Wissensmonopole zu verhindern. Antragsteller: gf-05."
+  },
+  {
+    "seq": 116,
+    "ts": "2026-12-09T10:43:40.000Z",
+    "speaker": "gf-05",
+    "kind": "MOTION",
+    "text": "Antrag M-009: Verpflichtende Rotation der Lehrkräfte. Lehrkräfte rotieren alle zwölf Monate zwischen Lehrfächern, um Wissensmonopole zu verhindern."
+  },
+  {
+    "seq": 117,
+    "ts": "2026-12-09T10:44:00.000Z",
+    "speaker": "dl-industry-1",
+    "kind": "SPEECH",
+    "text": "[Industrie] Wir unterstützen M-009, sofern Produktion, Lieferketten und Fabrikausstoß geschützt bleibt."
+  },
+  {
+    "seq": 118,
+    "ts": "2026-12-09T10:44:20.000Z",
+    "speaker": "dl-security-1",
+    "kind": "SPEECH",
+    "text": "[Sicherheit] Wir stimmen M-009 nur bedingt zu: Für Grenztor, Visa und militärische Prüfung braucht es eine Ausnahmeregel."
+  },
+  {
+    "seq": 119,
+    "ts": "2026-12-09T10:44:40.000Z",
+    "speaker": "dl-tech-1",
+    "kind": "SPEECH",
+    "text": "[Technik] Wir stimmen M-009 nur bedingt zu: Für Build-Pipeline, Schnittstellen und Systemintegrität braucht es eine Ausnahmeregel."
+  },
+  {
+    "seq": 120,
+    "ts": "2026-12-09T10:45:00.000Z",
+    "speaker": "dl-citizens-1",
+    "kind": "SPEECH",
+    "text": "[Bürger] Wir unterstützen M-009, sofern Bürgerrechte, Bezirke und Bevölkerungswohl geschützt bleibt."
+  },
+  {
+    "seq": 121,
+    "ts": "2026-12-09T10:45:20.000Z",
+    "speaker": "dl-health-1",
+    "kind": "SPEECH",
+    "text": "[Gesundheit] Wir lehnen M-009 ab, weil medizinische Versorgung, Absturzwiederherstellung und Ressourcen dadurch gefährdet wird."
+  },
+  {
+    "seq": 122,
+    "ts": "2026-12-09T10:45:40.000Z",
+    "speaker": "dl-recon-1",
+    "kind": "SPEECH",
+    "text": "[Aufklärung] Wir stimmen M-009 nur bedingt zu: Für externe Aufklärung und API-Brücken braucht es eine Ausnahmeregel."
+  },
+  {
+    "seq": 123,
+    "ts": "2026-12-09T10:46:00.000Z",
+    "speaker": "dl-tech-1",
+    "kind": "SPEECH",
+    "text": "Fehlerhinweis zu M-009: Die Ausbildungsreihen der Schüler werden durch die Rotation mitten im Kurs unterbrochen."
+  },
+  {
+    "seq": 124,
+    "ts": "2026-12-09T10:46:20.000Z",
+    "speaker": "dl-security-1",
+    "kind": "SPEECH",
+    "text": "Abwägung zu M-009: Rotation verbreitet Wissen, unterbricht aber Ausbildungsreihen und Fachtiefe."
+  },
+  {
+    "seq": 125,
+    "ts": "2026-12-09T10:46:40.000Z",
+    "speaker": "dl-citizens-1",
+    "kind": "CONSULT",
+    "text": "Konsultation: Bürger und Technik wurden vor der Abstimmung zu M-009 konsultiert."
+  },
+  {
+    "seq": 126,
+    "ts": "2026-12-09T10:47:00.000Z",
+    "speaker": "gf-01",
+    "kind": "VOTE_CALL",
+    "text": "Abstimmung über M-009 wird eröffnet. Delegierte stimmen JA, NEIN oder ENTHALTUNG."
+  },
+  {
+    "seq": 127,
+    "ts": "2026-12-09T10:47:20.000Z",
+    "speaker": "sf-03",
+    "kind": "VOTE_RESULT",
+    "text": "Ergebnis M-009: JA 19, NEIN 5, ENTHALTUNG 6. ANGENOMMEN."
+  },
+  {
+    "seq": 128,
+    "ts": "2026-12-09T10:47:40.000Z",
+    "speaker": "sf-03",
+    "kind": "RATIFY",
+    "text": "Gesetz GBl. 009 ratifiziert: Verpflichtende Rotation der Lehrkräfte."
+  },
+  {
+    "seq": 129,
+    "ts": "2026-12-09T10:48:00.000Z",
+    "speaker": "gf-01",
+    "kind": "PROTOCOL",
+    "text": "Antrag M-010: Transparenz bei Zugriffsprotokollen. Alle Zugriffe auf Systeme werden in ein öffentlich einsehbares Protokoll geschrieben. Antragsteller: gf-02."
+  },
+  {
+    "seq": 130,
+    "ts": "2026-12-09T10:48:20.000Z",
+    "speaker": "gf-02",
+    "kind": "MOTION",
+    "text": "Antrag M-010: Transparenz bei Zugriffsprotokollen. Alle Zugriffe auf Systeme werden in ein öffentlich einsehbares Protokoll geschrieben."
+  },
+  {
+    "seq": 131,
+    "ts": "2026-12-09T10:48:40.000Z",
+    "speaker": "dl-industry-1",
+    "kind": "SPEECH",
+    "text": "[Industrie] Wir lehnen M-010 ab, weil Produktion, Lieferketten und Fabrikausstoß dadurch gefährdet wird."
+  },
+  {
+    "seq": 132,
+    "ts": "2026-12-09T10:49:00.000Z",
+    "speaker": "dl-security-1",
+    "kind": "SPEECH",
+    "text": "[Sicherheit] Wir unterstützen M-010, sofern Grenztor, Visa und militärische Prüfung geschützt bleibt."
+  },
+  {
+    "seq": 133,
+    "ts": "2026-12-09T10:49:20.000Z",
+    "speaker": "dl-tech-1",
+    "kind": "SPEECH",
+    "text": "[Technik] Wir unterstützen M-010, sofern Build-Pipeline, Schnittstellen und Systemintegrität geschützt bleibt."
+  },
+  {
+    "seq": 134,
+    "ts": "2026-12-09T10:49:40.000Z",
+    "speaker": "dl-citizens-1",
+    "kind": "SPEECH",
+    "text": "[Bürger] Wir unterstützen M-010, sofern Bürgerrechte, Bezirke und Bevölkerungswohl geschützt bleibt."
+  },
+  {
+    "seq": 135,
+    "ts": "2026-12-09T10:50:00.000Z",
+    "speaker": "dl-health-1",
+    "kind": "SPEECH",
+    "text": "[Gesundheit] Wir stimmen M-010 nur bedingt zu: Für medizinische Versorgung, Absturzwiederherstellung und Ressourcen braucht es eine Ausnahmeregel."
+  },
+  {
+    "seq": 136,
+    "ts": "2026-12-09T10:50:20.000Z",
+    "speaker": "dl-recon-1",
+    "kind": "SPEECH",
+    "text": "[Aufklärung] Wir lehnen M-010 ab, weil externe Aufklärung und API-Brücken dadurch gefährdet wird."
+  },
+  {
+    "seq": 137,
+    "ts": "2026-12-09T10:50:40.000Z",
+    "speaker": "dl-tech-1",
+    "kind": "SPEECH",
+    "text": "Fehlerhinweis zu M-010: Persönliche Daten in den Zugriffsprotokollen wären ohne Anonymisierung sichtbar."
+  },
+  {
+    "seq": 138,
+    "ts": "2026-12-09T10:51:00.000Z",
+    "speaker": "dl-security-1",
+    "kind": "SPEECH",
+    "text": "Abwägung zu M-010: Offenlegung schafft Kontrolle, gefährdet aber verdeckte Operationen der Aufklärung."
+  },
+  {
+    "seq": 139,
+    "ts": "2026-12-09T10:51:20.000Z",
+    "speaker": "dl-citizens-1",
+    "kind": "CONSULT",
+    "text": "Konsultation: Aufklärung und Bürger wurden vor der Abstimmung zu M-010 konsultiert."
+  },
+  {
+    "seq": 140,
+    "ts": "2026-12-09T10:51:40.000Z",
+    "speaker": "gf-01",
+    "kind": "VOTE_CALL",
+    "text": "Abstimmung über M-010 wird eröffnet. Delegierte stimmen JA, NEIN oder ENTHALTUNG."
+  },
+  {
+    "seq": 141,
+    "ts": "2026-12-09T10:52:00.000Z",
+    "speaker": "sf-01",
+    "kind": "VOTE_RESULT",
+    "text": "Ergebnis M-010: JA 18, NEIN 10, ENTHALTUNG 2. ANGENOMMEN."
+  },
+  {
+    "seq": 142,
+    "ts": "2026-12-09T10:52:20.000Z",
+    "speaker": "sf-01",
+    "kind": "RATIFY",
+    "text": "Gesetz GBl. 010 ratifiziert: Transparenz bei Zugriffsprotokollen."
+  },
+  {
+    "seq": 143,
+    "ts": "2026-12-09T10:52:40.000Z",
+    "speaker": "gf-01",
+    "kind": "PROTOCOL",
+    "text": "Antrag M-011: Budget für Aufklärungsmissionen. Ein fester Anteil des Haushalts wird für Aufklärungsmissionen außerhalb der Stadt bereitgestellt. Antragsteller: gf-03."
+  },
+  {
+    "seq": 144,
+    "ts": "2026-12-09T10:53:00.000Z",
+    "speaker": "gf-03",
+    "kind": "MOTION",
+    "text": "Antrag M-011: Budget für Aufklärungsmissionen. Ein fester Anteil des Haushalts wird für Aufklärungsmissionen außerhalb der Stadt bereitgestellt."
+  },
+  {
+    "seq": 145,
+    "ts": "2026-12-09T10:53:20.000Z",
+    "speaker": "dl-industry-1",
+    "kind": "SPEECH",
+    "text": "[Industrie] Wir unterstützen M-011, sofern Produktion, Lieferketten und Fabrikausstoß geschützt bleibt."
+  },
+  {
+    "seq": 146,
+    "ts": "2026-12-09T10:53:40.000Z",
+    "speaker": "dl-security-1",
+    "kind": "SPEECH",
+    "text": "[Sicherheit] Wir lehnen M-011 ab, weil Grenztor, Visa und militärische Prüfung dadurch gefährdet wird."
+  },
+  {
+    "seq": 147,
+    "ts": "2026-12-09T10:54:00.000Z",
+    "speaker": "dl-tech-1",
+    "kind": "SPEECH",
+    "text": "[Technik] Wir stimmen M-011 nur bedingt zu: Für Build-Pipeline, Schnittstellen und Systemintegrität braucht es eine Ausnahmeregel."
+  },
+  {
+    "seq": 148,
+    "ts": "2026-12-09T10:54:20.000Z",
+    "speaker": "dl-citizens-1",
+    "kind": "SPEECH",
+    "text": "[Bürger] Wir lehnen M-011 ab, weil Bürgerrechte, Bezirke und Bevölkerungswohl dadurch gefährdet wird."
+  },
+  {
+    "seq": 149,
+    "ts": "2026-12-09T10:54:40.000Z",
+    "speaker": "dl-health-1",
+    "kind": "SPEECH",
+    "text": "[Gesundheit] Wir stimmen M-011 nur bedingt zu: Für medizinische Versorgung, Absturzwiederherstellung und Ressourcen braucht es eine Ausnahmeregel."
+  },
+  {
+    "seq": 150,
+    "ts": "2026-12-09T10:55:00.000Z",
+    "speaker": "dl-recon-1",
+    "kind": "SPEECH",
+    "text": "[Aufklärung] Wir unterstützen M-011, sofern externe Aufklärung und API-Brücken geschützt bleibt."
+  },
+  {
+    "seq": 151,
+    "ts": "2026-12-09T10:55:20.000Z",
+    "speaker": "dl-tech-1",
+    "kind": "SPEECH",
+    "text": "Fehlerhinweis zu M-011: Die Mission hat kein Abbruchkriterium; Kosten könnten ohne Rechenschaft steigen."
+  },
+  {
+    "seq": 152,
+    "ts": "2026-12-09T10:55:40.000Z",
+    "speaker": "dl-security-1",
+    "kind": "SPEECH",
+    "text": "Abwägung zu M-011: Aufklärung liefert frühe Warnungen, bindet aber Mittel, die Gesundheit und Produktion fehlen."
+  },
+  {
+    "seq": 153,
+    "ts": "2026-12-09T10:56:00.000Z",
+    "speaker": "dl-citizens-1",
+    "kind": "CONSULT",
+    "text": "Konsultation: Aufklärung und Gesundheit wurden vor der Abstimmung zu M-011 konsultiert."
+  },
+  {
+    "seq": 154,
+    "ts": "2026-12-09T10:56:20.000Z",
+    "speaker": "gf-01",
+    "kind": "VOTE_CALL",
+    "text": "Abstimmung über M-011 wird eröffnet. Delegierte stimmen JA, NEIN oder ENTHALTUNG."
+  },
+  {
+    "seq": 155,
+    "ts": "2026-12-09T10:56:40.000Z",
+    "speaker": "sf-02",
+    "kind": "VOTE_RESULT",
+    "text": "Ergebnis M-011: JA 16, NEIN 10, ENTHALTUNG 4. ANGENOMMEN."
+  },
+  {
+    "seq": 156,
+    "ts": "2026-12-09T10:57:00.000Z",
+    "speaker": "sf-02",
+    "kind": "RATIFY",
+    "text": "Gesetz GBl. 011 ratifiziert: Budget für Aufklärungsmissionen."
+  },
+  {
+    "seq": 157,
+    "ts": "2026-12-09T10:57:20.000Z",
+    "speaker": "gf-01",
+    "kind": "PROTOCOL",
+    "text": "Antrag M-012: Kündigungsschutz bei hoher Auslastung. Arbeiter in Fabriken mit hoher Auslastung dürfen nicht versetzt werden, bis die Auslastung unter 80 Prozent fällt. Antragsteller: gf-04."
+  },
+  {
+    "seq": 158,
+    "ts": "2026-12-09T10:57:40.000Z",
+    "speaker": "gf-04",
+    "kind": "MOTION",
+    "text": "Antrag M-012: Kündigungsschutz bei hoher Auslastung. Arbeiter in Fabriken mit hoher Auslastung dürfen nicht versetzt werden, bis die Auslastung unter 80 Prozent fällt."
+  },
+  {
+    "seq": 159,
+    "ts": "2026-12-09T10:58:00.000Z",
+    "speaker": "dl-industry-1",
+    "kind": "SPEECH",
+    "text": "[Industrie] Wir lehnen M-012 ab, weil Produktion, Lieferketten und Fabrikausstoß dadurch gefährdet wird."
+  },
+  {
+    "seq": 160,
+    "ts": "2026-12-09T10:58:20.000Z",
+    "speaker": "dl-security-1",
+    "kind": "SPEECH",
+    "text": "[Sicherheit] Wir unterstützen M-012, sofern Grenztor, Visa und militärische Prüfung geschützt bleibt."
+  },
+  {
+    "seq": 161,
+    "ts": "2026-12-09T10:58:40.000Z",
+    "speaker": "dl-tech-1",
+    "kind": "SPEECH",
+    "text": "[Technik] Wir stimmen M-012 nur bedingt zu: Für Build-Pipeline, Schnittstellen und Systemintegrität braucht es eine Ausnahmeregel."
+  },
+  {
+    "seq": 162,
+    "ts": "2026-12-09T10:59:00.000Z",
+    "speaker": "dl-citizens-1",
+    "kind": "SPEECH",
+    "text": "[Bürger] Wir lehnen M-012 ab, weil Bürgerrechte, Bezirke und Bevölkerungswohl dadurch gefährdet wird."
+  },
+  {
+    "seq": 163,
+    "ts": "2026-12-09T10:59:20.000Z",
+    "speaker": "dl-health-1",
+    "kind": "SPEECH",
+    "text": "[Gesundheit] Wir unterstützen M-012, sofern medizinische Versorgung, Absturzwiederherstellung und Ressourcen geschützt bleibt."
+  },
+  {
+    "seq": 164,
+    "ts": "2026-12-09T10:59:40.000Z",
+    "speaker": "dl-recon-1",
+    "kind": "SPEECH",
+    "text": "[Aufklärung] Wir stimmen M-012 nur bedingt zu: Für externe Aufklärung und API-Brücken braucht es eine Ausnahmeregel."
+  },
+  {
+    "seq": 165,
+    "ts": "2026-12-09T11:00:00.000Z",
+    "speaker": "dl-tech-1",
+    "kind": "SPEECH",
+    "text": "Fehlerhinweis zu M-012: Die Auslastung wird nicht eindeutig gemessen; es gibt zwei konkurrierende Kennzahlen."
+  },
+  {
+    "seq": 166,
+    "ts": "2026-12-09T11:00:20.000Z",
+    "speaker": "dl-security-1",
+    "kind": "SPEECH",
+    "text": "Abwägung zu M-012: Schutz stabilisiert Arbeiter, blockiert aber Umverteilung in Engpassbereiche."
+  },
+  {
+    "seq": 167,
+    "ts": "2026-12-09T11:00:40.000Z",
+    "speaker": "dl-citizens-1",
+    "kind": "CONSULT",
+    "text": "Konsultation: Industrie und Bürger wurden vor der Abstimmung zu M-012 konsultiert."
+  },
+  {
+    "seq": 168,
+    "ts": "2026-12-09T11:01:00.000Z",
+    "speaker": "gf-01",
+    "kind": "VOTE_CALL",
+    "text": "Abstimmung über M-012 wird eröffnet. Delegierte stimmen JA, NEIN oder ENTHALTUNG."
+  },
+  {
+    "seq": 169,
+    "ts": "2026-12-09T11:01:20.000Z",
+    "speaker": "sf-03",
+    "kind": "VOTE_RESULT",
+    "text": "Ergebnis M-012: JA 16, NEIN 10, ENTHALTUNG 4. ANGENOMMEN."
+  },
+  {
+    "seq": 170,
+    "ts": "2026-12-09T11:01:40.000Z",
+    "speaker": "sf-03",
+    "kind": "RATIFY",
+    "text": "Gesetz GBl. 012 ratifiziert: Kündigungsschutz bei hoher Auslastung."
+  },
+  {
+    "seq": 171,
+    "ts": "2026-12-09T11:02:00.000Z",
+    "speaker": "gf-01",
+    "kind": "PROTOCOL",
+    "text": "Antrag M-013: Automatische Sperre bei Anomalien. Bei erkannter Anomalie werden betroffene Systeme automatisch gesperrt, bis ein Prüfer freigibt. Antragsteller: gf-05."
+  },
+  {
+    "seq": 172,
+    "ts": "2026-12-09T11:02:20.000Z",
+    "speaker": "gf-05",
+    "kind": "MOTION",
+    "text": "Antrag M-013: Automatische Sperre bei Anomalien. Bei erkannter Anomalie werden betroffene Systeme automatisch gesperrt, bis ein Prüfer freigibt."
+  },
+  {
+    "seq": 173,
+    "ts": "2026-12-09T11:02:40.000Z",
+    "speaker": "dl-industry-1",
+    "kind": "SPEECH",
+    "text": "[Industrie] Wir stimmen M-013 nur bedingt zu: Für Produktion, Lieferketten und Fabrikausstoß braucht es eine Ausnahmeregel."
+  },
+  {
+    "seq": 174,
+    "ts": "2026-12-09T11:03:00.000Z",
+    "speaker": "dl-security-1",
+    "kind": "SPEECH",
+    "text": "[Sicherheit] Wir unterstützen M-013, sofern Grenztor, Visa und militärische Prüfung geschützt bleibt."
+  },
+  {
+    "seq": 175,
+    "ts": "2026-12-09T11:03:20.000Z",
+    "speaker": "dl-tech-1",
+    "kind": "SPEECH",
+    "text": "[Technik] Wir unterstützen M-013, sofern Build-Pipeline, Schnittstellen und Systemintegrität geschützt bleibt."
+  },
+  {
+    "seq": 176,
+    "ts": "2026-12-09T11:03:40.000Z",
+    "speaker": "dl-citizens-1",
+    "kind": "SPEECH",
+    "text": "[Bürger] Wir stimmen M-013 nur bedingt zu: Für Bürgerrechte, Bezirke und Bevölkerungswohl braucht es eine Ausnahmeregel."
+  },
+  {
+    "seq": 177,
+    "ts": "2026-12-09T11:04:00.000Z",
+    "speaker": "dl-health-1",
+    "kind": "SPEECH",
+    "text": "[Gesundheit] Wir unterstützen M-013, sofern medizinische Versorgung, Absturzwiederherstellung und Ressourcen geschützt bleibt."
+  },
+  {
+    "seq": 178,
+    "ts": "2026-12-09T11:04:20.000Z",
+    "speaker": "dl-recon-1",
+    "kind": "SPEECH",
+    "text": "[Aufklärung] Wir unterstützen M-013, sofern externe Aufklärung und API-Brücken geschützt bleibt."
+  },
+  {
+    "seq": 179,
+    "ts": "2026-12-09T11:04:40.000Z",
+    "speaker": "dl-tech-1",
+    "kind": "SPEECH",
+    "text": "Fehlerhinweis zu M-013: Ein Fehlalarm kann ganze Bezirke lahmlegen; eine Schwelle und Rückfallebene fehlen."
+  },
+  {
+    "seq": 180,
+    "ts": "2026-12-09T11:05:00.000Z",
+    "speaker": "dl-security-1",
+    "kind": "SPEECH",
+    "text": "Abwägung zu M-013: Automatische Sperre verhindert Schäden, kann aber harmlose Abweichungen zu Ausfällen machen."
+  },
+  {
+    "seq": 181,
+    "ts": "2026-12-09T11:05:20.000Z",
+    "speaker": "dl-citizens-1",
+    "kind": "CONSULT",
+    "text": "Konsultation: Technik und Gesundheit wurden vor der Abstimmung zu M-013 konsultiert."
+  },
+  {
+    "seq": 182,
+    "ts": "2026-12-09T11:05:40.000Z",
+    "speaker": "gf-01",
+    "kind": "VOTE_CALL",
+    "text": "Abstimmung über M-013 wird eröffnet. Delegierte stimmen JA, NEIN oder ENTHALTUNG."
+  },
+  {
+    "seq": 183,
+    "ts": "2026-12-09T11:06:00.000Z",
+    "speaker": "sf-01",
+    "kind": "VOTE_RESULT",
+    "text": "Ergebnis M-013: JA 26, NEIN 0, ENTHALTUNG 4. ANGENOMMEN."
+  },
+  {
+    "seq": 184,
+    "ts": "2026-12-09T11:06:20.000Z",
+    "speaker": "sf-01",
+    "kind": "RATIFY",
+    "text": "Gesetz GBl. 013 ratifiziert: Automatische Sperre bei Anomalien."
+  },
+  {
+    "seq": 185,
+    "ts": "2026-12-09T11:06:40.000Z",
+    "speaker": "gf-01",
+    "kind": "PROTOCOL",
+    "text": "Antrag M-014: Einheitliche Ausgangszeiten für Bezirke. Alle Bezirke erhalten einheitliche Ausgangszeiten, unabhängig von Schicht und Tätigkeit. Antragsteller: gf-01."
+  },
+  {
+    "seq": 186,
+    "ts": "2026-12-09T11:07:00.000Z",
+    "speaker": "gf-01",
+    "kind": "MOTION",
+    "text": "Antrag M-014: Einheitliche Ausgangszeiten für Bezirke. Alle Bezirke erhalten einheitliche Ausgangszeiten, unabhängig von Schicht und Tätigkeit."
+  },
+  {
+    "seq": 187,
+    "ts": "2026-12-09T11:07:20.000Z",
+    "speaker": "dl-industry-1",
+    "kind": "SPEECH",
+    "text": "[Industrie] Wir lehnen M-014 ab, weil Produktion, Lieferketten und Fabrikausstoß dadurch gefährdet wird."
+  },
+  {
+    "seq": 188,
+    "ts": "2026-12-09T11:07:40.000Z",
+    "speaker": "dl-security-1",
+    "kind": "SPEECH",
+    "text": "[Sicherheit] Wir unterstützen M-014, sofern Grenztor, Visa und militärische Prüfung geschützt bleibt."
+  },
+  {
+    "seq": 189,
+    "ts": "2026-12-09T11:08:00.000Z",
+    "speaker": "dl-tech-1",
+    "kind": "SPEECH",
+    "text": "[Technik] Wir stimmen M-014 nur bedingt zu: Für Build-Pipeline, Schnittstellen und Systemintegrität braucht es eine Ausnahmeregel."
+  },
+  {
+    "seq": 190,
+    "ts": "2026-12-09T11:08:20.000Z",
+    "speaker": "dl-citizens-1",
+    "kind": "SPEECH",
+    "text": "[Bürger] Wir unterstützen M-014, sofern Bürgerrechte, Bezirke und Bevölkerungswohl geschützt bleibt."
+  },
+  {
+    "seq": 191,
+    "ts": "2026-12-09T11:08:40.000Z",
+    "speaker": "dl-health-1",
+    "kind": "SPEECH",
+    "text": "[Gesundheit] Wir stimmen M-014 nur bedingt zu: Für medizinische Versorgung, Absturzwiederherstellung und Ressourcen braucht es eine Ausnahmeregel."
+  },
+  {
+    "seq": 192,
+    "ts": "2026-12-09T11:09:00.000Z",
+    "speaker": "dl-recon-1",
+    "kind": "SPEECH",
+    "text": "[Aufklärung] Wir stimmen M-014 nur bedingt zu: Für externe Aufklärung und API-Brücken braucht es eine Ausnahmeregel."
+  },
+  {
+    "seq": 193,
+    "ts": "2026-12-09T11:09:20.000Z",
+    "speaker": "dl-tech-1",
+    "kind": "SPEECH",
+    "text": "Fehlerhinweis zu M-014: Schichtwechsel A, B und C liegen außerhalb der festgelegten Zeiten; der Entwurf erwähnt sie nicht."
+  },
+  {
+    "seq": 194,
+    "ts": "2026-12-09T11:09:40.000Z",
+    "speaker": "dl-security-1",
+    "kind": "SPEECH",
+    "text": "Abwägung zu M-014: Einheitliche Zeiten vereinfachen Planung, ignorieren aber Schichtarbeit und Notdienste."
+  },
+  {
+    "seq": 195,
+    "ts": "2026-12-09T11:10:00.000Z",
+    "speaker": "dl-citizens-1",
+    "kind": "CONSULT",
+    "text": "Konsultation: Bürger und Industrie wurden vor der Abstimmung zu M-014 konsultiert."
+  },
+  {
+    "seq": 196,
+    "ts": "2026-12-09T11:10:20.000Z",
+    "speaker": "gf-01",
+    "kind": "VOTE_CALL",
+    "text": "Abstimmung über M-014 wird eröffnet. Delegierte stimmen JA, NEIN oder ENTHALTUNG."
+  },
+  {
+    "seq": 197,
+    "ts": "2026-12-09T11:10:40.000Z",
+    "speaker": "sf-02",
+    "kind": "VOTE_RESULT",
+    "text": "Ergebnis M-014: JA 19, NEIN 5, ENTHALTUNG 6. ANGENOMMEN."
+  },
+  {
+    "seq": 198,
+    "ts": "2026-12-09T11:11:00.000Z",
+    "speaker": "sf-02",
+    "kind": "RATIFY",
+    "text": "Gesetz GBl. 014 ratifiziert: Einheitliche Ausgangszeiten für Bezirke."
+  },
+  {
+    "seq": 199,
+    "ts": "2026-12-09T11:11:20.000Z",
+    "speaker": "gf-01",
+    "kind": "PROTOCOL",
+    "text": "Antrag M-015: Ratifizierung des Kodex für KI-Agenten. Der Verhaltenskodex für KI-Agenten wird ratifiziert, mit Pflichtprotokoll jeder Entscheidung. Antragsteller: gf-02."
+  },
+  {
+    "seq": 200,
+    "ts": "2026-12-09T11:11:40.000Z",
+    "speaker": "gf-02",
+    "kind": "MOTION",
+    "text": "Antrag M-015: Ratifizierung des Kodex für KI-Agenten. Der Verhaltenskodex für KI-Agenten wird ratifiziert, mit Pflichtprotokoll jeder Entscheidung."
+  },
+  {
+    "seq": 201,
+    "ts": "2026-12-09T11:12:00.000Z",
+    "speaker": "dl-industry-1",
+    "kind": "SPEECH",
+    "text": "[Industrie] Wir stimmen M-015 nur bedingt zu: Für Produktion, Lieferketten und Fabrikausstoß braucht es eine Ausnahmeregel."
+  },
+  {
+    "seq": 202,
+    "ts": "2026-12-09T11:12:20.000Z",
+    "speaker": "dl-security-1",
+    "kind": "SPEECH",
+    "text": "[Sicherheit] Wir unterstützen M-015, sofern Grenztor, Visa und militärische Prüfung geschützt bleibt."
+  },
+  {
+    "seq": 203,
+    "ts": "2026-12-09T11:12:40.000Z",
+    "speaker": "dl-tech-1",
+    "kind": "SPEECH",
+    "text": "[Technik] Wir unterstützen M-015, sofern Build-Pipeline, Schnittstellen und Systemintegrität geschützt bleibt."
+  },
+  {
+    "seq": 204,
+    "ts": "2026-12-09T11:13:00.000Z",
+    "speaker": "dl-citizens-1",
+    "kind": "SPEECH",
+    "text": "[Bürger] Wir unterstützen M-015, sofern Bürgerrechte, Bezirke und Bevölkerungswohl geschützt bleibt."
+  },
+  {
+    "seq": 205,
+    "ts": "2026-12-09T11:13:20.000Z",
+    "speaker": "dl-health-1",
+    "kind": "SPEECH",
+    "text": "[Gesundheit] Wir unterstützen M-015, sofern medizinische Versorgung, Absturzwiederherstellung und Ressourcen geschützt bleibt."
+  },
+  {
+    "seq": 206,
+    "ts": "2026-12-09T11:13:40.000Z",
+    "speaker": "dl-recon-1",
+    "kind": "SPEECH",
+    "text": "[Aufklärung] Wir stimmen M-015 nur bedingt zu: Für externe Aufklärung und API-Brücken braucht es eine Ausnahmeregel."
+  },
+  {
+    "seq": 207,
+    "ts": "2026-12-09T11:14:00.000Z",
+    "speaker": "dl-tech-1",
+    "kind": "SPEECH",
+    "text": "Fehlerhinweis zu M-015: Der Kodex verlangt Protokollierung, definiert aber nicht, wie lange Protokolle aufbewahrt werden."
+  },
+  {
+    "seq": 208,
+    "ts": "2026-12-09T11:14:20.000Z",
+    "speaker": "dl-security-1",
+    "kind": "SPEECH",
+    "text": "Abwägung zu M-015: Ein Kodex schafft Verlässlichkeit, Pflichtprotokolle erhöhen aber den Verwaltungsaufwand."
+  },
+  {
+    "seq": 209,
+    "ts": "2026-12-09T11:14:40.000Z",
+    "speaker": "dl-citizens-1",
+    "kind": "CONSULT",
+    "text": "Konsultation: Technik und Sicherheit wurden vor der Abstimmung zu M-015 konsultiert."
+  },
+  {
+    "seq": 210,
+    "ts": "2026-12-09T11:15:00.000Z",
+    "speaker": "gf-01",
+    "kind": "VOTE_CALL",
+    "text": "Abstimmung über M-015 wird eröffnet. Delegierte stimmen JA, NEIN oder ENTHALTUNG."
+  },
+  {
+    "seq": 211,
+    "ts": "2026-12-09T11:15:20.000Z",
+    "speaker": "sf-03",
+    "kind": "VOTE_RESULT",
+    "text": "Ergebnis M-015: JA 26, NEIN 0, ENTHALTUNG 4. ANGENOMMEN."
+  },
+  {
+    "seq": 212,
+    "ts": "2026-12-09T11:15:40.000Z",
+    "speaker": "sf-03",
+    "kind": "RATIFY",
+    "text": "Gesetz GBl. 015 ratifiziert: Ratifizierung des Kodex für KI-Agenten."
+  },
+  {
+    "seq": 213,
+    "ts": "2026-12-09T11:16:00.000Z",
+    "speaker": "gf-01",
+    "kind": "PROTOCOL",
+    "text": "Sitzung S13 geschlossen. Angenommen: 15 von 15. Abgelehnt: 0."
+  }
+]

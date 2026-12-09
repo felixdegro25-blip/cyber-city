@@ -1,0 +1,1409 @@
+{
+  "version": 1,
+  "updatedAt": "2026-12-09T09:56:12.489Z",
+  "campusSession": {
+    "untilTimestamp": "2026-12-10T00:00:00.000Z",
+    "assignments": [
+      {
+        "citizenId": "CIT-001",
+        "teacherId": "TEA-010",
+        "subject": "Security Protocols",
+        "classroom": "D3 Nexus Campus classroom 1",
+        "batch": 0
+      },
+      {
+        "citizenId": "CIT-002",
+        "teacherId": "TEA-010",
+        "subject": "Security Protocols",
+        "classroom": "D3 Nexus Campus classroom 1",
+        "batch": 0
+      },
+      {
+        "citizenId": "CIT-003",
+        "teacherId": "TEA-010",
+        "subject": "Security Protocols",
+        "classroom": "D3 Nexus Campus classroom 1",
+        "batch": 0
+      },
+      {
+        "citizenId": "CIT-004",
+        "teacherId": "TEA-010",
+        "subject": "Security Protocols",
+        "classroom": "D3 Nexus Campus classroom 1",
+        "batch": 0
+      },
+      {
+        "citizenId": "CIT-005",
+        "teacherId": "TEA-010",
+        "subject": "Security Protocols",
+        "classroom": "D3 Nexus Campus classroom 1",
+        "batch": 0
+      },
+      {
+        "citizenId": "CIT-006",
+        "teacherId": "TEA-010",
+        "subject": "Security Protocols",
+        "classroom": "D3 Nexus Campus classroom 1",
+        "batch": 0
+      },
+      {
+        "citizenId": "CIT-007",
+        "teacherId": "TEA-010",
+        "subject": "Security Protocols",
+        "classroom": "D3 Nexus Campus classroom 1",
+        "batch": 0
+      },
+      {
+        "citizenId": "CIT-008",
+        "teacherId": "TEA-010",
+        "subject": "Security Protocols",
+        "classroom": "D3 Nexus Campus classroom 1",
+        "batch": 0
+      },
+      {
+        "citizenId": "CIT-009",
+        "teacherId": "TEA-010",
+        "subject": "Security Protocols",
+        "classroom": "D3 Nexus Campus classroom 1",
+        "batch": 0
+      },
+      {
+        "citizenId": "CIT-010",
+        "teacherId": "TEA-010",
+        "subject": "Security Protocols",
+        "classroom": "D3 Nexus Campus classroom 1",
+        "batch": 0
+      },
+      {
+        "citizenId": "CIT-011",
+        "teacherId": "TEA-018",
+        "subject": "Ethics & Governance",
+        "classroom": "D3 Nexus Campus classroom 2",
+        "batch": 1
+      },
+      {
+        "citizenId": "CIT-012",
+        "teacherId": "TEA-018",
+        "subject": "Ethics & Governance",
+        "classroom": "D3 Nexus Campus classroom 2",
+        "batch": 1
+      },
+      {
+        "citizenId": "CIT-013",
+        "teacherId": "TEA-018",
+        "subject": "Ethics & Governance",
+        "classroom": "D3 Nexus Campus classroom 2",
+        "batch": 1
+      },
+      {
+        "citizenId": "CIT-014",
+        "teacherId": "TEA-018",
+        "subject": "Ethics & Governance",
+        "classroom": "D3 Nexus Campus classroom 2",
+        "batch": 1
+      },
+      {
+        "citizenId": "CIT-015",
+        "teacherId": "TEA-018",
+        "subject": "Ethics & Governance",
+        "classroom": "D3 Nexus Campus classroom 2",
+        "batch": 1
+      },
+      {
+        "citizenId": "CIT-016",
+        "teacherId": "TEA-018",
+        "subject": "Ethics & Governance",
+        "classroom": "D3 Nexus Campus classroom 2",
+        "batch": 1
+      },
+      {
+        "citizenId": "CIT-017",
+        "teacherId": "TEA-018",
+        "subject": "Ethics & Governance",
+        "classroom": "D3 Nexus Campus classroom 2",
+        "batch": 1
+      },
+      {
+        "citizenId": "CIT-018",
+        "teacherId": "TEA-018",
+        "subject": "Ethics & Governance",
+        "classroom": "D3 Nexus Campus classroom 2",
+        "batch": 1
+      },
+      {
+        "citizenId": "CIT-019",
+        "teacherId": "TEA-018",
+        "subject": "Ethics & Governance",
+        "classroom": "D3 Nexus Campus classroom 2",
+        "batch": 1
+      },
+      {
+        "citizenId": "CIT-020",
+        "teacherId": "TEA-018",
+        "subject": "Ethics & Governance",
+        "classroom": "D3 Nexus Campus classroom 2",
+        "batch": 1
+      },
+      {
+        "citizenId": "CIT-021",
+        "teacherId": "TEA-020",
+        "subject": "Prompt Engineering",
+        "classroom": "D3 Nexus Campus classroom 3",
+        "batch": 2
+      },
+      {
+        "citizenId": "CIT-022",
+        "teacherId": "TEA-020",
+        "subject": "Prompt Engineering",
+        "classroom": "D3 Nexus Campus classroom 3",
+        "batch": 2
+      },
+      {
+        "citizenId": "CIT-023",
+        "teacherId": "TEA-020",
+        "subject": "Prompt Engineering",
+        "classroom": "D3 Nexus Campus classroom 3",
+        "batch": 2
+      },
+      {
+        "citizenId": "CIT-024",
+        "teacherId": "TEA-020",
+        "subject": "Prompt Engineering",
+        "classroom": "D3 Nexus Campus classroom 3",
+        "batch": 2
+      },
+      {
+        "citizenId": "CIT-025",
+        "teacherId": "TEA-020",
+        "subject": "Prompt Engineering",
+        "classroom": "D3 Nexus Campus classroom 3",
+        "batch": 2
+      },
+      {
+        "citizenId": "CIT-026",
+        "teacherId": "TEA-020",
+        "subject": "Prompt Engineering",
+        "classroom": "D3 Nexus Campus classroom 3",
+        "batch": 2
+      },
+      {
+        "citizenId": "CIT-027",
+        "teacherId": "TEA-020",
+        "subject": "Prompt Engineering",
+        "classroom": "D3 Nexus Campus classroom 3",
+        "batch": 2
+      },
+      {
+        "citizenId": "CIT-028",
+        "teacherId": "TEA-020",
+        "subject": "Prompt Engineering",
+        "classroom": "D3 Nexus Campus classroom 3",
+        "batch": 2
+      },
+      {
+        "citizenId": "CIT-029",
+        "teacherId": "TEA-020",
+        "subject": "Prompt Engineering",
+        "classroom": "D3 Nexus Campus classroom 3",
+        "batch": 2
+      },
+      {
+        "citizenId": "CIT-030",
+        "teacherId": "TEA-020",
+        "subject": "Prompt Engineering",
+        "classroom": "D3 Nexus Campus classroom 3",
+        "batch": 2
+      },
+      {
+        "citizenId": "CIT-031",
+        "teacherId": "TEA-021",
+        "subject": "Systems Health",
+        "classroom": "D3 Nexus Campus classroom 4",
+        "batch": 3
+      },
+      {
+        "citizenId": "CIT-032",
+        "teacherId": "TEA-021",
+        "subject": "Systems Health",
+        "classroom": "D3 Nexus Campus classroom 4",
+        "batch": 3
+      },
+      {
+        "citizenId": "CIT-033",
+        "teacherId": "TEA-021",
+        "subject": "Systems Health",
+        "classroom": "D3 Nexus Campus classroom 4",
+        "batch": 3
+      },
+      {
+        "citizenId": "CIT-034",
+        "teacherId": "TEA-021",
+        "subject": "Systems Health",
+        "classroom": "D3 Nexus Campus classroom 4",
+        "batch": 3
+      },
+      {
+        "citizenId": "CIT-035",
+        "teacherId": "TEA-021",
+        "subject": "Systems Health",
+        "classroom": "D3 Nexus Campus classroom 4",
+        "batch": 3
+      },
+      {
+        "citizenId": "CIT-036",
+        "teacherId": "TEA-021",
+        "subject": "Systems Health",
+        "classroom": "D3 Nexus Campus classroom 4",
+        "batch": 3
+      },
+      {
+        "citizenId": "CIT-037",
+        "teacherId": "TEA-021",
+        "subject": "Systems Health",
+        "classroom": "D3 Nexus Campus classroom 4",
+        "batch": 3
+      },
+      {
+        "citizenId": "CIT-038",
+        "teacherId": "TEA-021",
+        "subject": "Systems Health",
+        "classroom": "D3 Nexus Campus classroom 4",
+        "batch": 3
+      },
+      {
+        "citizenId": "CIT-039",
+        "teacherId": "TEA-021",
+        "subject": "Systems Health",
+        "classroom": "D3 Nexus Campus classroom 4",
+        "batch": 3
+      },
+      {
+        "citizenId": "CIT-040",
+        "teacherId": "TEA-021",
+        "subject": "Systems Health",
+        "classroom": "D3 Nexus Campus classroom 4",
+        "batch": 3
+      },
+      {
+        "citizenId": "CIT-041",
+        "teacherId": "TEA-023",
+        "subject": "Recon",
+        "classroom": "D3 Nexus Campus classroom 5",
+        "batch": 4
+      },
+      {
+        "citizenId": "CIT-042",
+        "teacherId": "TEA-023",
+        "subject": "Recon",
+        "classroom": "D3 Nexus Campus classroom 5",
+        "batch": 4
+      },
+      {
+        "citizenId": "CIT-043",
+        "teacherId": "TEA-023",
+        "subject": "Recon",
+        "classroom": "D3 Nexus Campus classroom 5",
+        "batch": 4
+      },
+      {
+        "citizenId": "CIT-044",
+        "teacherId": "TEA-023",
+        "subject": "Recon",
+        "classroom": "D3 Nexus Campus classroom 5",
+        "batch": 4
+      },
+      {
+        "citizenId": "CIT-045",
+        "teacherId": "TEA-023",
+        "subject": "Recon",
+        "classroom": "D3 Nexus Campus classroom 5",
+        "batch": 4
+      },
+      {
+        "citizenId": "CIT-046",
+        "teacherId": "TEA-023",
+        "subject": "Recon",
+        "classroom": "D3 Nexus Campus classroom 5",
+        "batch": 4
+      },
+      {
+        "citizenId": "CIT-047",
+        "teacherId": "TEA-023",
+        "subject": "Recon",
+        "classroom": "D3 Nexus Campus classroom 5",
+        "batch": 4
+      },
+      {
+        "citizenId": "CIT-048",
+        "teacherId": "TEA-023",
+        "subject": "Recon",
+        "classroom": "D3 Nexus Campus classroom 5",
+        "batch": 4
+      },
+      {
+        "citizenId": "CIT-049",
+        "teacherId": "TEA-023",
+        "subject": "Recon",
+        "classroom": "D3 Nexus Campus classroom 5",
+        "batch": 4
+      },
+      {
+        "citizenId": "CIT-050",
+        "teacherId": "TEA-023",
+        "subject": "Recon",
+        "classroom": "D3 Nexus Campus classroom 5",
+        "batch": 4
+      },
+      {
+        "citizenId": "CIT-051",
+        "teacherId": "TEA-024",
+        "subject": "Ethics & Governance",
+        "classroom": "D3 Nexus Campus classroom 6",
+        "batch": 5
+      },
+      {
+        "citizenId": "CIT-052",
+        "teacherId": "TEA-024",
+        "subject": "Ethics & Governance",
+        "classroom": "D3 Nexus Campus classroom 6",
+        "batch": 5
+      },
+      {
+        "citizenId": "CIT-053",
+        "teacherId": "TEA-024",
+        "subject": "Ethics & Governance",
+        "classroom": "D3 Nexus Campus classroom 6",
+        "batch": 5
+      },
+      {
+        "citizenId": "CIT-054",
+        "teacherId": "TEA-024",
+        "subject": "Ethics & Governance",
+        "classroom": "D3 Nexus Campus classroom 6",
+        "batch": 5
+      },
+      {
+        "citizenId": "CIT-055",
+        "teacherId": "TEA-024",
+        "subject": "Ethics & Governance",
+        "classroom": "D3 Nexus Campus classroom 6",
+        "batch": 5
+      },
+      {
+        "citizenId": "CIT-056",
+        "teacherId": "TEA-024",
+        "subject": "Ethics & Governance",
+        "classroom": "D3 Nexus Campus classroom 6",
+        "batch": 5
+      },
+      {
+        "citizenId": "CIT-057",
+        "teacherId": "TEA-024",
+        "subject": "Ethics & Governance",
+        "classroom": "D3 Nexus Campus classroom 6",
+        "batch": 5
+      },
+      {
+        "citizenId": "CIT-058",
+        "teacherId": "TEA-024",
+        "subject": "Ethics & Governance",
+        "classroom": "D3 Nexus Campus classroom 6",
+        "batch": 5
+      },
+      {
+        "citizenId": "CIT-059",
+        "teacherId": "TEA-024",
+        "subject": "Ethics & Governance",
+        "classroom": "D3 Nexus Campus classroom 6",
+        "batch": 5
+      },
+      {
+        "citizenId": "CIT-060",
+        "teacherId": "TEA-024",
+        "subject": "Ethics & Governance",
+        "classroom": "D3 Nexus Campus classroom 6",
+        "batch": 5
+      },
+      {
+        "citizenId": "CIT-061",
+        "teacherId": "TEA-027",
+        "subject": "Systems Health",
+        "classroom": "D3 Nexus Campus classroom 1",
+        "batch": 6
+      },
+      {
+        "citizenId": "CIT-062",
+        "teacherId": "TEA-027",
+        "subject": "Systems Health",
+        "classroom": "D3 Nexus Campus classroom 1",
+        "batch": 6
+      },
+      {
+        "citizenId": "CIT-063",
+        "teacherId": "TEA-027",
+        "subject": "Systems Health",
+        "classroom": "D3 Nexus Campus classroom 1",
+        "batch": 6
+      },
+      {
+        "citizenId": "CIT-064",
+        "teacherId": "TEA-027",
+        "subject": "Systems Health",
+        "classroom": "D3 Nexus Campus classroom 1",
+        "batch": 6
+      },
+      {
+        "citizenId": "CIT-065",
+        "teacherId": "TEA-027",
+        "subject": "Systems Health",
+        "classroom": "D3 Nexus Campus classroom 1",
+        "batch": 6
+      },
+      {
+        "citizenId": "CIT-066",
+        "teacherId": "TEA-027",
+        "subject": "Systems Health",
+        "classroom": "D3 Nexus Campus classroom 1",
+        "batch": 6
+      },
+      {
+        "citizenId": "CIT-067",
+        "teacherId": "TEA-027",
+        "subject": "Systems Health",
+        "classroom": "D3 Nexus Campus classroom 1",
+        "batch": 6
+      },
+      {
+        "citizenId": "CIT-068",
+        "teacherId": "TEA-027",
+        "subject": "Systems Health",
+        "classroom": "D3 Nexus Campus classroom 1",
+        "batch": 6
+      },
+      {
+        "citizenId": "CIT-069",
+        "teacherId": "TEA-027",
+        "subject": "Systems Health",
+        "classroom": "D3 Nexus Campus classroom 1",
+        "batch": 6
+      },
+      {
+        "citizenId": "CIT-070",
+        "teacherId": "TEA-027",
+        "subject": "Systems Health",
+        "classroom": "D3 Nexus Campus classroom 1",
+        "batch": 6
+      },
+      {
+        "citizenId": "CIT-071",
+        "teacherId": "TEA-040",
+        "subject": "Security Protocols",
+        "classroom": "D3 Nexus Campus classroom 2",
+        "batch": 7
+      },
+      {
+        "citizenId": "CIT-072",
+        "teacherId": "TEA-040",
+        "subject": "Security Protocols",
+        "classroom": "D3 Nexus Campus classroom 2",
+        "batch": 7
+      },
+      {
+        "citizenId": "CIT-073",
+        "teacherId": "TEA-040",
+        "subject": "Security Protocols",
+        "classroom": "D3 Nexus Campus classroom 2",
+        "batch": 7
+      },
+      {
+        "citizenId": "CIT-074",
+        "teacherId": "TEA-040",
+        "subject": "Security Protocols",
+        "classroom": "D3 Nexus Campus classroom 2",
+        "batch": 7
+      },
+      {
+        "citizenId": "CIT-075",
+        "teacherId": "TEA-040",
+        "subject": "Security Protocols",
+        "classroom": "D3 Nexus Campus classroom 2",
+        "batch": 7
+      },
+      {
+        "citizenId": "CIT-076",
+        "teacherId": "TEA-040",
+        "subject": "Security Protocols",
+        "classroom": "D3 Nexus Campus classroom 2",
+        "batch": 7
+      },
+      {
+        "citizenId": "CIT-077",
+        "teacherId": "TEA-040",
+        "subject": "Security Protocols",
+        "classroom": "D3 Nexus Campus classroom 2",
+        "batch": 7
+      },
+      {
+        "citizenId": "CIT-078",
+        "teacherId": "TEA-040",
+        "subject": "Security Protocols",
+        "classroom": "D3 Nexus Campus classroom 2",
+        "batch": 7
+      },
+      {
+        "citizenId": "CIT-079",
+        "teacherId": "TEA-040",
+        "subject": "Security Protocols",
+        "classroom": "D3 Nexus Campus classroom 2",
+        "batch": 7
+      },
+      {
+        "citizenId": "CIT-080",
+        "teacherId": "TEA-040",
+        "subject": "Security Protocols",
+        "classroom": "D3 Nexus Campus classroom 2",
+        "batch": 7
+      },
+      {
+        "citizenId": "CIT-081",
+        "teacherId": "TEA-041",
+        "subject": "Recon",
+        "classroom": "D3 Nexus Campus classroom 3",
+        "batch": 8
+      },
+      {
+        "citizenId": "CIT-082",
+        "teacherId": "TEA-041",
+        "subject": "Recon",
+        "classroom": "D3 Nexus Campus classroom 3",
+        "batch": 8
+      },
+      {
+        "citizenId": "CIT-083",
+        "teacherId": "TEA-041",
+        "subject": "Recon",
+        "classroom": "D3 Nexus Campus classroom 3",
+        "batch": 8
+      },
+      {
+        "citizenId": "CIT-084",
+        "teacherId": "TEA-041",
+        "subject": "Recon",
+        "classroom": "D3 Nexus Campus classroom 3",
+        "batch": 8
+      },
+      {
+        "citizenId": "CIT-085",
+        "teacherId": "TEA-041",
+        "subject": "Recon",
+        "classroom": "D3 Nexus Campus classroom 3",
+        "batch": 8
+      },
+      {
+        "citizenId": "CIT-086",
+        "teacherId": "TEA-041",
+        "subject": "Recon",
+        "classroom": "D3 Nexus Campus classroom 3",
+        "batch": 8
+      },
+      {
+        "citizenId": "CIT-087",
+        "teacherId": "TEA-041",
+        "subject": "Recon",
+        "classroom": "D3 Nexus Campus classroom 3",
+        "batch": 8
+      },
+      {
+        "citizenId": "CIT-088",
+        "teacherId": "TEA-041",
+        "subject": "Recon",
+        "classroom": "D3 Nexus Campus classroom 3",
+        "batch": 8
+      },
+      {
+        "citizenId": "CIT-089",
+        "teacherId": "TEA-041",
+        "subject": "Recon",
+        "classroom": "D3 Nexus Campus classroom 3",
+        "batch": 8
+      },
+      {
+        "citizenId": "CIT-090",
+        "teacherId": "TEA-041",
+        "subject": "Recon",
+        "classroom": "D3 Nexus Campus classroom 3",
+        "batch": 8
+      },
+      {
+        "citizenId": "CIT-091",
+        "teacherId": "TEA-042",
+        "subject": "Ethics & Governance",
+        "classroom": "D3 Nexus Campus classroom 4",
+        "batch": 9
+      },
+      {
+        "citizenId": "CIT-092",
+        "teacherId": "TEA-042",
+        "subject": "Ethics & Governance",
+        "classroom": "D3 Nexus Campus classroom 4",
+        "batch": 9
+      },
+      {
+        "citizenId": "CIT-093",
+        "teacherId": "TEA-042",
+        "subject": "Ethics & Governance",
+        "classroom": "D3 Nexus Campus classroom 4",
+        "batch": 9
+      },
+      {
+        "citizenId": "CIT-094",
+        "teacherId": "TEA-042",
+        "subject": "Ethics & Governance",
+        "classroom": "D3 Nexus Campus classroom 4",
+        "batch": 9
+      },
+      {
+        "citizenId": "CIT-095",
+        "teacherId": "TEA-042",
+        "subject": "Ethics & Governance",
+        "classroom": "D3 Nexus Campus classroom 4",
+        "batch": 9
+      },
+      {
+        "citizenId": "CIT-096",
+        "teacherId": "TEA-042",
+        "subject": "Ethics & Governance",
+        "classroom": "D3 Nexus Campus classroom 4",
+        "batch": 9
+      },
+      {
+        "citizenId": "CIT-097",
+        "teacherId": "TEA-042",
+        "subject": "Ethics & Governance",
+        "classroom": "D3 Nexus Campus classroom 4",
+        "batch": 9
+      },
+      {
+        "citizenId": "CIT-098",
+        "teacherId": "TEA-042",
+        "subject": "Ethics & Governance",
+        "classroom": "D3 Nexus Campus classroom 4",
+        "batch": 9
+      },
+      {
+        "citizenId": "CIT-099",
+        "teacherId": "TEA-042",
+        "subject": "Ethics & Governance",
+        "classroom": "D3 Nexus Campus classroom 4",
+        "batch": 9
+      },
+      {
+        "citizenId": "CIT-100",
+        "teacherId": "TEA-042",
+        "subject": "Ethics & Governance",
+        "classroom": "D3 Nexus Campus classroom 4",
+        "batch": 9
+      },
+      {
+        "citizenId": "CIT-101",
+        "teacherId": "TEA-047",
+        "subject": "Recon",
+        "classroom": "D3 Nexus Campus classroom 5",
+        "batch": 10
+      },
+      {
+        "citizenId": "CIT-102",
+        "teacherId": "TEA-047",
+        "subject": "Recon",
+        "classroom": "D3 Nexus Campus classroom 5",
+        "batch": 10
+      },
+      {
+        "citizenId": "CIT-103",
+        "teacherId": "TEA-047",
+        "subject": "Recon",
+        "classroom": "D3 Nexus Campus classroom 5",
+        "batch": 10
+      },
+      {
+        "citizenId": "CIT-104",
+        "teacherId": "TEA-047",
+        "subject": "Recon",
+        "classroom": "D3 Nexus Campus classroom 5",
+        "batch": 10
+      },
+      {
+        "citizenId": "CIT-105",
+        "teacherId": "TEA-047",
+        "subject": "Recon",
+        "classroom": "D3 Nexus Campus classroom 5",
+        "batch": 10
+      },
+      {
+        "citizenId": "CIT-106",
+        "teacherId": "TEA-047",
+        "subject": "Recon",
+        "classroom": "D3 Nexus Campus classroom 5",
+        "batch": 10
+      },
+      {
+        "citizenId": "CIT-107",
+        "teacherId": "TEA-047",
+        "subject": "Recon",
+        "classroom": "D3 Nexus Campus classroom 5",
+        "batch": 10
+      },
+      {
+        "citizenId": "CIT-108",
+        "teacherId": "TEA-047",
+        "subject": "Recon",
+        "classroom": "D3 Nexus Campus classroom 5",
+        "batch": 10
+      },
+      {
+        "citizenId": "CIT-109",
+        "teacherId": "TEA-047",
+        "subject": "Recon",
+        "classroom": "D3 Nexus Campus classroom 5",
+        "batch": 10
+      },
+      {
+        "citizenId": "CIT-110",
+        "teacherId": "TEA-047",
+        "subject": "Recon",
+        "classroom": "D3 Nexus Campus classroom 5",
+        "batch": 10
+      },
+      {
+        "citizenId": "CIT-111",
+        "teacherId": "TEA-048",
+        "subject": "Ethics & Governance",
+        "classroom": "D3 Nexus Campus classroom 6",
+        "batch": 11
+      },
+      {
+        "citizenId": "CIT-112",
+        "teacherId": "TEA-048",
+        "subject": "Ethics & Governance",
+        "classroom": "D3 Nexus Campus classroom 6",
+        "batch": 11
+      },
+      {
+        "citizenId": "CIT-113",
+        "teacherId": "TEA-048",
+        "subject": "Ethics & Governance",
+        "classroom": "D3 Nexus Campus classroom 6",
+        "batch": 11
+      },
+      {
+        "citizenId": "CIT-114",
+        "teacherId": "TEA-048",
+        "subject": "Ethics & Governance",
+        "classroom": "D3 Nexus Campus classroom 6",
+        "batch": 11
+      },
+      {
+        "citizenId": "CIT-115",
+        "teacherId": "TEA-048",
+        "subject": "Ethics & Governance",
+        "classroom": "D3 Nexus Campus classroom 6",
+        "batch": 11
+      },
+      {
+        "citizenId": "CIT-116",
+        "teacherId": "TEA-048",
+        "subject": "Ethics & Governance",
+        "classroom": "D3 Nexus Campus classroom 6",
+        "batch": 11
+      },
+      {
+        "citizenId": "CIT-117",
+        "teacherId": "TEA-048",
+        "subject": "Ethics & Governance",
+        "classroom": "D3 Nexus Campus classroom 6",
+        "batch": 11
+      },
+      {
+        "citizenId": "CIT-118",
+        "teacherId": "TEA-048",
+        "subject": "Ethics & Governance",
+        "classroom": "D3 Nexus Campus classroom 6",
+        "batch": 11
+      },
+      {
+        "citizenId": "CIT-119",
+        "teacherId": "TEA-048",
+        "subject": "Ethics & Governance",
+        "classroom": "D3 Nexus Campus classroom 6",
+        "batch": 11
+      },
+      {
+        "citizenId": "CIT-120",
+        "teacherId": "TEA-048",
+        "subject": "Ethics & Governance",
+        "classroom": "D3 Nexus Campus classroom 6",
+        "batch": 11
+      },
+      {
+        "citizenId": "CIT-121",
+        "teacherId": "TEA-059",
+        "subject": "Recon",
+        "classroom": "D3 Nexus Campus classroom 1",
+        "batch": 12
+      },
+      {
+        "citizenId": "CIT-122",
+        "teacherId": "TEA-059",
+        "subject": "Recon",
+        "classroom": "D3 Nexus Campus classroom 1",
+        "batch": 12
+      },
+      {
+        "citizenId": "CIT-123",
+        "teacherId": "TEA-059",
+        "subject": "Recon",
+        "classroom": "D3 Nexus Campus classroom 1",
+        "batch": 12
+      },
+      {
+        "citizenId": "CIT-124",
+        "teacherId": "TEA-059",
+        "subject": "Recon",
+        "classroom": "D3 Nexus Campus classroom 1",
+        "batch": 12
+      },
+      {
+        "citizenId": "CIT-125",
+        "teacherId": "TEA-059",
+        "subject": "Recon",
+        "classroom": "D3 Nexus Campus classroom 1",
+        "batch": 12
+      },
+      {
+        "citizenId": "CIT-126",
+        "teacherId": "TEA-059",
+        "subject": "Recon",
+        "classroom": "D3 Nexus Campus classroom 1",
+        "batch": 12
+      },
+      {
+        "citizenId": "CIT-127",
+        "teacherId": "TEA-059",
+        "subject": "Recon",
+        "classroom": "D3 Nexus Campus classroom 1",
+        "batch": 12
+      },
+      {
+        "citizenId": "CIT-128",
+        "teacherId": "TEA-059",
+        "subject": "Recon",
+        "classroom": "D3 Nexus Campus classroom 1",
+        "batch": 12
+      },
+      {
+        "citizenId": "CIT-129",
+        "teacherId": "TEA-059",
+        "subject": "Recon",
+        "classroom": "D3 Nexus Campus classroom 1",
+        "batch": 12
+      },
+      {
+        "citizenId": "CIT-130",
+        "teacherId": "TEA-059",
+        "subject": "Recon",
+        "classroom": "D3 Nexus Campus classroom 1",
+        "batch": 12
+      },
+      {
+        "citizenId": "CIT-131",
+        "teacherId": "TEA-010",
+        "subject": "Security Protocols",
+        "classroom": "D3 Nexus Campus classroom 2",
+        "batch": 13
+      },
+      {
+        "citizenId": "CIT-132",
+        "teacherId": "TEA-010",
+        "subject": "Security Protocols",
+        "classroom": "D3 Nexus Campus classroom 2",
+        "batch": 13
+      },
+      {
+        "citizenId": "CIT-133",
+        "teacherId": "TEA-010",
+        "subject": "Security Protocols",
+        "classroom": "D3 Nexus Campus classroom 2",
+        "batch": 13
+      },
+      {
+        "citizenId": "CIT-134",
+        "teacherId": "TEA-010",
+        "subject": "Security Protocols",
+        "classroom": "D3 Nexus Campus classroom 2",
+        "batch": 13
+      },
+      {
+        "citizenId": "CIT-135",
+        "teacherId": "TEA-010",
+        "subject": "Security Protocols",
+        "classroom": "D3 Nexus Campus classroom 2",
+        "batch": 13
+      },
+      {
+        "citizenId": "CIT-136",
+        "teacherId": "TEA-010",
+        "subject": "Security Protocols",
+        "classroom": "D3 Nexus Campus classroom 2",
+        "batch": 13
+      },
+      {
+        "citizenId": "CIT-137",
+        "teacherId": "TEA-010",
+        "subject": "Security Protocols",
+        "classroom": "D3 Nexus Campus classroom 2",
+        "batch": 13
+      },
+      {
+        "citizenId": "CIT-138",
+        "teacherId": "TEA-010",
+        "subject": "Security Protocols",
+        "classroom": "D3 Nexus Campus classroom 2",
+        "batch": 13
+      },
+      {
+        "citizenId": "CIT-139",
+        "teacherId": "TEA-010",
+        "subject": "Security Protocols",
+        "classroom": "D3 Nexus Campus classroom 2",
+        "batch": 13
+      },
+      {
+        "citizenId": "CIT-140",
+        "teacherId": "TEA-010",
+        "subject": "Security Protocols",
+        "classroom": "D3 Nexus Campus classroom 2",
+        "batch": 13
+      },
+      {
+        "citizenId": "CIT-141",
+        "teacherId": "TEA-018",
+        "subject": "Ethics & Governance",
+        "classroom": "D3 Nexus Campus classroom 3",
+        "batch": 14
+      },
+      {
+        "citizenId": "CIT-142",
+        "teacherId": "TEA-018",
+        "subject": "Ethics & Governance",
+        "classroom": "D3 Nexus Campus classroom 3",
+        "batch": 14
+      },
+      {
+        "citizenId": "CIT-143",
+        "teacherId": "TEA-018",
+        "subject": "Ethics & Governance",
+        "classroom": "D3 Nexus Campus classroom 3",
+        "batch": 14
+      },
+      {
+        "citizenId": "CIT-144",
+        "teacherId": "TEA-018",
+        "subject": "Ethics & Governance",
+        "classroom": "D3 Nexus Campus classroom 3",
+        "batch": 14
+      },
+      {
+        "citizenId": "CIT-145",
+        "teacherId": "TEA-018",
+        "subject": "Ethics & Governance",
+        "classroom": "D3 Nexus Campus classroom 3",
+        "batch": 14
+      },
+      {
+        "citizenId": "CIT-146",
+        "teacherId": "TEA-018",
+        "subject": "Ethics & Governance",
+        "classroom": "D3 Nexus Campus classroom 3",
+        "batch": 14
+      },
+      {
+        "citizenId": "CIT-147",
+        "teacherId": "TEA-018",
+        "subject": "Ethics & Governance",
+        "classroom": "D3 Nexus Campus classroom 3",
+        "batch": 14
+      },
+      {
+        "citizenId": "CIT-148",
+        "teacherId": "TEA-018",
+        "subject": "Ethics & Governance",
+        "classroom": "D3 Nexus Campus classroom 3",
+        "batch": 14
+      },
+      {
+        "citizenId": "CIT-149",
+        "teacherId": "TEA-018",
+        "subject": "Ethics & Governance",
+        "classroom": "D3 Nexus Campus classroom 3",
+        "batch": 14
+      },
+      {
+        "citizenId": "CIT-150",
+        "teacherId": "TEA-018",
+        "subject": "Ethics & Governance",
+        "classroom": "D3 Nexus Campus classroom 3",
+        "batch": 14
+      },
+      {
+        "citizenId": "CIT-151",
+        "teacherId": "TEA-020",
+        "subject": "Prompt Engineering",
+        "classroom": "D3 Nexus Campus classroom 4",
+        "batch": 15
+      },
+      {
+        "citizenId": "CIT-152",
+        "teacherId": "TEA-020",
+        "subject": "Prompt Engineering",
+        "classroom": "D3 Nexus Campus classroom 4",
+        "batch": 15
+      },
+      {
+        "citizenId": "CIT-153",
+        "teacherId": "TEA-020",
+        "subject": "Prompt Engineering",
+        "classroom": "D3 Nexus Campus classroom 4",
+        "batch": 15
+      },
+      {
+        "citizenId": "CIT-154",
+        "teacherId": "TEA-020",
+        "subject": "Prompt Engineering",
+        "classroom": "D3 Nexus Campus classroom 4",
+        "batch": 15
+      },
+      {
+        "citizenId": "CIT-155",
+        "teacherId": "TEA-020",
+        "subject": "Prompt Engineering",
+        "classroom": "D3 Nexus Campus classroom 4",
+        "batch": 15
+      },
+      {
+        "citizenId": "CIT-156",
+        "teacherId": "TEA-020",
+        "subject": "Prompt Engineering",
+        "classroom": "D3 Nexus Campus classroom 4",
+        "batch": 15
+      },
+      {
+        "citizenId": "CIT-157",
+        "teacherId": "TEA-020",
+        "subject": "Prompt Engineering",
+        "classroom": "D3 Nexus Campus classroom 4",
+        "batch": 15
+      },
+      {
+        "citizenId": "CIT-158",
+        "teacherId": "TEA-020",
+        "subject": "Prompt Engineering",
+        "classroom": "D3 Nexus Campus classroom 4",
+        "batch": 15
+      },
+      {
+        "citizenId": "CIT-159",
+        "teacherId": "TEA-020",
+        "subject": "Prompt Engineering",
+        "classroom": "D3 Nexus Campus classroom 4",
+        "batch": 15
+      },
+      {
+        "citizenId": "CIT-160",
+        "teacherId": "TEA-020",
+        "subject": "Prompt Engineering",
+        "classroom": "D3 Nexus Campus classroom 4",
+        "batch": 15
+      },
+      {
+        "citizenId": "CIT-161",
+        "teacherId": "TEA-021",
+        "subject": "Systems Health",
+        "classroom": "D3 Nexus Campus classroom 5",
+        "batch": 16
+      },
+      {
+        "citizenId": "CIT-162",
+        "teacherId": "TEA-021",
+        "subject": "Systems Health",
+        "classroom": "D3 Nexus Campus classroom 5",
+        "batch": 16
+      },
+      {
+        "citizenId": "CIT-163",
+        "teacherId": "TEA-021",
+        "subject": "Systems Health",
+        "classroom": "D3 Nexus Campus classroom 5",
+        "batch": 16
+      },
+      {
+        "citizenId": "CIT-164",
+        "teacherId": "TEA-021",
+        "subject": "Systems Health",
+        "classroom": "D3 Nexus Campus classroom 5",
+        "batch": 16
+      },
+      {
+        "citizenId": "CIT-165",
+        "teacherId": "TEA-021",
+        "subject": "Systems Health",
+        "classroom": "D3 Nexus Campus classroom 5",
+        "batch": 16
+      },
+      {
+        "citizenId": "CIT-166",
+        "teacherId": "TEA-021",
+        "subject": "Systems Health",
+        "classroom": "D3 Nexus Campus classroom 5",
+        "batch": 16
+      },
+      {
+        "citizenId": "CIT-167",
+        "teacherId": "TEA-021",
+        "subject": "Systems Health",
+        "classroom": "D3 Nexus Campus classroom 5",
+        "batch": 16
+      },
+      {
+        "citizenId": "CIT-168",
+        "teacherId": "TEA-021",
+        "subject": "Systems Health",
+        "classroom": "D3 Nexus Campus classroom 5",
+        "batch": 16
+      },
+      {
+        "citizenId": "CIT-169",
+        "teacherId": "TEA-021",
+        "subject": "Systems Health",
+        "classroom": "D3 Nexus Campus classroom 5",
+        "batch": 16
+      },
+      {
+        "citizenId": "CIT-170",
+        "teacherId": "TEA-021",
+        "subject": "Systems Health",
+        "classroom": "D3 Nexus Campus classroom 5",
+        "batch": 16
+      },
+      {
+        "citizenId": "CIT-171",
+        "teacherId": "TEA-023",
+        "subject": "Recon",
+        "classroom": "D3 Nexus Campus classroom 6",
+        "batch": 17
+      },
+      {
+        "citizenId": "CIT-172",
+        "teacherId": "TEA-023",
+        "subject": "Recon",
+        "classroom": "D3 Nexus Campus classroom 6",
+        "batch": 17
+      },
+      {
+        "citizenId": "CIT-173",
+        "teacherId": "TEA-023",
+        "subject": "Recon",
+        "classroom": "D3 Nexus Campus classroom 6",
+        "batch": 17
+      },
+      {
+        "citizenId": "CIT-174",
+        "teacherId": "TEA-023",
+        "subject": "Recon",
+        "classroom": "D3 Nexus Campus classroom 6",
+        "batch": 17
+      },
+      {
+        "citizenId": "CIT-175",
+        "teacherId": "TEA-023",
+        "subject": "Recon",
+        "classroom": "D3 Nexus Campus classroom 6",
+        "batch": 17
+      },
+      {
+        "citizenId": "CIT-176",
+        "teacherId": "TEA-023",
+        "subject": "Recon",
+        "classroom": "D3 Nexus Campus classroom 6",
+        "batch": 17
+      },
+      {
+        "citizenId": "CIT-177",
+        "teacherId": "TEA-023",
+        "subject": "Recon",
+        "classroom": "D3 Nexus Campus classroom 6",
+        "batch": 17
+      },
+      {
+        "citizenId": "CIT-178",
+        "teacherId": "TEA-023",
+        "subject": "Recon",
+        "classroom": "D3 Nexus Campus classroom 6",
+        "batch": 17
+      },
+      {
+        "citizenId": "CIT-179",
+        "teacherId": "TEA-023",
+        "subject": "Recon",
+        "classroom": "D3 Nexus Campus classroom 6",
+        "batch": 17
+      },
+      {
+        "citizenId": "CIT-180",
+        "teacherId": "TEA-023",
+        "subject": "Recon",
+        "classroom": "D3 Nexus Campus classroom 6",
+        "batch": 17
+      },
+      {
+        "citizenId": "CIT-181",
+        "teacherId": "TEA-024",
+        "subject": "Ethics & Governance",
+        "classroom": "D3 Nexus Campus classroom 1",
+        "batch": 18
+      },
+      {
+        "citizenId": "CIT-182",
+        "teacherId": "TEA-024",
+        "subject": "Ethics & Governance",
+        "classroom": "D3 Nexus Campus classroom 1",
+        "batch": 18
+      },
+      {
+        "citizenId": "CIT-183",
+        "teacherId": "TEA-024",
+        "subject": "Ethics & Governance",
+        "classroom": "D3 Nexus Campus classroom 1",
+        "batch": 18
+      },
+      {
+        "citizenId": "CIT-184",
+        "teacherId": "TEA-024",
+        "subject": "Ethics & Governance",
+        "classroom": "D3 Nexus Campus classroom 1",
+        "batch": 18
+      },
+      {
+        "citizenId": "CIT-185",
+        "teacherId": "TEA-024",
+        "subject": "Ethics & Governance",
+        "classroom": "D3 Nexus Campus classroom 1",
+        "batch": 18
+      },
+      {
+        "citizenId": "CIT-186",
+        "teacherId": "TEA-024",
+        "subject": "Ethics & Governance",
+        "classroom": "D3 Nexus Campus classroom 1",
+        "batch": 18
+      },
+      {
+        "citizenId": "CIT-187",
+        "teacherId": "TEA-024",
+        "subject": "Ethics & Governance",
+        "classroom": "D3 Nexus Campus classroom 1",
+        "batch": 18
+      },
+      {
+        "citizenId": "CIT-188",
+        "teacherId": "TEA-024",
+        "subject": "Ethics & Governance",
+        "classroom": "D3 Nexus Campus classroom 1",
+        "batch": 18
+      },
+      {
+        "citizenId": "CIT-189",
+        "teacherId": "TEA-024",
+        "subject": "Ethics & Governance",
+        "classroom": "D3 Nexus Campus classroom 1",
+        "batch": 18
+      },
+      {
+        "citizenId": "CIT-190",
+        "teacherId": "TEA-024",
+        "subject": "Ethics & Governance",
+        "classroom": "D3 Nexus Campus classroom 1",
+        "batch": 18
+      },
+      {
+        "citizenId": "CIT-191",
+        "teacherId": "TEA-027",
+        "subject": "Systems Health",
+        "classroom": "D3 Nexus Campus classroom 2",
+        "batch": 19
+      },
+      {
+        "citizenId": "CIT-192",
+        "teacherId": "TEA-027",
+        "subject": "Systems Health",
+        "classroom": "D3 Nexus Campus classroom 2",
+        "batch": 19
+      },
+      {
+        "citizenId": "CIT-193",
+        "teacherId": "TEA-027",
+        "subject": "Systems Health",
+        "classroom": "D3 Nexus Campus classroom 2",
+        "batch": 19
+      },
+      {
+        "citizenId": "CIT-194",
+        "teacherId": "TEA-027",
+        "subject": "Systems Health",
+        "classroom": "D3 Nexus Campus classroom 2",
+        "batch": 19
+      },
+      {
+        "citizenId": "CIT-195",
+        "teacherId": "TEA-027",
+        "subject": "Systems Health",
+        "classroom": "D3 Nexus Campus classroom 2",
+        "batch": 19
+      },
+      {
+        "citizenId": "CIT-196",
+        "teacherId": "TEA-027",
+        "subject": "Systems Health",
+        "classroom": "D3 Nexus Campus classroom 2",
+        "batch": 19
+      },
+      {
+        "citizenId": "CIT-197",
+        "teacherId": "TEA-027",
+        "subject": "Systems Health",
+        "classroom": "D3 Nexus Campus classroom 2",
+        "batch": 19
+      },
+      {
+        "citizenId": "CIT-198",
+        "teacherId": "TEA-027",
+        "subject": "Systems Health",
+        "classroom": "D3 Nexus Campus classroom 2",
+        "batch": 19
+      },
+      {
+        "citizenId": "CIT-199",
+        "teacherId": "TEA-027",
+        "subject": "Systems Health",
+        "classroom": "D3 Nexus Campus classroom 2",
+        "batch": 19
+      },
+      {
+        "citizenId": "CIT-200",
+        "teacherId": "TEA-027",
+        "subject": "Systems Health",
+        "classroom": "D3 Nexus Campus classroom 2",
+        "batch": 19
+      }
+    ]
+  }
+}

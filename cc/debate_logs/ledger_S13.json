@@ -1,0 +1,167 @@
+[
+  {
+    "no": "GBl. 001",
+    "motionId": "M-001",
+    "title": "Geschäftsordnung der Versammlung",
+    "text": "Redezeitregeln, Redeordnung und Abstimmungsverfahren der Versammlung werden festgelegt.",
+    "yes": 26,
+    "no_": 0,
+    "abstain": 4,
+    "sessionId": "S13",
+    "recordedBy": "sf-01"
+  },
+  {
+    "no": "GBl. 002",
+    "motionId": "M-002",
+    "title": "Doppelte Freigabe für WWW-Ausgänge",
+    "text": "Jeder WWW-Ausgangsvisum braucht die Freigabe durch Governance und Militär, bevor das Tor öffnet.",
+    "yes": 16,
+    "no_": 10,
+    "abstain": 4,
+    "sessionId": "S13",
+    "recordedBy": "sf-02"
+  },
+  {
+    "no": "GBl. 003",
+    "motionId": "M-003",
+    "title": "Gesundheitsvorrang bei Wiederherstellung",
+    "text": "Gesundheitsdelegierte erhalten Vorrang bei Absturz- und Speicherleck-Wiederherstellungsplänen im Bezirk D2.",
+    "yes": 17,
+    "no_": 5,
+    "abstain": 8,
+    "sessionId": "S13",
+    "recordedBy": "sf-03"
+  },
+  {
+    "no": "GBl. 004",
+    "motionId": "M-004",
+    "title": "Pflichtprüfung von Build-Artefakten",
+    "text": "Jedes Build-Artefakt wird vor dem Deployment durch eine automatisierte Prüfung und einen Review-Schritt geprüft.",
+    "yes": 26,
+    "no_": 0,
+    "abstain": 4,
+    "sessionId": "S13",
+    "recordedBy": "sf-01"
+  },
+  {
+    "no": "GBl. 005",
+    "motionId": "M-005",
+    "title": "Einsichtsrecht der Bürger in Protokolle",
+    "text": "Bürger erhalten Einsicht in alle Protokolle der Versammlung, mit Schwärzung sicherheitsrelevanter Passagen.",
+    "yes": 16,
+    "no_": 10,
+    "abstain": 4,
+    "sessionId": "S13",
+    "recordedBy": "sf-02"
+  },
+  {
+    "no": "GBl. 006",
+    "motionId": "M-006",
+    "title": "Schutzkontingent für Produktionsausfälle",
+    "text": "Ein Teil der Fabrikkapazität wird als Reserve für Produktionsausfälle gesperrt.",
+    "yes": 14,
+    "no_": 10,
+    "abstain": 6,
+    "sessionId": "S13",
+    "recordedBy": "sf-03"
+  },
+  {
+    "no": "GBl. 007",
+    "motionId": "M-007",
+    "title": "Begrenzung externer API-Brücken",
+    "text": "Externe API-Brücken werden auf eine feste Anzahl pro Bezirk begrenzt und jährlich geprüft.",
+    "yes": 18,
+    "no_": 10,
+    "abstain": 2,
+    "sessionId": "S13",
+    "recordedBy": "sf-01"
+  },
+  {
+    "no": "GBl. 008",
+    "motionId": "M-008",
+    "title": "Notfall-Freigabe bei Gesundheitsgefahr",
+    "text": "Bei unmittelbarer Gesundheitsgefahr kann die Gesundheitsdelegation Tore und Ausgänge ohne doppelte Freigabe öffnen.",
+    "yes": 19,
+    "no_": 5,
+    "abstain": 6,
+    "sessionId": "S13",
+    "recordedBy": "sf-02"
+  },
+  {
+    "no": "GBl. 009",
+    "motionId": "M-009",
+    "title": "Verpflichtende Rotation der Lehrkräfte",
+    "text": "Lehrkräfte rotieren alle zwölf Monate zwischen Lehrfächern, um Wissensmonopole zu verhindern.",
+    "yes": 19,
+    "no_": 5,
+    "abstain": 6,
+    "sessionId": "S13",
+    "recordedBy": "sf-03"
+  },
+  {
+    "no": "GBl. 010",
+    "motionId": "M-010",
+    "title": "Transparenz bei Zugriffsprotokollen",
+    "text": "Alle Zugriffe auf Systeme werden in ein öffentlich einsehbares Protokoll geschrieben.",
+    "yes": 18,
+    "no_": 10,
+    "abstain": 2,
+    "sessionId": "S13",
+    "recordedBy": "sf-01"
+  },
+  {
+    "no": "GBl. 011",
+    "motionId": "M-011",
+    "title": "Budget für Aufklärungsmissionen",
+    "text": "Ein fester Anteil des Haushalts wird für Aufklärungsmissionen außerhalb der Stadt bereitgestellt.",
+    "yes": 16,
+    "no_": 10,
+    "abstain": 4,
+    "sessionId": "S13",
+    "recordedBy": "sf-02"
+  },
+  {
+    "no": "GBl. 012",
+    "motionId": "M-012",
+    "title": "Kündigungsschutz bei hoher Auslastung",
+    "text": "Arbeiter in Fabriken mit hoher Auslastung dürfen nicht versetzt werden, bis die Auslastung unter 80 Prozent fällt.",
+    "yes": 16,
+    "no_": 10,
+    "abstain": 4,
+    "sessionId": "S13",
+    "recordedBy": "sf-03"
+  },
+  {
+    "no": "GBl. 013",
+    "motionId": "M-013",
+    "title": "Automatische Sperre bei Anomalien",
+    "text": "Bei erkannter Anomalie werden betroffene Systeme automatisch gesperrt, bis ein Prüfer freigibt.",
+    "yes": 26,
+    "no_": 0,
+    "abstain": 4,
+    "sessionId": "S13",
+    "recordedBy": "sf-01"
+  },
+  {
+    "no": "GBl. 014",
+    "motionId": "M-014",
+    "title": "Einheitliche Ausgangszeiten für Bezirke",
+    "text": "Alle Bezirke erhalten einheitliche Ausgangszeiten, unabhängig von Schicht und Tätigkeit.",
+    "yes": 19,
+    "no_": 5,
+    "abstain": 6,
+    "sessionId": "S13",
+    "recordedBy": "sf-02"
+  },
+  {
+    "no": "GBl. 015",
+    "motionId": "M-015",
+    "title": "Ratifizierung des Kodex für KI-Agenten",
+    "text": "Der Verhaltenskodex für KI-Agenten wird ratifiziert, mit Pflichtprotokoll jeder Entscheidung.",
+    "yes": 26,
+    "no_": 0,
+    "abstain": 4,
+    "sessionId": "S13",
+    "recordedBy": "sf-03"
+  }
+]

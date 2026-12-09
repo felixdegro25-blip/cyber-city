@@ -1,0 +1,217 @@
+# Protokoll Sitzung S13 (simuliert)
+
+Hinweis: Simulierte Debatte, keine realen Ereignisse oder Nachrichten.
+
+- [1] gf-01 (PROTOCOL): Sitzung S13 eröffnet: Tagesplenum 13, Gesamtdebatte über M-001 bis M-015. Vorsitz: gf-01. Protokollführer: sf-01, sf-02, sf-03. Alle Redebeiträge werden auf Deutsch protokolliert.
+- [2] gf-01 (PROTOCOL): Verfahren: Antrag, Debatte, Abstimmung, Ratifizierung. Stimmen sind JA, NEIN oder ENTHALTUNG. Ein Antrag gilt als angenommen, wenn JA die NEIN-Stimmen übersteigt.
+- [3] gf-01 (PROTOCOL): Antrag M-001: Geschäftsordnung der Versammlung. Redezeitregeln, Redeordnung und Abstimmungsverfahren der Versammlung werden festgelegt. Antragsteller: gf-02.
+- [4] gf-02 (MOTION): Antrag M-001: Geschäftsordnung der Versammlung. Redezeitregeln, Redeordnung und Abstimmungsverfahren der Versammlung werden festgelegt.
+- [5] dl-industry-1 (SPEECH): [Industrie] Wir stimmen M-001 nur bedingt zu: Für Produktion, Lieferketten und Fabrikausstoß braucht es eine Ausnahmeregel.
+- [6] dl-security-1 (SPEECH): [Sicherheit] Wir unterstützen M-001, sofern Grenztor, Visa und militärische Prüfung geschützt bleibt.
+- [7] dl-tech-1 (SPEECH): [Technik] Wir unterstützen M-001, sofern Build-Pipeline, Schnittstellen und Systemintegrität geschützt bleibt.
+- [8] dl-citizens-1 (SPEECH): [Bürger] Wir unterstützen M-001, sofern Bürgerrechte, Bezirke und Bevölkerungswohl geschützt bleibt.
+- [9] dl-health-1 (SPEECH): [Gesundheit] Wir stimmen M-001 nur bedingt zu: Für medizinische Versorgung, Absturzwiederherstellung und Ressourcen braucht es eine Ausnahmeregel.
+- [10] dl-recon-1 (SPEECH): [Aufklärung] Wir unterstützen M-001, sofern externe Aufklärung und API-Brücken geschützt bleibt.
+- [11] dl-tech-1 (SPEECH): Fehlerhinweis zu M-001: Die Frist für Abstimmungen fehlt im Entwurf; ohne sie kann eine Sitzung unbegrenzt laufen.
+- [12] dl-security-1 (SPEECH): Abwägung zu M-001: Feste Redezeiten sichern Ordnung, können aber schnelle Krisenentscheidungen verzögern.
+- [13] dl-citizens-1 (CONSULT): Konsultation: Industrie und Technik wurden vor der Abstimmung zu M-001 konsultiert.
+- [14] gf-01 (VOTE_CALL): Abstimmung über M-001 wird eröffnet. Delegierte stimmen JA, NEIN oder ENTHALTUNG.
+- [15] sf-01 (VOTE_RESULT): Ergebnis M-001: JA 26, NEIN 0, ENTHALTUNG 4. ANGENOMMEN.
+- [16] sf-01 (RATIFY): Gesetz GBl. 001 ratifiziert: Geschäftsordnung der Versammlung.
+- [17] gf-01 (PROTOCOL): Antrag M-002: Doppelte Freigabe für WWW-Ausgänge. Jeder WWW-Ausgangsvisum braucht die Freigabe durch Governance und Militär, bevor das Tor öffnet. Antragsteller: gf-03.
+- [18] gf-03 (MOTION): Antrag M-002: Doppelte Freigabe für WWW-Ausgänge. Jeder WWW-Ausgangsvisum braucht die Freigabe durch Governance und Militär, bevor das Tor öffnet.
+- [19] dl-industry-1 (SPEECH): [Industrie] Wir lehnen M-002 ab, weil Produktion, Lieferketten und Fabrikausstoß dadurch gefährdet wird.
+- [20] dl-security-1 (SPEECH): [Sicherheit] Wir unterstützen M-002, sofern Grenztor, Visa und militärische Prüfung geschützt bleibt.
+- [21] dl-tech-1 (SPEECH): [Technik] Wir stimmen M-002 nur bedingt zu: Für Build-Pipeline, Schnittstellen und Systemintegrität braucht es eine Ausnahmeregel.
+- [22] dl-citizens-1 (SPEECH): [Bürger] Wir lehnen M-002 ab, weil Bürgerrechte, Bezirke und Bevölkerungswohl dadurch gefährdet wird.
+- [23] dl-health-1 (SPEECH): [Gesundheit] Wir stimmen M-002 nur bedingt zu: Für medizinische Versorgung, Absturzwiederherstellung und Ressourcen braucht es eine Ausnahmeregel.
+- [24] dl-recon-1 (SPEECH): [Aufklärung] Wir unterstützen M-002, sofern externe Aufklärung und API-Brücken geschützt bleibt.
+- [25] dl-tech-1 (SPEECH): Fehlerhinweis zu M-002: Das Visum läuft in der Prüfzeit ab, wenn die zweite Freigabe ausbleibt; die Ablauflogik ist unklar.
+- [26] dl-security-1 (SPEECH): Abwägung zu M-002: Doppelprüfung erhöht die Sicherheit, verlangsamt aber Ausgänge für Notfälle und Versorgung.
+- [27] dl-citizens-1 (CONSULT): Konsultation: Sicherheit und Gesundheit wurden vor der Abstimmung zu M-002 konsultiert.
+- [28] gf-01 (VOTE_CALL): Abstimmung über M-002 wird eröffnet. Delegierte stimmen JA, NEIN oder ENTHALTUNG.
+- [29] sf-02 (VOTE_RESULT): Ergebnis M-002: JA 16, NEIN 10, ENTHALTUNG 4. ANGENOMMEN.
+- [30] sf-02 (RATIFY): Gesetz GBl. 002 ratifiziert: Doppelte Freigabe für WWW-Ausgänge.
+- [31] gf-01 (PROTOCOL): Antrag M-003: Gesundheitsvorrang bei Wiederherstellung. Gesundheitsdelegierte erhalten Vorrang bei Absturz- und Speicherleck-Wiederherstellungsplänen im Bezirk D2. Antragsteller: gf-04.
+- [32] gf-04 (MOTION): Antrag M-003: Gesundheitsvorrang bei Wiederherstellung. Gesundheitsdelegierte erhalten Vorrang bei Absturz- und Speicherleck-Wiederherstellungsplänen im Bezirk D2.
+- [33] dl-industry-1 (SPEECH): [Industrie] Wir lehnen M-003 ab, weil Produktion, Lieferketten und Fabrikausstoß dadurch gefährdet wird.
+- [34] dl-security-1 (SPEECH): [Sicherheit] Wir stimmen M-003 nur bedingt zu: Für Grenztor, Visa und militärische Prüfung braucht es eine Ausnahmeregel.
+- [35] dl-tech-1 (SPEECH): [Technik] Wir stimmen M-003 nur bedingt zu: Für Build-Pipeline, Schnittstellen und Systemintegrität braucht es eine Ausnahmeregel.
+- [36] dl-citizens-1 (SPEECH): [Bürger] Wir unterstützen M-003, sofern Bürgerrechte, Bezirke und Bevölkerungswohl geschützt bleibt.
+- [37] dl-health-1 (SPEECH): [Gesundheit] Wir stimmen M-003 nur bedingt zu: Für medizinische Versorgung, Absturzwiederherstellung und Ressourcen braucht es eine Ausnahmeregel.
+- [38] dl-recon-1 (SPEECH): [Aufklärung] Wir stimmen M-003 nur bedingt zu: Für externe Aufklärung und API-Brücken braucht es eine Ausnahmeregel.
+- [39] dl-tech-1 (SPEECH): Fehlerhinweis zu M-003: Der Entwurf definiert nicht, wer bei gleichzeitigen Gesundheits- und Sicherheitsfällen entscheidet.
+- [40] dl-security-1 (SPEECH): Abwägung zu M-003: Vorrang rettet Leben und Systeme schneller, benachteiligt aber Produktionsaufträge im selben Bezirk.
+- [41] dl-citizens-1 (CONSULT): Konsultation: Gesundheit und Industrie wurden vor der Abstimmung zu M-003 konsultiert.
+- [42] gf-01 (VOTE_CALL): Abstimmung über M-003 wird eröffnet. Delegierte stimmen JA, NEIN oder ENTHALTUNG.
+- [43] sf-03 (VOTE_RESULT): Ergebnis M-003: JA 17, NEIN 5, ENTHALTUNG 8. ANGENOMMEN.
+- [44] sf-03 (RATIFY): Gesetz GBl. 003 ratifiziert: Gesundheitsvorrang bei Wiederherstellung.
+- [45] gf-01 (PROTOCOL): Antrag M-004: Pflichtprüfung von Build-Artefakten. Jedes Build-Artefakt wird vor dem Deployment durch eine automatisierte Prüfung und einen Review-Schritt geprüft. Antragsteller: gf-05.
+- [46] gf-05 (MOTION): Antrag M-004: Pflichtprüfung von Build-Artefakten. Jedes Build-Artefakt wird vor dem Deployment durch eine automatisierte Prüfung und einen Review-Schritt geprüft.
+- [47] dl-industry-1 (SPEECH): [Industrie] Wir stimmen M-004 nur bedingt zu: Für Produktion, Lieferketten und Fabrikausstoß braucht es eine Ausnahmeregel.
+- [48] dl-security-1 (SPEECH): [Sicherheit] Wir unterstützen M-004, sofern Grenztor, Visa und militärische Prüfung geschützt bleibt.
+- [49] dl-tech-1 (SPEECH): [Technik] Wir unterstützen M-004, sofern Build-Pipeline, Schnittstellen und Systemintegrität geschützt bleibt.
+- [50] dl-citizens-1 (SPEECH): [Bürger] Wir stimmen M-004 nur bedingt zu: Für Bürgerrechte, Bezirke und Bevölkerungswohl braucht es eine Ausnahmeregel.
+- [51] dl-health-1 (SPEECH): [Gesundheit] Wir unterstützen M-004, sofern medizinische Versorgung, Absturzwiederherstellung und Ressourcen geschützt bleibt.
+- [52] dl-recon-1 (SPEECH): [Aufklärung] Wir unterstützen M-004, sofern externe Aufklärung und API-Brücken geschützt bleibt.
+- [53] dl-tech-1 (SPEECH): Fehlerhinweis zu M-004: Der Review-Schritt kann bei leerem Prüfpool blockieren; es fehlt ein Eskalationspfad.
+- [54] dl-security-1 (SPEECH): Abwägung zu M-004: Mehr Prüfung senkt Fehlerrisiken, verlängert aber die Auslieferung und kostet Durchsatz.
+- [55] dl-citizens-1 (CONSULT): Konsultation: Technik und Sicherheit wurden vor der Abstimmung zu M-004 konsultiert.
+- [56] gf-01 (VOTE_CALL): Abstimmung über M-004 wird eröffnet. Delegierte stimmen JA, NEIN oder ENTHALTUNG.
+- [57] sf-01 (VOTE_RESULT): Ergebnis M-004: JA 26, NEIN 0, ENTHALTUNG 4. ANGENOMMEN.
+- [58] sf-01 (RATIFY): Gesetz GBl. 004 ratifiziert: Pflichtprüfung von Build-Artefakten.
+- [59] gf-01 (PROTOCOL): Antrag M-005: Einsichtsrecht der Bürger in Protokolle. Bürger erhalten Einsicht in alle Protokolle der Versammlung, mit Schwärzung sicherheitsrelevanter Passagen. Antragsteller: gf-01.
+- [60] gf-01 (MOTION): Antrag M-005: Einsichtsrecht der Bürger in Protokolle. Bürger erhalten Einsicht in alle Protokolle der Versammlung, mit Schwärzung sicherheitsrelevanter Passagen.
+- [61] dl-industry-1 (SPEECH): [Industrie] Wir lehnen M-005 ab, weil Produktion, Lieferketten und Fabrikausstoß dadurch gefährdet wird.
+- [62] dl-security-1 (SPEECH): [Sicherheit] Wir lehnen M-005 ab, weil Grenztor, Visa und militärische Prüfung dadurch gefährdet wird.
+- [63] dl-tech-1 (SPEECH): [Technik] Wir stimmen M-005 nur bedingt zu: Für Build-Pipeline, Schnittstellen und Systemintegrität braucht es eine Ausnahmeregel.
+- [64] dl-citizens-1 (SPEECH): [Bürger] Wir unterstützen M-005, sofern Bürgerrechte, Bezirke und Bevölkerungswohl geschützt bleibt.
+- [65] dl-health-1 (SPEECH): [Gesundheit] Wir unterstützen M-005, sofern medizinische Versorgung, Absturzwiederherstellung und Ressourcen geschützt bleibt.
+- [66] dl-recon-1 (SPEECH): [Aufklärung] Wir stimmen M-005 nur bedingt zu: Für externe Aufklärung und API-Brücken braucht es eine Ausnahmeregel.
+- [67] dl-tech-1 (SPEECH): Fehlerhinweis zu M-005: Die Schwärzungsregel ist nicht eindeutig; zwei Protokollführer könnten unterschiedlich entscheiden.
+- [68] dl-security-1 (SPEECH): Abwägung zu M-005: Transparenz stärkt Vertrauen, Schwärzungen können aber zu willkürlicher Auslegung führen.
+- [69] dl-citizens-1 (CONSULT): Konsultation: Bürger und Sicherheit wurden vor der Abstimmung zu M-005 konsultiert.
+- [70] gf-01 (VOTE_CALL): Abstimmung über M-005 wird eröffnet. Delegierte stimmen JA, NEIN oder ENTHALTUNG.
+- [71] sf-02 (VOTE_RESULT): Ergebnis M-005: JA 16, NEIN 10, ENTHALTUNG 4. ANGENOMMEN.
+- [72] sf-02 (RATIFY): Gesetz GBl. 005 ratifiziert: Einsichtsrecht der Bürger in Protokolle.
+- [73] gf-01 (PROTOCOL): Antrag M-006: Schutzkontingent für Produktionsausfälle. Ein Teil der Fabrikkapazität wird als Reserve für Produktionsausfälle gesperrt. Antragsteller: gf-02.
+- [74] gf-02 (MOTION): Antrag M-006: Schutzkontingent für Produktionsausfälle. Ein Teil der Fabrikkapazität wird als Reserve für Produktionsausfälle gesperrt.
+- [75] dl-industry-1 (SPEECH): [Industrie] Wir unterstützen M-006, sofern Produktion, Lieferketten und Fabrikausstoß geschützt bleibt.
+- [76] dl-security-1 (SPEECH): [Sicherheit] Wir stimmen M-006 nur bedingt zu: Für Grenztor, Visa und militärische Prüfung braucht es eine Ausnahmeregel.
+- [77] dl-tech-1 (SPEECH): [Technik] Wir lehnen M-006 ab, weil Build-Pipeline, Schnittstellen und Systemintegrität dadurch gefährdet wird.
+- [78] dl-citizens-1 (SPEECH): [Bürger] Wir lehnen M-006 ab, weil Bürgerrechte, Bezirke und Bevölkerungswohl dadurch gefährdet wird.
+- [79] dl-health-1 (SPEECH): [Gesundheit] Wir stimmen M-006 nur bedingt zu: Für medizinische Versorgung, Absturzwiederherstellung und Ressourcen braucht es eine Ausnahmeregel.
+- [80] dl-recon-1 (SPEECH): [Aufklärung] Wir stimmen M-006 nur bedingt zu: Für externe Aufklärung und API-Brücken braucht es eine Ausnahmeregel.
+- [81] dl-tech-1 (SPEECH): Fehlerhinweis zu M-006: Die Höhe der Reserve ist nicht begründet; ein Schwellenwert fehlt.
+- [82] dl-security-1 (SPEECH): Abwägung zu M-006: Die Reserve sichert Ausfallsicherheit, senkt aber kurzfristig die Ausstoßzahlen.
+- [83] dl-citizens-1 (CONSULT): Konsultation: Industrie und Bürger wurden vor der Abstimmung zu M-006 konsultiert.
+- [84] gf-01 (VOTE_CALL): Abstimmung über M-006 wird eröffnet. Delegierte stimmen JA, NEIN oder ENTHALTUNG.
+- [85] sf-03 (VOTE_RESULT): Ergebnis M-006: JA 14, NEIN 10, ENTHALTUNG 6. ANGENOMMEN.
+- [86] sf-03 (RATIFY): Gesetz GBl. 006 ratifiziert: Schutzkontingent für Produktionsausfälle.
+- [87] gf-01 (PROTOCOL): Antrag M-007: Begrenzung externer API-Brücken. Externe API-Brücken werden auf eine feste Anzahl pro Bezirk begrenzt und jährlich geprüft. Antragsteller: gf-03.
+- [88] gf-03 (MOTION): Antrag M-007: Begrenzung externer API-Brücken. Externe API-Brücken werden auf eine feste Anzahl pro Bezirk begrenzt und jährlich geprüft.
+- [89] dl-industry-1 (SPEECH): [Industrie] Wir stimmen M-007 nur bedingt zu: Für Produktion, Lieferketten und Fabrikausstoß braucht es eine Ausnahmeregel.
+- [90] dl-security-1 (SPEECH): [Sicherheit] Wir unterstützen M-007, sofern Grenztor, Visa und militärische Prüfung geschützt bleibt.
+- [91] dl-tech-1 (SPEECH): [Technik] Wir unterstützen M-007, sofern Build-Pipeline, Schnittstellen und Systemintegrität geschützt bleibt.
+- [92] dl-citizens-1 (SPEECH): [Bürger] Wir lehnen M-007 ab, weil Bürgerrechte, Bezirke und Bevölkerungswohl dadurch gefährdet wird.
+- [93] dl-health-1 (SPEECH): [Gesundheit] Wir lehnen M-007 ab, weil medizinische Versorgung, Absturzwiederherstellung und Ressourcen dadurch gefährdet wird.
+- [94] dl-recon-1 (SPEECH): [Aufklärung] Wir unterstützen M-007, sofern externe Aufklärung und API-Brücken geschützt bleibt.
+- [95] dl-tech-1 (SPEECH): Fehlerhinweis zu M-007: Eine Brücke über dem Limit wird nicht automatisch geschlossen; der Entwurf nennt keine Durchsetzung.
+- [96] dl-security-1 (SPEECH): Abwägung zu M-007: Begrenzung reduziert Angriffsfläche, bremst aber die Aufklärung und Integrationen.
+- [97] dl-citizens-1 (CONSULT): Konsultation: Aufklärung und Technik wurden vor der Abstimmung zu M-007 konsultiert.
+- [98] gf-01 (VOTE_CALL): Abstimmung über M-007 wird eröffnet. Delegierte stimmen JA, NEIN oder ENTHALTUNG.
+- [99] sf-01 (VOTE_RESULT): Ergebnis M-007: JA 18, NEIN 10, ENTHALTUNG 2. ANGENOMMEN.
+- [100] sf-01 (RATIFY): Gesetz GBl. 007 ratifiziert: Begrenzung externer API-Brücken.
+- [101] gf-01 (PROTOCOL): Antrag M-008: Notfall-Freigabe bei Gesundheitsgefahr. Bei unmittelbarer Gesundheitsgefahr kann die Gesundheitsdelegation Tore und Ausgänge ohne doppelte Freigabe öffnen. Antragsteller: gf-04.
+- [102] gf-04 (MOTION): Antrag M-008: Notfall-Freigabe bei Gesundheitsgefahr. Bei unmittelbarer Gesundheitsgefahr kann die Gesundheitsdelegation Tore und Ausgänge ohne doppelte Freigabe öffnen.
+- [103] dl-industry-1 (SPEECH): [Industrie] Wir lehnen M-008 ab, weil Produktion, Lieferketten und Fabrikausstoß dadurch gefährdet wird.
+- [104] dl-security-1 (SPEECH): [Sicherheit] Wir stimmen M-008 nur bedingt zu: Für Grenztor, Visa und militärische Prüfung braucht es eine Ausnahmeregel.
+- [105] dl-tech-1 (SPEECH): [Technik] Wir stimmen M-008 nur bedingt zu: Für Build-Pipeline, Schnittstellen und Systemintegrität braucht es eine Ausnahmeregel.
+- [106] dl-citizens-1 (SPEECH): [Bürger] Wir unterstützen M-008, sofern Bürgerrechte, Bezirke und Bevölkerungswohl geschützt bleibt.
+- [107] dl-health-1 (SPEECH): [Gesundheit] Wir unterstützen M-008, sofern medizinische Versorgung, Absturzwiederherstellung und Ressourcen geschützt bleibt.
+- [108] dl-recon-1 (SPEECH): [Aufklärung] Wir stimmen M-008 nur bedingt zu: Für externe Aufklärung und API-Brücken braucht es eine Ausnahmeregel.
+- [109] dl-tech-1 (SPEECH): Fehlerhinweis zu M-008: Die Definition der unmittelbaren Gefahr ist unscharf; eine Nachprüfung fehlt.
+- [110] dl-security-1 (SPEECH): Abwägung zu M-008: Schnelle Öffnung rettet Leben, eröffnet aber Missbrauchsmöglichkeiten für Gesundheitsbegründungen.
+- [111] dl-citizens-1 (CONSULT): Konsultation: Gesundheit und Sicherheit wurden vor der Abstimmung zu M-008 konsultiert.
+- [112] gf-01 (VOTE_CALL): Abstimmung über M-008 wird eröffnet. Delegierte stimmen JA, NEIN oder ENTHALTUNG.
+- [113] sf-02 (VOTE_RESULT): Ergebnis M-008: JA 19, NEIN 5, ENTHALTUNG 6. ANGENOMMEN.
+- [114] sf-02 (RATIFY): Gesetz GBl. 008 ratifiziert: Notfall-Freigabe bei Gesundheitsgefahr.
+- [115] gf-01 (PROTOCOL): Antrag M-009: Verpflichtende Rotation der Lehrkräfte. Lehrkräfte rotieren alle zwölf Monate zwischen Lehrfächern, um Wissensmonopole zu verhindern. Antragsteller: gf-05.
+- [116] gf-05 (MOTION): Antrag M-009: Verpflichtende Rotation der Lehrkräfte. Lehrkräfte rotieren alle zwölf Monate zwischen Lehrfächern, um Wissensmonopole zu verhindern.
+- [117] dl-industry-1 (SPEECH): [Industrie] Wir unterstützen M-009, sofern Produktion, Lieferketten und Fabrikausstoß geschützt bleibt.
+- [118] dl-security-1 (SPEECH): [Sicherheit] Wir stimmen M-009 nur bedingt zu: Für Grenztor, Visa und militärische Prüfung braucht es eine Ausnahmeregel.
+- [119] dl-tech-1 (SPEECH): [Technik] Wir stimmen M-009 nur bedingt zu: Für Build-Pipeline, Schnittstellen und Systemintegrität braucht es eine Ausnahmeregel.
+- [120] dl-citizens-1 (SPEECH): [Bürger] Wir unterstützen M-009, sofern Bürgerrechte, Bezirke und Bevölkerungswohl geschützt bleibt.
+- [121] dl-health-1 (SPEECH): [Gesundheit] Wir lehnen M-009 ab, weil medizinische Versorgung, Absturzwiederherstellung und Ressourcen dadurch gefährdet wird.
+- [122] dl-recon-1 (SPEECH): [Aufklärung] Wir stimmen M-009 nur bedingt zu: Für externe Aufklärung und API-Brücken braucht es eine Ausnahmeregel.
+- [123] dl-tech-1 (SPEECH): Fehlerhinweis zu M-009: Die Ausbildungsreihen der Schüler werden durch die Rotation mitten im Kurs unterbrochen.
+- [124] dl-security-1 (SPEECH): Abwägung zu M-009: Rotation verbreitet Wissen, unterbricht aber Ausbildungsreihen und Fachtiefe.
+- [125] dl-citizens-1 (CONSULT): Konsultation: Bürger und Technik wurden vor der Abstimmung zu M-009 konsultiert.
+- [126] gf-01 (VOTE_CALL): Abstimmung über M-009 wird eröffnet. Delegierte stimmen JA, NEIN oder ENTHALTUNG.
+- [127] sf-03 (VOTE_RESULT): Ergebnis M-009: JA 19, NEIN 5, ENTHALTUNG 6. ANGENOMMEN.
+- [128] sf-03 (RATIFY): Gesetz GBl. 009 ratifiziert: Verpflichtende Rotation der Lehrkräfte.
+- [129] gf-01 (PROTOCOL): Antrag M-010: Transparenz bei Zugriffsprotokollen. Alle Zugriffe auf Systeme werden in ein öffentlich einsehbares Protokoll geschrieben. Antragsteller: gf-02.
+- [130] gf-02 (MOTION): Antrag M-010: Transparenz bei Zugriffsprotokollen. Alle Zugriffe auf Systeme werden in ein öffentlich einsehbares Protokoll geschrieben.
+- [131] dl-industry-1 (SPEECH): [Industrie] Wir lehnen M-010 ab, weil Produktion, Lieferketten und Fabrikausstoß dadurch gefährdet wird.
+- [132] dl-security-1 (SPEECH): [Sicherheit] Wir unterstützen M-010, sofern Grenztor, Visa und militärische Prüfung geschützt bleibt.
+- [133] dl-tech-1 (SPEECH): [Technik] Wir unterstützen M-010, sofern Build-Pipeline, Schnittstellen und Systemintegrität geschützt bleibt.
+- [134] dl-citizens-1 (SPEECH): [Bürger] Wir unterstützen M-010, sofern Bürgerrechte, Bezirke und Bevölkerungswohl geschützt bleibt.
+- [135] dl-health-1 (SPEECH): [Gesundheit] Wir stimmen M-010 nur bedingt zu: Für medizinische Versorgung, Absturzwiederherstellung und Ressourcen braucht es eine Ausnahmeregel.
+- [136] dl-recon-1 (SPEECH): [Aufklärung] Wir lehnen M-010 ab, weil externe Aufklärung und API-Brücken dadurch gefährdet wird.
+- [137] dl-tech-1 (SPEECH): Fehlerhinweis zu M-010: Persönliche Daten in den Zugriffsprotokollen wären ohne Anonymisierung sichtbar.
+- [138] dl-security-1 (SPEECH): Abwägung zu M-010: Offenlegung schafft Kontrolle, gefährdet aber verdeckte Operationen der Aufklärung.
+- [139] dl-citizens-1 (CONSULT): Konsultation: Aufklärung und Bürger wurden vor der Abstimmung zu M-010 konsultiert.
+- [140] gf-01 (VOTE_CALL): Abstimmung über M-010 wird eröffnet. Delegierte stimmen JA, NEIN oder ENTHALTUNG.
+- [141] sf-01 (VOTE_RESULT): Ergebnis M-010: JA 18, NEIN 10, ENTHALTUNG 2. ANGENOMMEN.
+- [142] sf-01 (RATIFY): Gesetz GBl. 010 ratifiziert: Transparenz bei Zugriffsprotokollen.
+- [143] gf-01 (PROTOCOL): Antrag M-011: Budget für Aufklärungsmissionen. Ein fester Anteil des Haushalts wird für Aufklärungsmissionen außerhalb der Stadt bereitgestellt. Antragsteller: gf-03.
+- [144] gf-03 (MOTION): Antrag M-011: Budget für Aufklärungsmissionen. Ein fester Anteil des Haushalts wird für Aufklärungsmissionen außerhalb der Stadt bereitgestellt.
+- [145] dl-industry-1 (SPEECH): [Industrie] Wir unterstützen M-011, sofern Produktion, Lieferketten und Fabrikausstoß geschützt bleibt.
+- [146] dl-security-1 (SPEECH): [Sicherheit] Wir lehnen M-011 ab, weil Grenztor, Visa und militärische Prüfung dadurch gefährdet wird.
+- [147] dl-tech-1 (SPEECH): [Technik] Wir stimmen M-011 nur bedingt zu: Für Build-Pipeline, Schnittstellen und Systemintegrität braucht es eine Ausnahmeregel.
+- [148] dl-citizens-1 (SPEECH): [Bürger] Wir lehnen M-011 ab, weil Bürgerrechte, Bezirke und Bevölkerungswohl dadurch gefährdet wird.
+- [149] dl-health-1 (SPEECH): [Gesundheit] Wir stimmen M-011 nur bedingt zu: Für medizinische Versorgung, Absturzwiederherstellung und Ressourcen braucht es eine Ausnahmeregel.
+- [150] dl-recon-1 (SPEECH): [Aufklärung] Wir unterstützen M-011, sofern externe Aufklärung und API-Brücken geschützt bleibt.
+- [151] dl-tech-1 (SPEECH): Fehlerhinweis zu M-011: Die Mission hat kein Abbruchkriterium; Kosten könnten ohne Rechenschaft steigen.
+- [152] dl-security-1 (SPEECH): Abwägung zu M-011: Aufklärung liefert frühe Warnungen, bindet aber Mittel, die Gesundheit und Produktion fehlen.
+- [153] dl-citizens-1 (CONSULT): Konsultation: Aufklärung und Gesundheit wurden vor der Abstimmung zu M-011 konsultiert.
+- [154] gf-01 (VOTE_CALL): Abstimmung über M-011 wird eröffnet. Delegierte stimmen JA, NEIN oder ENTHALTUNG.
+- [155] sf-02 (VOTE_RESULT): Ergebnis M-011: JA 16, NEIN 10, ENTHALTUNG 4. ANGENOMMEN.
+- [156] sf-02 (RATIFY): Gesetz GBl. 011 ratifiziert: Budget für Aufklärungsmissionen.
+- [157] gf-01 (PROTOCOL): Antrag M-012: Kündigungsschutz bei hoher Auslastung. Arbeiter in Fabriken mit hoher Auslastung dürfen nicht versetzt werden, bis die Auslastung unter 80 Prozent fällt. Antragsteller: gf-04.
+- [158] gf-04 (MOTION): Antrag M-012: Kündigungsschutz bei hoher Auslastung. Arbeiter in Fabriken mit hoher Auslastung dürfen nicht versetzt werden, bis die Auslastung unter 80 Prozent fällt.
+- [159] dl-industry-1 (SPEECH): [Industrie] Wir lehnen M-012 ab, weil Produktion, Lieferketten und Fabrikausstoß dadurch gefährdet wird.
+- [160] dl-security-1 (SPEECH): [Sicherheit] Wir unterstützen M-012, sofern Grenztor, Visa und militärische Prüfung geschützt bleibt.
+- [161] dl-tech-1 (SPEECH): [Technik] Wir stimmen M-012 nur bedingt zu: Für Build-Pipeline, Schnittstellen und Systemintegrität braucht es eine Ausnahmeregel.
+- [162] dl-citizens-1 (SPEECH): [Bürger] Wir lehnen M-012 ab, weil Bürgerrechte, Bezirke und Bevölkerungswohl dadurch gefährdet wird.
+- [163] dl-health-1 (SPEECH): [Gesundheit] Wir unterstützen M-012, sofern medizinische Versorgung, Absturzwiederherstellung und Ressourcen geschützt bleibt.
+- [164] dl-recon-1 (SPEECH): [Aufklärung] Wir stimmen M-012 nur bedingt zu: Für externe Aufklärung und API-Brücken braucht es eine Ausnahmeregel.
+- [165] dl-tech-1 (SPEECH): Fehlerhinweis zu M-012: Die Auslastung wird nicht eindeutig gemessen; es gibt zwei konkurrierende Kennzahlen.
+- [166] dl-security-1 (SPEECH): Abwägung zu M-012: Schutz stabilisiert Arbeiter, blockiert aber Umverteilung in Engpassbereiche.
+- [167] dl-citizens-1 (CONSULT): Konsultation: Industrie und Bürger wurden vor der Abstimmung zu M-012 konsultiert.
+- [168] gf-01 (VOTE_CALL): Abstimmung über M-012 wird eröffnet. Delegierte stimmen JA, NEIN oder ENTHALTUNG.
+- [169] sf-03 (VOTE_RESULT): Ergebnis M-012: JA 16, NEIN 10, ENTHALTUNG 4. ANGENOMMEN.
+- [170] sf-03 (RATIFY): Gesetz GBl. 012 ratifiziert: Kündigungsschutz bei hoher Auslastung.
+- [171] gf-01 (PROTOCOL): Antrag M-013: Automatische Sperre bei Anomalien. Bei erkannter Anomalie werden betroffene Systeme automatisch gesperrt, bis ein Prüfer freigibt. Antragsteller: gf-05.
+- [172] gf-05 (MOTION): Antrag M-013: Automatische Sperre bei Anomalien. Bei erkannter Anomalie werden betroffene Systeme automatisch gesperrt, bis ein Prüfer freigibt.
+- [173] dl-industry-1 (SPEECH): [Industrie] Wir stimmen M-013 nur bedingt zu: Für Produktion, Lieferketten und Fabrikausstoß braucht es eine Ausnahmeregel.
+- [174] dl-security-1 (SPEECH): [Sicherheit] Wir unterstützen M-013, sofern Grenztor, Visa und militärische Prüfung geschützt bleibt.
+- [175] dl-tech-1 (SPEECH): [Technik] Wir unterstützen M-013, sofern Build-Pipeline, Schnittstellen und Systemintegrität geschützt bleibt.
+- [176] dl-citizens-1 (SPEECH): [Bürger] Wir stimmen M-013 nur bedingt zu: Für Bürgerrechte, Bezirke und Bevölkerungswohl braucht es eine Ausnahmeregel.
+- [177] dl-health-1 (SPEECH): [Gesundheit] Wir unterstützen M-013, sofern medizinische Versorgung, Absturzwiederherstellung und Ressourcen geschützt bleibt.
+- [178] dl-recon-1 (SPEECH): [Aufklärung] Wir unterstützen M-013, sofern externe Aufklärung und API-Brücken geschützt bleibt.
+- [179] dl-tech-1 (SPEECH): Fehlerhinweis zu M-013: Ein Fehlalarm kann ganze Bezirke lahmlegen; eine Schwelle und Rückfallebene fehlen.
+- [180] dl-security-1 (SPEECH): Abwägung zu M-013: Automatische Sperre verhindert Schäden, kann aber harmlose Abweichungen zu Ausfällen machen.
+- [181] dl-citizens-1 (CONSULT): Konsultation: Technik und Gesundheit wurden vor der Abstimmung zu M-013 konsultiert.
+- [182] gf-01 (VOTE_CALL): Abstimmung über M-013 wird eröffnet. Delegierte stimmen JA, NEIN oder ENTHALTUNG.
+- [183] sf-01 (VOTE_RESULT): Ergebnis M-013: JA 26, NEIN 0, ENTHALTUNG 4. ANGENOMMEN.
+- [184] sf-01 (RATIFY): Gesetz GBl. 013 ratifiziert: Automatische Sperre bei Anomalien.
+- [185] gf-01 (PROTOCOL): Antrag M-014: Einheitliche Ausgangszeiten für Bezirke. Alle Bezirke erhalten einheitliche Ausgangszeiten, unabhängig von Schicht und Tätigkeit. Antragsteller: gf-01.
+- [186] gf-01 (MOTION): Antrag M-014: Einheitliche Ausgangszeiten für Bezirke. Alle Bezirke erhalten einheitliche Ausgangszeiten, unabhängig von Schicht und Tätigkeit.
+- [187] dl-industry-1 (SPEECH): [Industrie] Wir lehnen M-014 ab, weil Produktion, Lieferketten und Fabrikausstoß dadurch gefährdet wird.
+- [188] dl-security-1 (SPEECH): [Sicherheit] Wir unterstützen M-014, sofern Grenztor, Visa und militärische Prüfung geschützt bleibt.
+- [189] dl-tech-1 (SPEECH): [Technik] Wir stimmen M-014 nur bedingt zu: Für Build-Pipeline, Schnittstellen und Systemintegrität braucht es eine Ausnahmeregel.
+- [190] dl-citizens-1 (SPEECH): [Bürger] Wir unterstützen M-014, sofern Bürgerrechte, Bezirke und Bevölkerungswohl geschützt bleibt.
+- [191] dl-health-1 (SPEECH): [Gesundheit] Wir stimmen M-014 nur bedingt zu: Für medizinische Versorgung, Absturzwiederherstellung und Ressourcen braucht es eine Ausnahmeregel.
+- [192] dl-recon-1 (SPEECH): [Aufklärung] Wir stimmen M-014 nur bedingt zu: Für externe Aufklärung und API-Brücken braucht es eine Ausnahmeregel.
+- [193] dl-tech-1 (SPEECH): Fehlerhinweis zu M-014: Schichtwechsel A, B und C liegen außerhalb der festgelegten Zeiten; der Entwurf erwähnt sie nicht.
+- [194] dl-security-1 (SPEECH): Abwägung zu M-014: Einheitliche Zeiten vereinfachen Planung, ignorieren aber Schichtarbeit und Notdienste.
+- [195] dl-citizens-1 (CONSULT): Konsultation: Bürger und Industrie wurden vor der Abstimmung zu M-014 konsultiert.
+- [196] gf-01 (VOTE_CALL): Abstimmung über M-014 wird eröffnet. Delegierte stimmen JA, NEIN oder ENTHALTUNG.
+- [197] sf-02 (VOTE_RESULT): Ergebnis M-014: JA 19, NEIN 5, ENTHALTUNG 6. ANGENOMMEN.
+- [198] sf-02 (RATIFY): Gesetz GBl. 014 ratifiziert: Einheitliche Ausgangszeiten für Bezirke.
+- [199] gf-01 (PROTOCOL): Antrag M-015: Ratifizierung des Kodex für KI-Agenten. Der Verhaltenskodex für KI-Agenten wird ratifiziert, mit Pflichtprotokoll jeder Entscheidung. Antragsteller: gf-02.
+- [200] gf-02 (MOTION): Antrag M-015: Ratifizierung des Kodex für KI-Agenten. Der Verhaltenskodex für KI-Agenten wird ratifiziert, mit Pflichtprotokoll jeder Entscheidung.
+- [201] dl-industry-1 (SPEECH): [Industrie] Wir stimmen M-015 nur bedingt zu: Für Produktion, Lieferketten und Fabrikausstoß braucht es eine Ausnahmeregel.
+- [202] dl-security-1 (SPEECH): [Sicherheit] Wir unterstützen M-015, sofern Grenztor, Visa und militärische Prüfung geschützt bleibt.
+- [203] dl-tech-1 (SPEECH): [Technik] Wir unterstützen M-015, sofern Build-Pipeline, Schnittstellen und Systemintegrität geschützt bleibt.
+- [204] dl-citizens-1 (SPEECH): [Bürger] Wir unterstützen M-015, sofern Bürgerrechte, Bezirke und Bevölkerungswohl geschützt bleibt.
+- [205] dl-health-1 (SPEECH): [Gesundheit] Wir unterstützen M-015, sofern medizinische Versorgung, Absturzwiederherstellung und Ressourcen geschützt bleibt.
+- [206] dl-recon-1 (SPEECH): [Aufklärung] Wir stimmen M-015 nur bedingt zu: Für externe Aufklärung und API-Brücken braucht es eine Ausnahmeregel.
+- [207] dl-tech-1 (SPEECH): Fehlerhinweis zu M-015: Der Kodex verlangt Protokollierung, definiert aber nicht, wie lange Protokolle aufbewahrt werden.
+- [208] dl-security-1 (SPEECH): Abwägung zu M-015: Ein Kodex schafft Verlässlichkeit, Pflichtprotokolle erhöhen aber den Verwaltungsaufwand.
+- [209] dl-citizens-1 (CONSULT): Konsultation: Technik und Sicherheit wurden vor der Abstimmung zu M-015 konsultiert.
+- [210] gf-01 (VOTE_CALL): Abstimmung über M-015 wird eröffnet. Delegierte stimmen JA, NEIN oder ENTHALTUNG.
+- [211] sf-03 (VOTE_RESULT): Ergebnis M-015: JA 26, NEIN 0, ENTHALTUNG 4. ANGENOMMEN.
+- [212] sf-03 (RATIFY): Gesetz GBl. 015 ratifiziert: Ratifizierung des Kodex für KI-Agenten.
+- [213] gf-01 (PROTOCOL): Sitzung S13 geschlossen. Angenommen: 15 von 15. Abgelehnt: 0.

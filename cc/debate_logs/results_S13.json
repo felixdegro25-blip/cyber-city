@@ -1,0 +1,122 @@
+[
+  {
+    "motion": "M-001",
+    "title": "Geschäftsordnung der Versammlung",
+    "yes": 26,
+    "no": 0,
+    "abstain": 4,
+    "outcome": "ANGENOMMEN"
+  },
+  {
+    "motion": "M-002",
+    "title": "Doppelte Freigabe für WWW-Ausgänge",
+    "yes": 16,
+    "no": 10,
+    "abstain": 4,
+    "outcome": "ANGENOMMEN"
+  },
+  {
+    "motion": "M-003",
+    "title": "Gesundheitsvorrang bei Wiederherstellung",
+    "yes": 17,
+    "no": 5,
+    "abstain": 8,
+    "outcome": "ANGENOMMEN"
+  },
+  {
+    "motion": "M-004",
+    "title": "Pflichtprüfung von Build-Artefakten",
+    "yes": 26,
+    "no": 0,
+    "abstain": 4,
+    "outcome": "ANGENOMMEN"
+  },
+  {
+    "motion": "M-005",
+    "title": "Einsichtsrecht der Bürger in Protokolle",
+    "yes": 16,
+    "no": 10,
+    "abstain": 4,
+    "outcome": "ANGENOMMEN"
+  },
+  {
+    "motion": "M-006",
+    "title": "Schutzkontingent für Produktionsausfälle",
+    "yes": 14,
+    "no": 10,
+    "abstain": 6,
+    "outcome": "ANGENOMMEN"
+  },
+  {
+    "motion": "M-007",
+    "title": "Begrenzung externer API-Brücken",
+    "yes": 18,
+    "no": 10,
+    "abstain": 2,
+    "outcome": "ANGENOMMEN"
+  },
+  {
+    "motion": "M-008",
+    "title": "Notfall-Freigabe bei Gesundheitsgefahr",
+    "yes": 19,
+    "no": 5,
+    "abstain": 6,
+    "outcome": "ANGENOMMEN"
+  },
+  {
+    "motion": "M-009",
+    "title": "Verpflichtende Rotation der Lehrkräfte",
+    "yes": 19,
+    "no": 5,
+    "abstain": 6,
+    "outcome": "ANGENOMMEN"
+  },
+  {
+    "motion": "M-010",
+    "title": "Transparenz bei Zugriffsprotokollen",
+    "yes": 18,
+    "no": 10,
+    "abstain": 2,
+    "outcome": "ANGENOMMEN"
+  },
+  {
+    "motion": "M-011",
+    "title": "Budget für Aufklärungsmissionen",
+    "yes": 16,
+    "no": 10,
+    "abstain": 4,
+    "outcome": "ANGENOMMEN"
+  },
+  {
+    "motion": "M-012",
+    "title": "Kündigungsschutz bei hoher Auslastung",
+    "yes": 16,
+    "no": 10,
+    "abstain": 4,
+    "outcome": "ANGENOMMEN"
+  },
+  {
+    "motion": "M-013",
+    "title": "Automatische Sperre bei Anomalien",
+    "yes": 26,
+    "no": 0,
+    "abstain": 4,
+    "outcome": "ANGENOMMEN"
+  },
+  {
+    "motion": "M-014",
+    "title": "Einheitliche Ausgangszeiten für Bezirke",
+    "yes": 19,
+    "no": 5,
+    "abstain": 6,
+    "outcome": "ANGENOMMEN"
+  },
+  {
+    "motion": "M-015",
+    "title": "Ratifizierung des Kodex für KI-Agenten",
+    "yes": 26,
+    "no": 0,
+    "abstain": 4,
+    "outcome": "ANGENOMMEN"
+  }
+]
