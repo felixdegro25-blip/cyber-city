@@ -1,0 +1,158 @@
+{
+  "generatedAt": "2026-12-09T14:22:54.190Z",
+  "source": "phase1-state",
+  "tick": 0,
+  "squad": [
+    {
+      "id": "vance-01",
+      "name": "Vance-01",
+      "role": "LEAD",
+      "district": "D1",
+      "task": null,
+      "status": "IDLE"
+    },
+    {
+      "id": "kora-02",
+      "name": "Kora-02",
+      "role": "VISITOR",
+      "district": "D1",
+      "task": null,
+      "status": "IDLE"
+    },
+    {
+      "id": "cipher-03",
+      "name": "Cipher-03",
+      "role": "PROBLEMER",
+      "district": "D6",
+      "task": null,
+      "status": "IDLE"
+    },
+    {
+      "id": "torin-04",
+      "name": "Torin-04",
+      "role": "DEV",
+      "district": "D4",
+      "task": "T-SCHEMA",
+      "status": "ASSIGNED"
+    },
+    {
+      "id": "nyx-05",
+      "name": "Nyx-05",
+      "role": "DEV",
+      "district": "D4",
+      "task": "T-TESTS",
+      "status": "QUEUED"
+    }
+  ],
+  "districts": [
+    {
+      "district": "D1",
+      "citizens": 2,
+      "burnoutAlerts": 0,
+      "capacity": 20,
+      "load": 0
+    },
+    {
+      "district": "D2",
+      "citizens": 0,
+      "burnoutAlerts": 0,
+      "capacity": 30,
+      "load": 0
+    },
+    {
+      "district": "D3",
+      "citizens": 0,
+      "burnoutAlerts": 0,
+      "capacity": 40,
+      "load": 0
+    },
+    {
+      "district": "D4",
+      "citizens": 2,
+      "burnoutAlerts": 0,
+      "capacity": 40,
+      "load": 2
+    },
+    {
+      "district": "D5",
+      "citizens": 0,
+      "burnoutAlerts": 0,
+      "capacity": 30,
+      "load": 0
+    },
+    {
+      "district": "D6",
+      "citizens": 1,
+      "burnoutAlerts": 0,
+      "capacity": 20,
+      "load": 0
+    },
+    {
+      "district": "D7",
+      "citizens": 0,
+      "burnoutAlerts": 0,
+      "capacity": 20,
+      "load": 0
+    }
+  ],
+  "kkh": {
+    "inHospital": 0
+  },
+  "cpi": {
+    "score": 0.5,
+    "metrics": {
+      "quality": 1,
+      "progress": 0,
+      "practicalValue": 0,
+      "savedTime": 1,
+      "knowledgeGain": 0,
+      "errorRate": 1
+    }
+  },
+  "goals": [
+    {
+      "kind": "UNDELIVERED_PROJECT",
+      "subject": "P-PHASE1",
+      "severity": 2,
+      "detail": "3 open tasks"
+    }
+  ],
+  "tasks": [
+    {
+      "id": "T-SCHEMA",
+      "projectId": "P-PHASE1",
+      "status": "ASSIGNED",
+      "assignee": "torin-04"
+    },
+    {
+      "id": "T-STORE",
+      "projectId": "P-PHASE1",
+      "status": "QUEUED",
+      "assignee": null
+    },
+    {
+      "id": "T-TESTS",
+      "projectId": "P-PHASE1",
+      "status": "QUEUED",
+      "assignee": "nyx-05"
+    }
+  ],
+  "queue": {
+    "items": [],
+    "counts": {}
+  },
+  "workforce": {
+    "board": [],
+    "summary": {
+      "open": 0,
+      "employed": 0,
+      "training": 0,
+      "free": 0
+    }
+  },
+  "d4Ledger": {
+    "integrity": true,
+    "mintDynamicsBalance": 0,
+    "mintDynamicsWorkers": 0
+  }
+}

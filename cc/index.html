@@ -64,6 +64,11 @@
   .pop-row.cert .st { color:var(--blue); } .pop-row.fail .st { color:var(--red); }
   .pop-row.kkh .st { color:var(--red); } .pop-row.train .st { color:var(--cyan); }
   .pop-sum { font-size:11px; color:#aaa; margin:4px 0; }
+  .live-grid { display:grid; grid-template-columns: 1fr 1fr; gap:6px; font-size:12px; }
+  .live-kv { border:1px solid var(--blue); padding:4px 6px; }
+  .live-kv .k { color:var(--blue); font-size:10px; }
+  .live-kv .v { color:var(--red); font-weight:bold; }
+  .live-err { color:var(--red); font-size:12px; border:1px solid var(--red); padding:4px 6px; }
   @media (max-width: 900px) { .hud { grid-template-columns: 1fr; } }
 </style>
 </head>
@@ -98,7 +103,14 @@
   </section>
 
   <aside class="panel">
-    <h1>WWW EXIT GATE</h1>
+    <h1>LIVE DATA // HEARTBEAT</h1>
+    <div id="live-status" class="muted">loading live snapshot...</div>
+    <div id="live-kv" class="live-grid"></div>
+    <div class="muted" style="margin-top:6px">D9 WORKFORCE BOARD</div>
+    <div id="live-board" class="pop-list"></div>
+    <div class="muted" style="margin-top:6px">DISTRICT LOAD</div>
+    <div id="live-districts" class="pop-list"></div>
+    <h1 style="margin-top:12px">WWW EXIT GATE</h1>
     <div id="gate" class="gate secured">
       <div class="muted">GATE STATUS</div>
       <div class="state" id="gate-state">SECURED</div>
@@ -901,6 +913,44 @@ document.getElementById("view-iso").onclick = function () { applyTransform(true)
 document.getElementById("zoom-in").onclick = function () { scale = Math.min(2, scale + 0.1); applyTransform(false); };
 document.getElementById("zoom-out").onclick = function () { scale = Math.max(0.5, scale - 0.1); applyTransform(false); };
 document.getElementById("reset").onclick = function () { scale = 1; applyTransform(false); };
+
+// ===== LIVE SNAPSHOT (hud/live.json, written by the heartbeat) =====
+// Shows real backend numbers. If the file is missing or invalid, the panel says so and does not show stale values.
+function esc(s) { return String(s).replace(/[&<>"']/g, function (c) { return ({ "&":"&amp;", "<":"&lt;", ">":"&gt;", '"':"&quot;", "'":"&#39;" })[c]; }); }
+function renderLive(snap) {
+  const kv = document.getElementById("live-kv");
+  const kvs = [
+    ["TICK", snap.tick],
+    ["KKH PATIENTS", snap.kkh.inHospital],
+    ["D4 LEDGER", snap.d4Ledger.integrity ? "BALANCED" : "IMBALANCED"],
+    ["MINT DYNAMICS", snap.d4Ledger.mintDynamicsWorkers + " workers"],
+    ["MINT BALANCE", snap.d4Ledger.mintDynamicsBalance.toFixed(2) + " CCC"],
+    ["D9 OPEN JOBS", snap.workforce.summary.open],
+    ["D9 EMPLOYED", snap.workforce.summary.employed],
+    ["D9 TRAINING", snap.workforce.summary.training],
+  ];
+  kv.innerHTML = kvs.map(function (p) { return '<div class="live-kv"><div class="k">' + esc(p[0]) + '</div><div class="v">' + esc(p[1]) + '</div></div>'; }).join("");
+  document.getElementById("live-board").innerHTML = snap.workforce.board.length
+    ? snap.workforce.board.map(function (j) { return '<div class="pop-row"><span class="k">' + esc(j.employer) + '</span><span>' + esc(j.requiredTier) + ' ' + esc(j.salary) + ' CCC x' + esc(j.openings) + '</span></div>'; }).join("")
+    : '<div class="muted">no open listings</div>';
+  document.getElementById("live-districts").innerHTML = snap.districts.map(function (d) {
+    return '<div class="pop-row"><span class="k">' + esc(d.district) + '</span><span>' + esc(d.citizens) + ' citizens' + (d.burnoutAlerts ? ' | <span class="st">' + esc(d.burnoutAlerts) + ' KKH alert</span>' : '') + '</span></div>';
+  }).join("");
+  document.getElementById("live-status").textContent = "snapshot " + snap.generatedAt;
+}
+function loadLive() {
+  fetch("hud/live.json", { cache: "no-store" })
+    .then(function (r) { if (!r.ok) throw new Error("HTTP " + r.status); return r.json(); })
+    .then(function (snap) {
+      if (typeof snap.tick !== "number" || !snap.d4Ledger || !snap.workforce) throw new Error("snapshot shape invalid");
+      renderLive(snap);
+    })
+    .catch(function (e) {
+      document.getElementById("live-status").innerHTML = '<div class="live-err">LIVE DATA UNAVAILABLE: ' + esc(e.message) + '</div>';
+    });
+}
+loadLive();
+setInterval(loadLive, 60000);
 
 renderMap();
 renderAll();
