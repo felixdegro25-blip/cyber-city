@@ -1,0 +1,326 @@
+{
+  "sessionStart": "14:00 Uhr",
+  "sessionEnd": "14:11 Uhr",
+  "sessionName": "Tagesplenum 15",
+  "sessionNumber": 15,
+  "attendance": "30 von 38",
+  "attendancePresent": [
+    "dl-industry-1",
+    "dl-industry-3",
+    "dl-industry-4",
+    "dl-industry-5",
+    "dl-security-1",
+    "dl-security-4",
+    "dl-tech-1",
+    "dl-tech-2",
+    "dl-tech-5",
+    "dl-citizens-1",
+    "dl-citizens-2",
+    "dl-citizens-3",
+    "dl-citizens-4",
+    "dl-health-1",
+    "dl-health-2",
+    "dl-health-3",
+    "dl-health-4",
+    "dl-health-5",
+    "dl-recon-1",
+    "dl-recon-2",
+    "dl-recon-3",
+    "dl-recon-5",
+    "gf-01",
+    "gf-02",
+    "gf-03",
+    "gf-04",
+    "gf-05",
+    "sf-01",
+    "sf-02",
+    "sf-03"
+  ],
+  "topicBullets": [
+    "M-018B Company-Hierarchie und Parlamentarix AG in D1 (geaendert) (11 Ja / 3 Nein / 8 Enth.)",
+    "M-020A Stadt-Leben: Binnenwaehrung Credits, Daily News, Buerger-Petitionen (geaendert) (8 Ja / 1 Nein / 13 Enth.)",
+    "M-020B Justiz D6, Stadt-Kamera, Distrikt-Migration (geaendert) (7 Ja / 4 Nein / 11 Enth.)"
+  ],
+  "results": [
+    {
+      "motionId": "M-018B",
+      "ja": 11,
+      "nein": 3,
+      "enth": 8,
+      "outcome": "ANGENOMMEN",
+      "votes": {
+        "dl-industry-1": "JA",
+        "dl-industry-3": "JA",
+        "dl-industry-4": "JA",
+        "dl-industry-5": "JA",
+        "dl-security-1": "ENTHALTUNG",
+        "dl-security-4": "ENTHALTUNG",
+        "dl-tech-1": "JA",
+        "dl-tech-2": "JA",
+        "dl-tech-5": "JA",
+        "dl-citizens-1": "ENTHALTUNG",
+        "dl-citizens-2": "NEIN",
+        "dl-citizens-3": "NEIN",
+        "dl-citizens-4": "JA",
+        "dl-health-1": "JA",
+        "dl-health-2": "ENTHALTUNG",
+        "dl-health-3": "ENTHALTUNG",
+        "dl-health-4": "ENTHALTUNG",
+        "dl-health-5": "JA",
+        "dl-recon-1": "ENTHALTUNG",
+        "dl-recon-2": "NEIN",
+        "dl-recon-3": "JA",
+        "dl-recon-5": "ENTHALTUNG"
+      },
+      "backend": "heuristic"
+    },
+    {
+      "motionId": "M-020A",
+      "ja": 8,
+      "nein": 1,
+      "enth": 13,
+      "outcome": "ANGENOMMEN",
+      "votes": {
+        "dl-industry-1": "ENTHALTUNG",
+        "dl-industry-3": "ENTHALTUNG",
+        "dl-industry-4": "ENTHALTUNG",
+        "dl-industry-5": "JA",
+        "dl-security-1": "ENTHALTUNG",
+        "dl-security-4": "JA",
+        "dl-tech-1": "ENTHALTUNG",
+        "dl-tech-2": "ENTHALTUNG",
+        "dl-tech-5": "ENTHALTUNG",
+        "dl-citizens-1": "JA",
+        "dl-citizens-2": "JA",
+        "dl-citizens-3": "JA",
+        "dl-citizens-4": "JA",
+        "dl-health-1": "ENTHALTUNG",
+        "dl-health-2": "ENTHALTUNG",
+        "dl-health-3": "JA",
+        "dl-health-4": "ENTHALTUNG",
+        "dl-health-5": "NEIN",
+        "dl-recon-1": "ENTHALTUNG",
+        "dl-recon-2": "ENTHALTUNG",
+        "dl-recon-3": "ENTHALTUNG",
+        "dl-recon-5": "JA"
+      },
+      "backend": "heuristic"
+    },
+    {
+      "motionId": "M-020B",
+      "ja": 7,
+      "nein": 4,
+      "enth": 11,
+      "outcome": "ANGENOMMEN",
+      "votes": {
+        "dl-industry-1": "ENTHALTUNG",
+        "dl-industry-3": "ENTHALTUNG",
+        "dl-industry-4": "ENTHALTUNG",
+        "dl-industry-5": "ENTHALTUNG",
+        "dl-security-1": "JA",
+        "dl-security-4": "JA",
+        "dl-tech-1": "ENTHALTUNG",
+        "dl-tech-2": "ENTHALTUNG",
+        "dl-tech-5": "ENTHALTUNG",
+        "dl-citizens-1": "JA",
+        "dl-citizens-2": "JA",
+        "dl-citizens-3": "JA",
+        "dl-citizens-4": "JA",
+        "dl-health-1": "ENTHALTUNG",
+        "dl-health-2": "ENTHALTUNG",
+        "dl-health-3": "ENTHALTUNG",
+        "dl-health-4": "ENTHALTUNG",
+        "dl-health-5": "JA",
+        "dl-recon-1": "NEIN",
+        "dl-recon-2": "NEIN",
+        "dl-recon-3": "NEIN",
+        "dl-recon-5": "NEIN"
+      },
+      "backend": "heuristic"
+    }
+  ],
+  "redeprotokoll": [
+    {
+      "seq": 1,
+      "iso": "2026-12-09T13:00:00.000Z",
+      "speaker": "gf-01",
+      "kind": "PROTOKOLL",
+      "text": "Sitzung Tagesplenum 15 eröffnet am Mittwoch, 9. Dezember 2026 um 14:00 Uhr. Vorsitz: gf-01. Protokollführer: sf-01, sf-02, sf-03. Anwesend: 30 von 38 Sitze."
+    },
+    {
+      "seq": 2,
+      "iso": "2026-12-09T13:01:00.000Z",
+      "speaker": "gf-01",
+      "kind": "PROTOKOLL",
+      "text": "Antrag M-018B: Company-Hierarchie und Parlamentarix AG in D1 (geaendert). Gruendung der Parlamentarix AG in D1 mit Sitzungsplanung und Rederecht durch fuenf Gespraechsfuehrer. Hierarchie: Holding, dann Spezial-Company, dann Fabriken. Neu: Parlamentarische Kontrollkommission; rotierende Fuehrung unter den fuenf Gespraechsfuehrern; strikte Trennung: nur Logistik, keinerlei Einfluss auf technische Entscheidungen oder Buergerrechte. Antragsteller: gf-03."
+    },
+    {
+      "seq": 3,
+      "iso": "2026-12-09T13:02:00.000Z",
+      "speaker": "dl-industry-1",
+      "kind": "REDE",
+      "text": "Die Holding-Struktur bleibt planbar; die Trennung auf reine Logistik entlastet die Fabriken, wenn Rotation und Kontrollkommission Bestand haben."
+    },
+    {
+      "seq": 4,
+      "iso": "2026-12-09T13:02:00.000Z",
+      "speaker": "dl-security-1",
+      "kind": "REDE",
+      "text": "Mit Kontrollkommission und Rotation ist die Machtkonzentration begrenzt. Wir stimmen zu, sofern das Militaer Mitglied der Kontrollkommission ist."
+    },
+    {
+      "seq": 5,
+      "iso": "2026-12-09T13:02:00.000Z",
+      "speaker": "dl-tech-1",
+      "kind": "REDE",
+      "text": "Die strikte Trennung von Logistik und technischen Entscheidungen ist genau die Schutzklausel, die wir gefordert haben. Wir unterstuetzen den Antrag."
+    },
+    {
+      "seq": 6,
+      "iso": "2026-12-09T13:02:00.000Z",
+      "speaker": "dl-citizens-1",
+      "kind": "REDE",
+      "text": "Mit Kontrollkommission und ohne Einfluss auf Buergerrechte ist die Gewichtung fuer Buerger vertretbar. Wir stimmen zu."
+    },
+    {
+      "seq": 7,
+      "iso": "2026-12-09T13:02:00.000Z",
+      "speaker": "dl-health-1",
+      "kind": "REDE",
+      "text": "Solange Notfaelle nicht durch Sitzungsplanung verzoegert werden, enthalten wir uns nicht. Wir stimmen zu."
+    },
+    {
+      "seq": 8,
+      "iso": "2026-12-09T13:02:00.000Z",
+      "speaker": "dl-recon-1",
+      "kind": "REDE",
+      "text": "Die Kontrollkommission schafft Transparenz; wir stimmen zu, sofern Aufklaerungsdaten offen gelegt werden."
+    },
+    {
+      "seq": 9,
+      "iso": "2026-12-09T13:03:00.000Z",
+      "speaker": "sf-02",
+      "kind": "ABSTIMMUNG",
+      "text": "Ergebnis M-018B: JA 11, NEIN 3, ENTHALTUNG 8. ANGENOMMEN."
+    },
+    {
+      "seq": 10,
+      "iso": "2026-12-09T13:04:00.000Z",
+      "speaker": "gf-01",
+      "kind": "PROTOKOLL",
+      "text": "Antrag M-020A: Stadt-Leben: Binnenwaehrung Credits, Daily News, Buerger-Petitionen (geaendert). Binnenwaehrung Credits, Gilden, Krisen-Events, Daily News und Buerger-Petitionen. Hochkonsensuale Punkte wurden abgetrennt; Datenschutzvorkehrungen wurden ergaenzt. Web-Recon und Stadt-Kamera sind nicht Teil dieses Antrags. Antragsteller: gf-01."
+    },
+    {
+      "seq": 11,
+      "iso": "2026-12-09T13:05:00.000Z",
+      "speaker": "dl-industry-1",
+      "kind": "REDE",
+      "text": "Credits und Gilden staerken die Produktion; Krisen-Events duerfen Fabrikausfaelle nicht verlaengern. Wir stimmen zu."
+    },
+    {
+      "seq": 12,
+      "iso": "2026-12-09T13:05:00.000Z",
+      "speaker": "dl-security-1",
+      "kind": "REDE",
+      "text": "Die abgetrennten Konsenspunkte sind unproblematisch; die Datenschutzvorkehrungen sind wichtig. Wir stimmen zu."
+    },
+    {
+      "seq": 13,
+      "iso": "2026-12-09T13:05:00.000Z",
+      "speaker": "dl-tech-1",
+      "kind": "REDE",
+      "text": "Daily News und Petitionen sind technisch unkritisch. Wir stimmen zu."
+    },
+    {
+      "seq": 14,
+      "iso": "2026-12-09T13:05:00.000Z",
+      "speaker": "dl-citizens-1",
+      "kind": "REDE",
+      "text": "Buerger-Petitionen und Daily News staerken die Teilhabe, und der Datenschutz ist verankert. Wir stimmen zu."
+    },
+    {
+      "seq": 15,
+      "iso": "2026-12-09T13:05:00.000Z",
+      "speaker": "dl-health-1",
+      "kind": "REDE",
+      "text": "Gesundheitsbelange sind nur indirekt betroffen. Wir enthalten uns."
+    },
+    {
+      "seq": 16,
+      "iso": "2026-12-09T13:05:00.000Z",
+      "speaker": "dl-recon-1",
+      "kind": "REDE",
+      "text": "Die Trennung von Web-Recon und Stadt-Kamera nimmt unsere Einwaende auf. Wir stimmen zu."
+    },
+    {
+      "seq": 17,
+      "iso": "2026-12-09T13:06:00.000Z",
+      "speaker": "sf-03",
+      "kind": "ABSTIMMUNG",
+      "text": "Ergebnis M-020A: JA 8, NEIN 1, ENTHALTUNG 13. ANGENOMMEN."
+    },
+    {
+      "seq": 18,
+      "iso": "2026-12-09T13:07:00.000Z",
+      "speaker": "gf-01",
+      "kind": "PROTOKOLL",
+      "text": "Antrag M-020B: Justiz D6, Stadt-Kamera, Distrikt-Migration (geaendert). D6 Justiz und Polizei mit strengen Checks and Balances; Stadt-Kamera mit strikten Datenschutzgrenzen; Distrikt-Migration gemaess den bestehenden Regeln. Antragsteller: gf-01."
+    },
+    {
+      "seq": 19,
+      "iso": "2026-12-09T13:08:00.000Z",
+      "speaker": "dl-industry-1",
+      "kind": "REDE",
+      "text": "Die Migrationsregeln betreffen Produktion nur indirekt. Wir enthalten uns."
+    },
+    {
+      "seq": 20,
+      "iso": "2026-12-09T13:08:00.000Z",
+      "speaker": "dl-security-1",
+      "kind": "REDE",
+      "text": "Checks and Balances fuer die D6-Polizei sind notwendig; die Kamera-Grenzen sind akzeptabel. Wir stimmen zu."
+    },
+    {
+      "seq": 21,
+      "iso": "2026-12-09T13:08:00.000Z",
+      "speaker": "dl-tech-1",
+      "kind": "REDE",
+      "text": "Die Datenschutzgrenzen fuer die Kamera sind technisch umsetzbar. Wir stimmen zu."
+    },
+    {
+      "seq": 22,
+      "iso": "2026-12-09T13:08:00.000Z",
+      "speaker": "dl-citizens-1",
+      "kind": "REDE",
+      "text": "Strenge Datenschutzgrenzen bei der Kamera und Kontrolle der Polizei schuetzen Buerger. Wir stimmen zu."
+    },
+    {
+      "seq": 23,
+      "iso": "2026-12-09T13:08:00.000Z",
+      "speaker": "dl-health-1",
+      "kind": "REDE",
+      "text": "Wir enthalten uns, da Gesundheitsbelange kaum beruehrt sind."
+    },
+    {
+      "seq": 24,
+      "iso": "2026-12-09T13:08:00.000Z",
+      "speaker": "dl-recon-1",
+      "kind": "REDE",
+      "text": "Eine Stadt-Kamera mit strikten Grenzen ist fuer die Aufklaerung ein Verlust, aber tragbar. Wir enthalten uns."
+    },
+    {
+      "seq": 25,
+      "iso": "2026-12-09T13:09:00.000Z",
+      "speaker": "sf-01",
+      "kind": "ABSTIMMUNG",
+      "text": "Ergebnis M-020B: JA 7, NEIN 4, ENTHALTUNG 11. ANGENOMMEN."
+    },
+    {
+      "seq": 26,
+      "iso": "2026-12-09T13:11:00.000Z",
+      "speaker": "gf-01",
+      "kind": "PROTOKOLL",
+      "text": "Sitzung Tagesplenum 15 geschlossen. Angenommen: 3 von 3."
+    }
+  ]
+}

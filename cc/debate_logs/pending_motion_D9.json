@@ -1,0 +1,28 @@
+{
+  "status": "PENDING_PLENARY",
+  "recordedAt": "2026-12-09T13:31:14Z",
+  "proposer": "Felix Degro (explicit approval)",
+  "motionId": "M-021-D9",
+  "title": "Gruendung Distrikt D9 'Specializing' (Arbeits- und Qualifikationszentrum) und Nexus Work & Career AG",
+  "provisions": [
+    "Distrikt D9 'Specializing' is founded as the labor and qualification district.",
+    "The Nexus Work & Career AG (Arbeitsamt Cyber-City) is established in D9 as the operator of the job board.",
+    "Companies (Mint Dynamics, RailCore, Parlamentarix, Dr. Snail Holding) post listings with a required skill tier (Junior, Mid, Specialist, Lead) and a salary in CCC.",
+    "Citizens start at a skill tier derived from their current tier and must hold the required certificate to take a job.",
+    "Free agents apply through the board. Unplaced agents enroll at the Nexus Academy in D3 and graduate one tier per 8 ticks.",
+    "Salaries are paid every 4 ticks through the CCC ledger with the standard 12 percent income tax."
+  ],
+  "implementation": {
+    "module": "/workspace/user/cc/city/workforce.ts",
+    "tests": "/workspace/user/cc/city/workforce_tests.ts (13 tests passing)",
+    "engineIntegration": "/workspace/user/cc/city/engine.ts tick() runs laborTick each tick",
+    "heartbeat": "/workspace/user/cc/heartbeat.ts persists the workforce state"
+  },
+  "openItems": [
+    "The District type in supervisor.ts lists D1 to D7 only. D9 is handled by a labor constant (LABOR_DISTRICT) and is not yet a full citizen district, so it does not appear in the HUD grid or referendum district interests.",
+    "Nexus Work & Career AG is a constant in code, not a registered company entity in the roster.",
+    "Employers are plain strings. They are not yet added to the CitizenCompany type.",
+    "The heartbeat comment says 15 minutes, not 30. The labor step runs on each heartbeat tick, so its cadence matches the heartbeat. Felix should confirm the intended interval.",
+    "Tier thresholds and salaries (Junior 300, Mid 450, Specialist 650, Lead 900 CCC) and the 8-tick training length are placeholder values for Felix to confirm."
+  ]
+}
