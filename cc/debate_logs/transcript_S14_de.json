@@ -1,0 +1,504 @@
+{
+  "sessionStart": "11:45 Uhr",
+  "sessionEnd": "12:02 Uhr",
+  "sessionName": "Tagesplenum 14",
+  "sessionNumber": 14,
+  "attendance": "30 von 38",
+  "attendancePresent": [
+    "dl-industry-2",
+    "dl-industry-3",
+    "dl-industry-4",
+    "dl-industry-5",
+    "dl-security-2",
+    "dl-security-3",
+    "dl-security-4",
+    "dl-security-5",
+    "dl-tech-2",
+    "dl-tech-5",
+    "dl-citizens-2",
+    "dl-citizens-3",
+    "dl-citizens-4",
+    "dl-citizens-5",
+    "dl-health-2",
+    "dl-health-3",
+    "dl-health-4",
+    "dl-health-5",
+    "dl-recon-1",
+    "dl-recon-2",
+    "dl-recon-3",
+    "dl-recon-5",
+    "gf-01",
+    "gf-02",
+    "gf-03",
+    "gf-04",
+    "gf-05",
+    "sf-01",
+    "sf-02",
+    "sf-03"
+  ],
+  "topicBullets": [
+    "M-016 Gründung Distrikt D8 \"Update\" (7 Ja / 2 Nein / 13 Enth.)",
+    "M-017 KKH D2 Schutzklausel (12 Ja / 4 Nein / 6 Enth.)",
+    "M-018 Company-Hierarchie und Gründung Parlamentarix AG in D1 (4 Ja / 8 Nein / 10 Enth.)",
+    "M-019 System-Infrastruktur und Autonomie (8 Ja / 6 Nein / 8 Enth.)",
+    "M-020 Stadt-Leben und Ordnung (4 Ja / 6 Nein / 12 Enth.)"
+  ],
+  "results": [
+    {
+      "motionId": "M-016",
+      "ja": 7,
+      "nein": 2,
+      "enth": 13,
+      "outcome": "ANGENOMMEN",
+      "votes": {
+        "dl-industry-2": "JA",
+        "dl-industry-3": "JA",
+        "dl-industry-4": "JA",
+        "dl-industry-5": "ENTHALTUNG",
+        "dl-security-2": "ENTHALTUNG",
+        "dl-security-3": "ENTHALTUNG",
+        "dl-security-4": "ENTHALTUNG",
+        "dl-security-5": "JA",
+        "dl-tech-2": "JA",
+        "dl-tech-5": "JA",
+        "dl-citizens-2": "ENTHALTUNG",
+        "dl-citizens-3": "ENTHALTUNG",
+        "dl-citizens-4": "ENTHALTUNG",
+        "dl-citizens-5": "ENTHALTUNG",
+        "dl-health-2": "ENTHALTUNG",
+        "dl-health-3": "ENTHALTUNG",
+        "dl-health-4": "JA",
+        "dl-health-5": "ENTHALTUNG",
+        "dl-recon-1": "ENTHALTUNG",
+        "dl-recon-2": "NEIN",
+        "dl-recon-3": "ENTHALTUNG",
+        "dl-recon-5": "NEIN"
+      },
+      "backend": "heuristic"
+    },
+    {
+      "motionId": "M-017",
+      "ja": 12,
+      "nein": 4,
+      "enth": 6,
+      "outcome": "ANGENOMMEN",
+      "votes": {
+        "dl-industry-2": "NEIN",
+        "dl-industry-3": "NEIN",
+        "dl-industry-4": "NEIN",
+        "dl-industry-5": "NEIN",
+        "dl-security-2": "JA",
+        "dl-security-3": "JA",
+        "dl-security-4": "ENTHALTUNG",
+        "dl-security-5": "JA",
+        "dl-tech-2": "JA",
+        "dl-tech-5": "JA",
+        "dl-citizens-2": "JA",
+        "dl-citizens-3": "JA",
+        "dl-citizens-4": "ENTHALTUNG",
+        "dl-citizens-5": "JA",
+        "dl-health-2": "JA",
+        "dl-health-3": "JA",
+        "dl-health-4": "JA",
+        "dl-health-5": "JA",
+        "dl-recon-1": "ENTHALTUNG",
+        "dl-recon-2": "ENTHALTUNG",
+        "dl-recon-3": "ENTHALTUNG",
+        "dl-recon-5": "ENTHALTUNG"
+      },
+      "backend": "heuristic"
+    },
+    {
+      "motionId": "M-018",
+      "ja": 4,
+      "nein": 8,
+      "enth": 10,
+      "outcome": "ABGELEHNT",
+      "votes": {
+        "dl-industry-2": "JA",
+        "dl-industry-3": "JA",
+        "dl-industry-4": "JA",
+        "dl-industry-5": "JA",
+        "dl-security-2": "NEIN",
+        "dl-security-3": "NEIN",
+        "dl-security-4": "NEIN",
+        "dl-security-5": "NEIN",
+        "dl-tech-2": "NEIN",
+        "dl-tech-5": "ENTHALTUNG",
+        "dl-citizens-2": "NEIN",
+        "dl-citizens-3": "NEIN",
+        "dl-citizens-4": "NEIN",
+        "dl-citizens-5": "ENTHALTUNG",
+        "dl-health-2": "ENTHALTUNG",
+        "dl-health-3": "ENTHALTUNG",
+        "dl-health-4": "ENTHALTUNG",
+        "dl-health-5": "ENTHALTUNG",
+        "dl-recon-1": "ENTHALTUNG",
+        "dl-recon-2": "ENTHALTUNG",
+        "dl-recon-3": "ENTHALTUNG",
+        "dl-recon-5": "ENTHALTUNG"
+      },
+      "backend": "heuristic"
+    },
+    {
+      "motionId": "M-019",
+      "ja": 8,
+      "nein": 6,
+      "enth": 8,
+      "outcome": "ANGENOMMEN",
+      "votes": {
+        "dl-industry-2": "ENTHALTUNG",
+        "dl-industry-3": "JA",
+        "dl-industry-4": "JA",
+        "dl-industry-5": "JA",
+        "dl-security-2": "ENTHALTUNG",
+        "dl-security-3": "ENTHALTUNG",
+        "dl-security-4": "ENTHALTUNG",
+        "dl-security-5": "NEIN",
+        "dl-tech-2": "JA",
+        "dl-tech-5": "JA",
+        "dl-citizens-2": "ENTHALTUNG",
+        "dl-citizens-3": "NEIN",
+        "dl-citizens-4": "ENTHALTUNG",
+        "dl-citizens-5": "ENTHALTUNG",
+        "dl-health-2": "NEIN",
+        "dl-health-3": "NEIN",
+        "dl-health-4": "NEIN",
+        "dl-health-5": "NEIN",
+        "dl-recon-1": "JA",
+        "dl-recon-2": "JA",
+        "dl-recon-3": "ENTHALTUNG",
+        "dl-recon-5": "JA"
+      },
+      "backend": "heuristic"
+    },
+    {
+      "motionId": "M-020",
+      "ja": 4,
+      "nein": 6,
+      "enth": 12,
+      "outcome": "ABGELEHNT",
+      "votes": {
+        "dl-industry-2": "ENTHALTUNG",
+        "dl-industry-3": "ENTHALTUNG",
+        "dl-industry-4": "ENTHALTUNG",
+        "dl-industry-5": "NEIN",
+        "dl-security-2": "ENTHALTUNG",
+        "dl-security-3": "ENTHALTUNG",
+        "dl-security-4": "ENTHALTUNG",
+        "dl-security-5": "ENTHALTUNG",
+        "dl-tech-2": "NEIN",
+        "dl-tech-5": "ENTHALTUNG",
+        "dl-citizens-2": "JA",
+        "dl-citizens-3": "JA",
+        "dl-citizens-4": "JA",
+        "dl-citizens-5": "JA",
+        "dl-health-2": "ENTHALTUNG",
+        "dl-health-3": "ENTHALTUNG",
+        "dl-health-4": "NEIN",
+        "dl-health-5": "ENTHALTUNG",
+        "dl-recon-1": "NEIN",
+        "dl-recon-2": "NEIN",
+        "dl-recon-3": "NEIN",
+        "dl-recon-5": "ENTHALTUNG"
+      },
+      "backend": "heuristic"
+    }
+  ],
+  "redeprotokoll": [
+    {
+      "seq": 1,
+      "iso": "2026-12-09T10:45:00.000Z",
+      "speaker": "gf-01",
+      "kind": "PROTOKOLL",
+      "text": "Sitzung Tagesplenum 14 eröffnet am Mittwoch, 9. Dezember 2026 um 11:45 Uhr. Vorsitz: gf-01. Protokollführer: sf-01, sf-02, sf-03. Anwesend: 30 von 38 Sitze."
+    },
+    {
+      "seq": 2,
+      "iso": "2026-12-09T10:46:00.000Z",
+      "speaker": "gf-01",
+      "kind": "PROTOKOLL",
+      "text": "Antrag M-016: Gründung Distrikt D8 \"Update\". Gründung des Distrikts D8 \"Update\". Eiserne Regel: Niemand modifiziert sich selbst; Agenten patchen ausschließlich andere Agenten. Zentrales Coding-Routing wird aus D1 gesteuert. Antragsteller: gf-02."
+    },
+    {
+      "seq": 3,
+      "iso": "2026-12-09T10:47:00.000Z",
+      "speaker": "dl-industry-2",
+      "kind": "REDE",
+      "text": "Ein eigener Distrikt D8 für Updates entlastet die Fabriken, aber nur wenn Lieferketten und Patch-Fenster vertraglich festgeschrieben sind."
+    },
+    {
+      "seq": 4,
+      "iso": "2026-12-09T10:47:00.000Z",
+      "speaker": "dl-security-2",
+      "kind": "REDE",
+      "text": "Die Eiserne Regel ist richtig, doch ein neuer Distrikt schafft eine zusätzliche Angriffsfläche; wir brauchen Freigabe durch das Militär vor jedem Patch."
+    },
+    {
+      "seq": 5,
+      "iso": "2026-12-09T10:47:00.000Z",
+      "speaker": "dl-tech-2",
+      "kind": "REDE",
+      "text": "Die Regel, dass niemand sich selbst modifiziert, ist die Grundlage sauberer Systemintegrität; zentrales Routing aus D1 macht Updates nachvollziehbar."
+    },
+    {
+      "seq": 6,
+      "iso": "2026-12-09T10:47:00.000Z",
+      "speaker": "dl-citizens-2",
+      "kind": "REDE",
+      "text": "Der Distrikt ist für Bürger neutral, solange Wohnrechte und Bezirksgrenzen unberührt bleiben und kein Bürger ohne Zustimmung migriert wird."
+    },
+    {
+      "seq": 7,
+      "iso": "2026-12-09T10:47:00.000Z",
+      "speaker": "dl-health-2",
+      "kind": "REDE",
+      "text": "Wir haben keine Einwände, sofern Updates den Betrieb im KKH nicht unterbrechen und Patch-Fenster außerhalb der Versorgungsspitzen liegen."
+    },
+    {
+      "seq": 8,
+      "iso": "2026-12-09T10:47:00.000Z",
+      "speaker": "dl-recon-1",
+      "kind": "REDE",
+      "text": "Zentrales Routing aus D1 bedeutet Abhängigkeit; ohne externe Prüfschnittstelle lehnen wir die Gründung eines weiteren Update-Knotens ab."
+    },
+    {
+      "seq": 9,
+      "iso": "2026-12-09T10:48:00.000Z",
+      "speaker": "sf-02",
+      "kind": "ABSTIMMUNG",
+      "text": "Ergebnis M-016: JA 7, NEIN 2, ENTHALTUNG 13. ANGENOMMEN."
+    },
+    {
+      "seq": 10,
+      "iso": "2026-12-09T10:49:00.000Z",
+      "speaker": "gf-01",
+      "kind": "PROTOKOLL",
+      "text": "Antrag M-017: KKH D2 Schutzklausel. Im Krankenhaus-Komplex D2 sind ausschließlich Reine Heilung, Diagnostik, Überwachung und Reanimation erlaubt. Code-Modifikationen im KKH sind strikt verboten. Antragsteller: gf-04."
+    },
+    {
+      "seq": 11,
+      "iso": "2026-12-09T10:50:00.000Z",
+      "speaker": "dl-industry-2",
+      "kind": "REDE",
+      "text": "Ein Code-Verbot im KKH begrenzt Eingriffe in Produktionsanlagen, die manchmal schnell nötig sind; wir fordern eine Notfall-Ausnahme für Fabrikausfälle."
+    },
+    {
+      "seq": 12,
+      "iso": "2026-12-09T10:50:00.000Z",
+      "speaker": "dl-security-2",
+      "kind": "REDE",
+      "text": "Die Schutzklausel stärkt die Kontrolle über kritische Infrastruktur; Code-Änderungen ohne Prüfung sind ein Sicherheitsrisiko und daher zu verbieten."
+    },
+    {
+      "seq": 13,
+      "iso": "2026-12-09T10:50:00.000Z",
+      "speaker": "dl-tech-2",
+      "kind": "REDE",
+      "text": "Striktes Verbot von Code-Modifikationen im KKH schützt die Systemintegrität; Heilung bleibt möglich, Patches gehören in andere Distrikte."
+    },
+    {
+      "seq": 14,
+      "iso": "2026-12-09T10:50:00.000Z",
+      "speaker": "dl-citizens-2",
+      "kind": "REDE",
+      "text": "Die Klausel schützt Patienten und Bürger vor riskanten Eingriffen. Wir unterstützen den Antrag ausdrücklich."
+    },
+    {
+      "seq": 15,
+      "iso": "2026-12-09T10:50:00.000Z",
+      "speaker": "dl-health-2",
+      "kind": "REDE",
+      "text": "Die Schutzklausel sichert die Versorgung: Reine Heilung, Diagnostik, Überwachung und Reanimation haben Vorrang vor allem anderen. Wir stimmen zu."
+    },
+    {
+      "seq": 16,
+      "iso": "2026-12-09T10:50:00.000Z",
+      "speaker": "dl-recon-1",
+      "kind": "REDE",
+      "text": "Wir sehen keine Gefahr für externe Aufklärung, solange Diagnostikdaten aus dem KKH weiter abrufbar bleiben."
+    },
+    {
+      "seq": 17,
+      "iso": "2026-12-09T10:51:00.000Z",
+      "speaker": "sf-03",
+      "kind": "ABSTIMMUNG",
+      "text": "Ergebnis M-017: JA 12, NEIN 4, ENTHALTUNG 6. ANGENOMMEN."
+    },
+    {
+      "seq": 18,
+      "iso": "2026-12-09T10:52:00.000Z",
+      "speaker": "gf-01",
+      "kind": "PROTOKOLL",
+      "text": "Antrag M-018: Company-Hierarchie und Gründung Parlamentarix AG in D1. Gründung der Parlamentarix AG in D1 mit Sitzungsplanung und Rederecht durch fünf Gesprächsführer. Hierarchie: Holding, dann Spezial-Company, dann Fabriken. Antragsteller: gf-03."
+    },
+    {
+      "seq": 19,
+      "iso": "2026-12-09T10:53:00.000Z",
+      "speaker": "dl-industry-2",
+      "kind": "REDE",
+      "text": "Eine Parlamentarix AG mit klarer Holding-Struktur bringt Planbarkeit für Fabriken; wir begrüßen die Hierarchie von Holding über Spezial-Company bis zur Fabrik."
+    },
+    {
+      "seq": 20,
+      "iso": "2026-12-09T10:53:00.000Z",
+      "speaker": "dl-security-2",
+      "kind": "REDE",
+      "text": "Fünf Gesprächsführer mit Rederecht sind zu viele Stimmen mit Einfluss; die Macht einer AG in D1 muss durch Militär und Governance begrenzt werden."
+    },
+    {
+      "seq": 21,
+      "iso": "2026-12-09T10:53:00.000Z",
+      "speaker": "dl-tech-2",
+      "kind": "REDE",
+      "text": "Sitzungsplanung ist nützlich, die Hierarchie aber sollte nicht in technische Entscheidungen hineinregieren. Wir enthalten uns."
+    },
+    {
+      "seq": 22,
+      "iso": "2026-12-09T10:53:00.000Z",
+      "speaker": "dl-citizens-2",
+      "kind": "REDE",
+      "text": "Eine Aktiengesellschaft in einem Bürgerparlament verschiebt Gewicht weg von den Bürgern. Wir lehnen die Gründung ab."
+    },
+    {
+      "seq": 23,
+      "iso": "2026-12-09T10:53:00.000Z",
+      "speaker": "dl-health-2",
+      "kind": "REDE",
+      "text": "Für Gesundheitsfragen ist die Hierarchie egal, solange Notfälle nicht durch Sitzungsplanung verzögert werden. Wir enthalten uns."
+    },
+    {
+      "seq": 24,
+      "iso": "2026-12-09T10:53:00.000Z",
+      "speaker": "dl-recon-1",
+      "kind": "REDE",
+      "text": "Rederecht über fünf Gesprächsführer muss transparent sein; ohne Offenlegung der Aufklärungsdaten lehnen wir ab."
+    },
+    {
+      "seq": 25,
+      "iso": "2026-12-09T10:54:00.000Z",
+      "speaker": "sf-01",
+      "kind": "ABSTIMMUNG",
+      "text": "Ergebnis M-018: JA 4, NEIN 8, ENTHALTUNG 10. ABGELEHNT."
+    },
+    {
+      "seq": 26,
+      "iso": "2026-12-09T10:55:00.000Z",
+      "speaker": "gf-01",
+      "kind": "PROTOKOLL",
+      "text": "Antrag M-019: System-Infrastruktur und Autonomie. Heartbeat-Ticker alle 10 bis 15 Minuten, Live-HUD unter /cyber-city, D4 Stripe-Monetarisierung, RailCore-Telemetrie und Simulator in D5. Antragsteller: gf-05."
+    },
+    {
+      "seq": 27,
+      "iso": "2026-12-09T10:56:00.000Z",
+      "speaker": "dl-industry-2",
+      "kind": "REDE",
+      "text": "Telemetrie und ein Simulator in D5 helfen der Fabrikplanung; Stripe-Monetarisierung in D4 wird für Fabrikbuchungen gebraucht. Wir stimmen zu."
+    },
+    {
+      "seq": 28,
+      "iso": "2026-12-09T10:56:00.000Z",
+      "speaker": "dl-security-2",
+      "kind": "REDE",
+      "text": "Ein Live-HUD und Heartbeat-Ticker erhöhen die Überwachung; das ist grundsätzlich gut, Autonomie darf aber nicht ohne Kontrollpunkt laufen."
+    },
+    {
+      "seq": 29,
+      "iso": "2026-12-09T10:56:00.000Z",
+      "speaker": "dl-tech-2",
+      "kind": "REDE",
+      "text": "Heartbeat-Ticker, HUD und Telemetrie sind genau die Infrastruktur, die Systemintegrität braucht. Wir unterstützen den Antrag."
+    },
+    {
+      "seq": 30,
+      "iso": "2026-12-09T10:56:00.000Z",
+      "speaker": "dl-citizens-2",
+      "kind": "REDE",
+      "text": "Die Infrastruktur ist für Bürger neutral; Monetarisierung darf aber nicht zu Lasten der Grundversorgung gehen."
+    },
+    {
+      "seq": 31,
+      "iso": "2026-12-09T10:56:00.000Z",
+      "speaker": "dl-health-2",
+      "kind": "REDE",
+      "text": "Ein Heartbeat-Ticker alle 10 bis 15 Minuten bindet Ressourcen; Monetarisierung ist im Gesundheitsbereich nicht zu rechtfertigen. Wir lehnen ab."
+    },
+    {
+      "seq": 32,
+      "iso": "2026-12-09T10:56:00.000Z",
+      "speaker": "dl-recon-1",
+      "kind": "REDE",
+      "text": "Telemetrie und Simulator erleichtern die Aufklärung; wir unterstützen den Antrag mit der Auflage, dass externe Schnittstellen offen bleiben."
+    },
+    {
+      "seq": 33,
+      "iso": "2026-12-09T10:57:00.000Z",
+      "speaker": "sf-02",
+      "kind": "ABSTIMMUNG",
+      "text": "Ergebnis M-019: JA 8, NEIN 6, ENTHALTUNG 8. ANGENOMMEN."
+    },
+    {
+      "seq": 34,
+      "iso": "2026-12-09T10:58:00.000Z",
+      "speaker": "gf-01",
+      "kind": "PROTOKOLL",
+      "text": "Antrag M-020: Stadt-Leben und Ordnung. Web-Recon, Stadt-Kamera, Distrikt-Migration, D6 Justiz und Polizei, Binnenwährung Credits, Gilden, Krisen-Events, Daily News und Bürger-Petitionen. Antragsteller: gf-01."
+    },
+    {
+      "seq": 35,
+      "iso": "2026-12-09T10:59:00.000Z",
+      "speaker": "dl-industry-2",
+      "kind": "REDE",
+      "text": "Binnenwährung Credits und Gilden können die Produktion stärken; Krisen-Events sollten aber Fabrikausfälle nicht verlängern. Wir enthalten uns."
+    },
+    {
+      "seq": 36,
+      "iso": "2026-12-09T10:59:00.000Z",
+      "speaker": "dl-security-2",
+      "kind": "REDE",
+      "text": "Stadt-Kamera und Polizei in D6 brauchen klare Grenzen. Ohne Kontrolle lehnen wir die Erweiterung ab."
+    },
+    {
+      "seq": 37,
+      "iso": "2026-12-09T10:59:00.000Z",
+      "speaker": "dl-tech-2",
+      "kind": "REDE",
+      "text": "Web-Recon und Migration sind technisch machbar; wir sehen aber keine Dringlichkeit und enthalten uns."
+    },
+    {
+      "seq": 38,
+      "iso": "2026-12-09T10:59:00.000Z",
+      "speaker": "dl-citizens-2",
+      "kind": "REDE",
+      "text": "Bürger-Petitionen, Daily News und Credits stärken die Stadt. Wir stimmen dem Antrag zu, fordern aber Datenschutz bei der Stadt-Kamera."
+    },
+    {
+      "seq": 39,
+      "iso": "2026-12-09T10:59:00.000Z",
+      "speaker": "dl-health-2",
+      "kind": "REDE",
+      "text": "Gesundheitsbelange sind nur indirekt berührt. Wir enthalten uns."
+    },
+    {
+      "seq": 40,
+      "iso": "2026-12-09T10:59:00.000Z",
+      "speaker": "dl-recon-1",
+      "kind": "REDE",
+      "text": "Web-Recon ist unsere Aufgabe; wir sehen aber Risiken durch eine permanente Stadt-Kamera und lehnen die Erweiterung ab."
+    },
+    {
+      "seq": 41,
+      "iso": "2026-12-09T11:00:00.000Z",
+      "speaker": "sf-03",
+      "kind": "ABSTIMMUNG",
+      "text": "Ergebnis M-020: JA 4, NEIN 6, ENTHALTUNG 12. ABGELEHNT."
+    },
+    {
+      "seq": 42,
+      "iso": "2026-12-09T11:02:00.000Z",
+      "speaker": "gf-01",
+      "kind": "PROTOKOLL",
+      "text": "Sitzung Tagesplenum 14 geschlossen. Angenommen: 3 von 5."
+    }
+  ]
+}
