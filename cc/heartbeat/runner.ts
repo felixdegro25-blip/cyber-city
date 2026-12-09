@@ -17,7 +17,18 @@ import { publishSnapshot } from "./snapshot.ts";
 import { slotStart, slotTickId, shouldRun } from "./schedule.ts";
 import { readFileSync, existsSync, writeFileSync, renameSync } from "fs";
 
-export interface Paths { city: string; queue: string; snapshot: string; cursor: string; civic: string; }
+// Cohort lookup for the HUD roster: citizen id -> Zulassung and build team. Empty when cohort.json is absent.
+export function loadCohortLookup(path: string): { [id: string]: { zulassung: string; team: string | null } } {
+  if (!existsSync(path)) return {};
+  const c = JSON.parse(readFileSync(path, "utf8"));
+  const out: { [id: string]: { zulassung: string; team: string | null } } = {};
+  for (const m of c.members ?? []) {
+    out[m.citizenId] = { zulassung: m.permit === "INTERIM_WORK_PERMIT" ? "INTERIM_WORK_PERMIT" : "KEINE", team: m.team ?? null };
+  }
+  return out;
+}
+
+export interface Paths { city: string; queue: string; snapshot: string; cursor: string; civic: string; cohort?: string; }
 
 export class TimeoutError extends Error {}
 
@@ -93,7 +104,8 @@ export function runHeartbeatOnce(paths: Paths, opts: RunOptions): RunResult {
   saveCivic(paths.civic, rep.state);
 
   guard(opts, "snapshot");
-  const snap = JSON.stringify(buildLiveHud(rep.state as any, new Date(slot)), null, 2);
+  const cohort = loadCohortLookup(paths.cohort ?? "/workspace/user/cc/civic/cohort.json");
+  const snap = JSON.stringify(buildLiveHud(rep.state as any, new Date(slot), cohort), null, 2);
   publishSnapshot(paths.snapshot, snap);
 
   // The cursor is written last. A crash before this point leaves the slot unrecorded, and the replay guard above prevents a double tick.
