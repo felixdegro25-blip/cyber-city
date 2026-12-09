@@ -48,6 +48,13 @@ export function payShift(l: Ledger, c: Citizen, tick: number): Ledger {
   return post(afterWage, tick, "TAX", c.id, TREASURY, tax, "income tax " + (TAX_RATE * 100) + "%");
 }
 
+// Pays a job salary (gross, minted) and moves the income tax to the treasury. Used by the D9 labor market.
+export function paySalary(l: Ledger, citizenId: string, gross: number, tick: number, memo: string): Ledger {
+  const tax = round2(gross * TAX_RATE);
+  const afterWage = post(l, tick, "WAGE", null, citizenId, gross, memo);
+  return post(afterWage, tick, "TAX", citizenId, TREASURY, tax, "income tax " + (TAX_RATE * 100) + "%");
+}
+
 export function transfer(l: Ledger, from: string, to: string, amount: number, tick: number, memo = "transfer"): Ledger {
   if (from === to) throw new LedgerError("self transfer is not allowed");
   return post(l, tick, "TRANSFER", from, to, amount, memo);
