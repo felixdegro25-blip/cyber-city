@@ -71,7 +71,7 @@ export interface Decision {
   reason: string;
 }
 
-export type CommsKind = "ASSIGN" | "HANDOFF" | "BUG" | "REVIEW" | "FIX" | "STATUS" | "BORDER" | "CLEARANCE" | "RETURN" | "RECALL" | "EXPIRY";
+export type CommsKind = "ASSIGN" | "HANDOFF" | "BUG" | "REVIEW" | "FIX" | "STATUS" | "BORDER" | "CLEARANCE" | "RETURN" | "RECALL" | "EXPIRY" | "KKH" | "MENTOR" | "EXAM" | "ZONE" | "SCHEDULE";
 
 export interface CommsEvent {
   id: string;
@@ -558,4 +558,564 @@ export function seedState(nowIso: string): SimState {
     id: "seed-" + i, ts: at(-(seedComms.length - i) * 5), from: c[0], to: c[1], kind: c[2], taskId: c[3], message: c[4],
   }));
   return createSimState(tasks, visas, comms);
+}
+
+// ---- Parliamentary Assembly (Bundestag / Plenum) ----
+// 38 members: 30 delegates (Abgeordnete) in six factions, 5 Discussion Leaders (Gesprächsführer), 3 Protocol Keepers (Schriftführer).
+// Session state machine: INTRODUCTIONS -> PROPOSAL -> DEBATE -> VOTING -> RATIFIED.
+// Only delegates vote. A motion passes when YES exceeds NO. Passed motions become statutes in the registry (Gesetzesblatt).
+// Pure functions, like the rest of this file. index.html carries a vanilla JS port with the same names (parl prefix).
+
+export type ParlKind = "DELEGATE" | "LEADER" | "SCRIBE";
+export type Faction = "Industry" | "Security" | "Tech" | "Citizens" | "Health" | "Recon";
+export type SessionState = "INTRODUCTIONS" | "PROPOSAL" | "DEBATE" | "VOTING" | "RATIFIED";
+export type Choice = "YES" | "NO" | "ABSTAIN";
+export type TranscriptKind = "INTRO" | "PROTOCOL" | "MOTION" | "SPEECH" | "VOTE_CALL" | "VOTE_RESULT" | "RATIFY";
+
+export interface ParlMember {
+  id: string;
+  name: string;
+  kind: ParlKind;
+  rank: string;
+  faction: Faction | null;
+  district: string;
+  jurisdiction: string;
+}
+
+export interface TranscriptEntry {
+  seq: number;
+  ts: string;
+  speaker: string;
+  kind: TranscriptKind;
+  text: string;
+}
+
+export interface Motion {
+  id: string;
+  title: string;
+  text: string;
+  proposer: string;
+}
+
+export interface Statute {
+  no: string;          // e.g. "GBl. 001"
+  sessionId: string;
+  motionId: string;
+  title: string;
+  text: string;
+  yes: number;
+  no_: number;
+  abstain: number;
+  ratifiedAt: string;
+  recordedBy: string;  // Protocol Keeper on duty
+}
+
+export interface ParliamentSession {
+  id: string;
+  number: number;
+  title: string;
+  state: SessionState;
+  chair: string;
+  motion: Motion | null;
+  votes: Record<string, Choice>;
+  outcome: "PASSED" | "FAILED" | null;
+  transcript: TranscriptEntry[];
+  statutes: Statute[];
+}
+
+export const PARL_FACTIONS: Faction[] = ["Industry", "Security", "Tech", "Citizens", "Health", "Recon"];
+export const PARL_FACTION_DISTRICT: Record<Faction, string> = {
+  Industry: "factory", Security: "military", Tech: "pol", Citizens: "open-sandbox", Health: "hospital", Recon: "exit-gate",
+};
+export const PARL_FACTION_JURISDICTION: Record<Faction, string> = {
+  Industry: "production, supply chains and factory output",
+  Security: "border gate, visas and military audit",
+  Tech: "build pipeline, APIs and system integrity",
+  Citizens: "civic rights, districts and population welfare",
+  Health: "medical response, crash recovery and resources",
+  Recon: "external reconnaissance and API bridges",
+};
+
+export const PARLIAMENT_ROSTER: ParlMember[] = (() => {
+  const out: ParlMember[] = [];
+  PARL_FACTIONS.forEach((f) => {
+    for (let j = 1; j <= 5; j++) {
+      out.push({ id: "dl-" + f.toLowerCase() + "-" + j, name: f + " Delegate " + j, kind: "DELEGATE", rank: "Abgeordneter",
+        faction: f, district: PARL_FACTION_DISTRICT[f], jurisdiction: PARL_FACTION_JURISDICTION[f] });
+    }
+  });
+  for (let i = 1; i <= 5; i++) {
+    out.push({ id: "gf-0" + i, name: "Discussion Leader " + i, kind: "LEADER", rank: "Gesprächsführer", faction: null,
+      district: "governance", jurisdiction: "agenda, debate order and vote calls" });
+  }
+  for (let i = 1; i <= 3; i++) {
+    out.push({ id: "sf-0" + i, name: "Protocol Keeper " + i, kind: "SCRIBE", rank: "Schriftführer", faction: null,
+      district: "governance", jurisdiction: "transcript, vote record and statute registry" });
+  }
+  return out;
+})();
+
+export const PARL_CHAIR = "gf-01";
+export const PARL_SCRIBES = ["sf-01", "sf-02", "sf-03"];
+
+export const PARL_TRANSITIONS: Record<SessionState, SessionState[]> = {
+  INTRODUCTIONS: ["PROPOSAL"],
+  PROPOSAL: ["DEBATE"],
+  DEBATE: ["VOTING"],
+  VOTING: ["RATIFIED"],
+  RATIFIED: [],
+};
+
+export const PARL_DEMO_MOTIONS: Motion[] = [
+  { id: "M-001", title: "Standing orders of the Assembly", text: "Adopt speaking order, debate limits and the vote procedure for the Assembly.", proposer: "gf-02" },
+  { id: "M-002", title: "Double clearance for WWW exits", text: "Every WWW exit visa needs Governance and Military clearance before the gate opens.", proposer: "gf-03" },
+  { id: "M-003", title: "Health priority for recovery", text: "Health delegates get priority on crash and memory-leak recovery plans in District 2.", proposer: "gf-04" },
+];
+
+export function parlMember(id: string): ParlMember {
+  const m = PARLIAMENT_ROSTER.find((x) => x.id === id);
+  if (!m) throw new Error("unknown member " + id);
+  return m;
+}
+
+export function parlCanTransition(from: SessionState, to: SessionState): boolean {
+  return PARL_TRANSITIONS[from].indexOf(to) !== -1;
+}
+
+function parlGoTo(s: ParliamentSession, to: SessionState): ParliamentSession {
+  if (!parlCanTransition(s.state, to)) throw new Error("illegal session " + s.state + " -> " + to);
+  return { ...s, state: to };
+}
+
+function parlSay(s: ParliamentSession, speaker: string, kind: TranscriptKind, text: string, ts: string): ParliamentSession {
+  const entry: TranscriptEntry = { seq: s.transcript.length + 1, ts, speaker, kind, text };
+  return { ...s, transcript: s.transcript.concat([entry]) };
+}
+
+// Protocol Keeper on duty rotates with the statute count so all three keep the record.
+function parlScribe(s: ParliamentSession): string {
+  return PARL_SCRIBES[s.statutes.length % PARL_SCRIBES.length];
+}
+
+export function parlCreateSession(number: number, title: string, statutes: Statute[] = []): ParliamentSession {
+  return {
+    id: "S" + String(number).padStart(2, "0"), number, title, state: "INTRODUCTIONS", chair: PARL_CHAIR,
+    motion: null, votes: {}, outcome: null, transcript: [], statutes,
+  };
+}
+
+// Constituent session steps: every member introduces themselves, then the protocol is set.
+export function parlRunIntroductions(s: ParliamentSession, ts: string): ParliamentSession {
+  let cur = parlGoTo(s, "PROPOSAL");
+  cur = parlSay(cur, PARL_CHAIR, "PROTOCOL", "Session " + s.id + " opened: " + s.title + ". Chair: " + PARL_CHAIR + ". Protocol keepers: " + PARL_SCRIBES.join(", ") + ".", ts);
+  for (const m of PARLIAMENT_ROSTER) {
+    const text = m.kind === "DELEGATE"
+      ? "Faction " + m.faction + ", " + m.district + " district. Jurisdiction: " + m.jurisdiction + "."
+      : m.kind === "LEADER"
+        ? "Discussion Leader. I set the agenda, the debate order and call votes."
+        : "Protocol Keeper. I transcribe proceedings, record votes and cement ratified statutes.";
+    cur = parlSay(cur, m.id, "INTRO", text, ts);
+  }
+  return parlSay(cur, PARL_SCRIBES[0], "PROTOCOL", "Procedure set: motion, debate, vote, ratification. Votes are YES, NO or ABSTAIN. Only delegates vote. A motion passes when YES exceeds NO.", ts);
+}
+
+export function parlTableMotion(s: ParliamentSession, motion: Motion, ts: string): ParliamentSession {
+  if (s.state !== "PROPOSAL") throw new Error("motions are tabled in PROPOSAL, state is " + s.state);
+  const p = parlMember(motion.proposer);
+  if (p.kind === "SCRIBE") throw new Error("protocol keepers cannot propose motions");
+  if (!motion.id || !motion.title) throw new Error("motion needs an id and a title");
+  const cur = parlGoTo({ ...s, motion }, "DEBATE");
+  return parlSay(cur, motion.proposer, "MOTION", "Motion " + motion.id + ": " + motion.title + ". " + motion.text, ts);
+}
+
+export function parlSpeak(s: ParliamentSession, speakerId: string, text: string, ts: string): ParliamentSession {
+  if (s.state !== "DEBATE") throw new Error("speeches happen in DEBATE, state is " + s.state);
+  parlMember(speakerId);
+  if (!text.trim()) throw new Error("empty speech");
+  return parlSay(s, speakerId, "SPEECH", text, ts);
+}
+
+export function parlCallVote(s: ParliamentSession, ts: string): ParliamentSession {
+  if (!s.motion) throw new Error("no motion on the floor");
+  const cur = parlGoTo(s, "VOTING");
+  return parlSay(cur, s.chair, "VOTE_CALL", "Vote called on motion " + s.motion.id + ". Delegates vote YES, NO or ABSTAIN.", ts);
+}
+
+export function parlCastVote(s: ParliamentSession, delegateId: string, choice: Choice, _ts: string): ParliamentSession {
+  if (s.state !== "VOTING") throw new Error("votes are cast in VOTING, state is " + s.state);
+  const m = parlMember(delegateId);
+  if (m.kind !== "DELEGATE") throw new Error(m.name + " is not a delegate and cannot vote");
+  if (["YES", "NO", "ABSTAIN"].indexOf(choice) === -1) throw new Error("invalid choice " + choice);
+  if (s.votes[delegateId]) throw new Error(delegateId + " has already voted");
+  return { ...s, votes: { ...s.votes, [delegateId]: choice } };
+}
+
+export function parlTally(s: ParliamentSession): { YES: number; NO: number; ABSTAIN: number; cast: number; eligible: number } {
+  const t = { YES: 0, NO: 0, ABSTAIN: 0, cast: 0, eligible: PARLIAMENT_ROSTER.filter((m) => m.kind === "DELEGATE").length };
+  Object.keys(s.votes).forEach((id) => {
+    const c = s.votes[id];
+    t[c] += 1;
+    t.cast += 1;
+  });
+  return t;
+}
+
+// Closes the vote once every delegate has voted. Passed motions are ratified into the statute registry.
+export function parlCloseVote(s: ParliamentSession, ts: string): ParliamentSession {
+  if (s.state !== "VOTING" || !s.motion) throw new Error("no open vote to close");
+  const t = parlTally(s);
+  if (t.cast < t.eligible) throw new Error("vote incomplete: " + t.cast + " of " + t.eligible + " delegates have voted");
+  const passed = t.YES > t.NO;
+  const scribe = parlScribe(s);
+  const motion = s.motion;
+  let cur = parlSay({ ...s, outcome: passed ? "PASSED" : "FAILED" }, scribe, "VOTE_RESULT",
+    "Result on " + motion.id + ": YES " + t.YES + ", NO " + t.NO + ", ABSTAIN " + t.ABSTAIN + ". " + (passed ? "PASSED" : "FAILED") + ".", ts);
+  let statutes = s.statutes;
+  if (passed) {
+    const statute: Statute = {
+      no: "GBl. " + String(statutes.length + 1).padStart(3, "0"), sessionId: s.id, motionId: motion.id, title: motion.title,
+      text: motion.text, yes: t.YES, no_: t.NO, abstain: t.ABSTAIN, ratifiedAt: ts, recordedBy: scribe,
+    };
+    statutes = statutes.concat([statute]);
+    cur = parlSay(cur, scribe, "RATIFY", "Statute " + statute.no + " ratified: " + motion.title + ".", ts);
+  }
+  return parlGoTo({ ...cur, statutes }, "RATIFIED");
+}
+
+// Simulation driver for the HUD: one step through the session. Demo votes are deterministic, not real members' choices.
+export function parlDemoChoice(id: string): Choice {
+  let h = 0;
+  for (let i = 0; i < id.length; i++) h = (h * 31 + id.charCodeAt(i)) % 97;
+  return h % 5 === 0 ? "ABSTAIN" : h % 2 === 0 ? "YES" : "NO";
+}
+
+export function parlStep(s: ParliamentSession, ts: string): ParliamentSession {
+  if (s.state === "INTRODUCTIONS") return parlRunIntroductions(s, ts);
+  if (s.state === "PROPOSAL") return parlTableMotion(s, PARL_DEMO_MOTIONS[s.number % PARL_DEMO_MOTIONS.length], ts);
+  if (s.state === "DEBATE") {
+    const speeches = s.transcript.filter((e) => e.kind === "SPEECH").length;
+    if (speeches < 6) {
+      const speaker = PARLIAMENT_ROSTER.filter((m) => m.kind === "DELEGATE")[speeches * 5];
+      return parlSpeak(s, speaker.id, "On " + s.motion!.id + ": " + speaker.faction + " supports this motion if " + speaker.jurisdiction + " stays protected.", ts);
+    }
+    return parlCallVote(s, ts);
+  }
+  if (s.state === "VOTING") {
+    let cur = s;
+    for (const m of PARLIAMENT_ROSTER) {
+      if (m.kind === "DELEGATE" && !cur.votes[m.id]) cur = parlCastVote(cur, m.id, parlDemoChoice(m.id), ts);
+    }
+    return parlCloseVote(cur, ts);
+  }
+  return s;
+}
+
+export function parlSeed(ts: string): ParliamentSession {
+  return parlRunIntroductions(parlCreateSession(0, "Konstituierende Sitzung"), ts);
+}
+
+// ---- Citizen roster: 200 citizens/agents (deterministic, built in code, no hand-written JSON) ----
+export type CitizenCompany = "Forge Dynamics" | "Aegis Border" | "Synapse Health" | "Vector Recon" | "Nexus Academy" | "Mint Dynamics" | "Parliamentary Staff";
+export type District = "D1" | "D2" | "D3" | "D4" | "D5" | "D6" | "D7";
+export type Tier = "Tier 0" | "Tier 1" | "Tier 2" | "Tier 3" | "Tier 4";
+export type Shift = "Shift A" | "Shift B" | "Shift C";
+export type CitizenStatus = "ON_DUTY" | "OFF_DUTY_EXPLORING" | "IN_TRAINING" | "RESTING" | "IN_KKH";
+
+export interface Location { district: District; x: number; y: number; label: string; }
+export interface CampusTraining { teacherId: string; subject: string; classroom: string; batch: number; untilTimestamp: string; }
+export interface Citizen {
+  id: string; name: string; company: CitizenCompany; district: District; tier: Tier;
+  shift: Shift; status: CitizenStatus; location: Location;
+  home: District;   // base district, used when resting
+  burnout: number;  // 0..100, drives KKH admission
+  training?: CampusTraining; // set while the citizen is in a campus learning session
+}
+
+export const CITIZEN_COMPANIES: CitizenCompany[] = ["Forge Dynamics", "Aegis Border", "Synapse Health", "Vector Recon", "Nexus Academy", "Mint Dynamics", "Parliamentary Staff"];
+export const CITIZEN_DISTRICTS: District[] = ["D1", "D2", "D3", "D4", "D5", "D6", "D7"];
+export const CITIZEN_TIERS: Tier[] = ["Tier 0", "Tier 1", "Tier 2", "Tier 3", "Tier 4"];
+export const CITIZEN_SHIFTS: Shift[] = ["Shift A", "Shift B", "Shift C"];
+export const CITIZEN_STATUSES: CitizenStatus[] = ["ON_DUTY", "OFF_DUTY_EXPLORING", "IN_TRAINING", "RESTING", "IN_KKH"];
+// Shift windows in local hours: A 06-14, B 14-22, C 22-06.
+export const SHIFT_START_HOUR: Record<Shift, number> = { "Shift A": 6, "Shift B": 14, "Shift C": 22 };
+// Centre of each district on the 16x8 HUD grid.
+export const DISTRICT_CENTER: Record<District, { x: number; y: number }> = {
+  D1: { x: 1.5, y: 1.5 }, D2: { x: 5.5, y: 1.5 }, D3: { x: 9.5, y: 1.5 }, D4: { x: 13.5, y: 1.5 },
+  D5: { x: 1.5, y: 5.5 }, D6: { x: 5.5, y: 5.5 }, D7: { x: 9.5, y: 5.5 },
+};
+const CIT_FIRST = ["Ada", "Bram", "Cora", "Dex", "Eli", "Fenna", "Gio", "Hana", "Ivo", "Jade", "Kai", "Lena", "Milo", "Nia", "Oren", "Pia", "Quin", "Rhea", "Sol", "Tara"];
+const CIT_LAST = ["Vale", "Stroem", "Kessel", "Oduya", "Marr", "Lindqvist", "Rahn", "Tavares", "Okafor", "Brandt"];
+
+export function buildCitizenRoster(count = 200): Citizen[] {
+  const out: Citizen[] = [];
+  for (let i = 0; i < count; i++) {
+    const n = i + 1;
+    const district = CITIZEN_DISTRICTS[i % 7];
+    const c = DISTRICT_CENTER[district];
+    out.push({
+      id: "CIT-" + String(n).padStart(3, "0"),
+      name: CIT_FIRST[i % CIT_FIRST.length] + " " + CIT_LAST[Math.floor(i / CIT_FIRST.length) % CIT_LAST.length] + " " + String(n).padStart(3, "0"),
+      company: CITIZEN_COMPANIES[i % 7],
+      district,
+      tier: CITIZEN_TIERS[Math.floor(i / 40) % 5],
+      shift: CITIZEN_SHIFTS[i % 3],
+      status: CITIZEN_STATUSES[i % 4],
+      location: { district, x: c.x, y: c.y, label: district + " sector " + ((i % 4) + 1) },
+      home: district,
+      burnout: stableHash("CIT-" + String(n).padStart(3, "0")) % 100,
+    });
+  }
+  return out;
+}
+
+// The shift that is on duty at a given UTC hour-of-day (local time is handled by the caller).
+export function shiftForHour(hour: number): Shift {
+  if (hour >= 6 && hour < 14) return "Shift A";
+  if (hour >= 14 && hour < 22) return "Shift B";
+  return "Shift C";
+}
+
+// Shift rotation ticker: citizens whose shift matches the current hour go ON_DUTY,
+// the rest rest or train. Citizens on EXPLORING keep that status (they are off-duty by choice).
+export function rotateShifts(roster: Citizen[], hour: number): Citizen[] {
+  const active = shiftForHour(hour);
+  return roster.map((c) => {
+    if (c.status === "OFF_DUTY_EXPLORING" || c.status === "IN_KKH") return c;
+    const status: CitizenStatus = c.shift === active ? "ON_DUTY" : "RESTING";
+    return status === c.status ? c : { ...c, status };
+  });
+}
+
+// Zone/district movement. A citizen moves to a target district; coordinates are the district centre
+// with a small deterministic offset so citizens do not stack on one point.
+export function moveCitizen(c: Citizen, target: District): Citizen {
+  if (c.location.district === target) return c;
+  const base = DISTRICT_CENTER[target];
+  const offset = (parseInt(c.id.slice(4), 10) % 4) * 0.2;
+  return { ...c, district: target, location: { district: target, x: base.x + offset, y: base.y + offset, label: target + " sector " + ((parseInt(c.id.slice(4), 10) % 4) + 1) } };
+}
+
+export function rosterCountsBy<K extends keyof Citizen>(roster: Citizen[], key: K): Record<string, number> {
+  const counts: Record<string, number> = {};
+  roster.forEach((c) => { const v = String(c[key]); counts[v] = (counts[v] || 0) + 1; });
+  return counts;
+}
+
+// ---- Teacher roster: 60 teachers (Lehrer) at Nexus Academy, D3 Campus. Deterministic, built in code. ----
+export type TeacherSubject = "Code Architecture" | "Prompt Engineering" | "Systems Health" | "Security Protocols" | "Recon" | "Ethics & Governance";
+export interface Teacher extends Citizen { id: string; kind: "TEACHER"; subject: TeacherSubject; campus: "D3 Nexus Campus"; }
+export const TEACHER_SUBJECTS: TeacherSubject[] = ["Code Architecture", "Prompt Engineering", "Systems Health", "Security Protocols", "Recon", "Ethics & Governance"];
+export const TEACHER_TIERS: Tier[] = ["Tier 2", "Tier 3"];
+export const TEACHER_COUNT = 60;
+export const TEACHER_CAMPUS = "D3 Nexus Campus";
+
+export function buildTeacherRoster(count = TEACHER_COUNT): Teacher[] {
+  const out: Teacher[] = [];
+  const c = DISTRICT_CENTER.D3;
+  for (let i = 0; i < count; i++) {
+    const n = i + 1;
+    out.push({
+      id: "TEA-" + String(n).padStart(3, "0"),
+      kind: "TEACHER",
+      name: "Lehrer " + CIT_FIRST[i % CIT_FIRST.length] + " " + CIT_LAST[Math.floor(i / CIT_FIRST.length) % CIT_LAST.length] + " " + String(n).padStart(3, "0"),
+      company: "Nexus Academy",
+      district: "D3",
+      tier: TEACHER_TIERS[i % 2],
+      shift: CITIZEN_SHIFTS[i % 3],
+      status: "ON_DUTY",
+      subject: TEACHER_SUBJECTS[i % TEACHER_SUBJECTS.length],
+      campus: TEACHER_CAMPUS,
+      location: { district: "D3", x: c.x, y: c.y, label: TEACHER_CAMPUS + " classroom " + ((i % 6) + 1) },
+      home: "D3",
+      burnout: stableHash("TEA-" + String(n).padStart(3, "0")) % 100,
+    });
+  }
+  return out;
+}
+
+// Full population: 200 citizens/agents plus 60 teachers = 260.
+export const TOTAL_AGENT_COUNT = 260;
+export function buildFullRoster(): (Citizen | Teacher)[] {
+  return [...buildCitizenRoster(200), ...buildTeacherRoster(TEACHER_COUNT)];
+}
+
+// ---- APEX-00 company: 15 agents (APX-001..APX-015) working 24/7 directly under APEX-00. ----
+// Deterministic, built in code. Location: D1 Governance, Core Apex Vault.
+export const APEX_COMPANY_ID = "APEX-00";
+export const APEX_COMPANY_NAMES = ["Apex Operations", "Apex Holdings"]; // alternatives named in the request; primary is APEX-00
+export const APEX_DISTRICT: District = "D1";
+export const APEX_LOCATION_LABEL = "D1 Governance, Core Apex Vault";
+export const APEX_AGENT_COUNT = 15;
+export const APEX_TASKS = ["Direct orders", "Supreme audits", "Simulation balance", "City-wide certifications"] as const;
+export type ApexTask = typeof APEX_TASKS[number];
+
+export interface ApexAgent { id: string; name: string; company: "APEX-00"; reportsTo: "APEX-00"; district: District; location: string; schedule: "24/7"; tasks: ApexTask[]; }
+
+export function buildApexCompany(count = APEX_AGENT_COUNT): ApexAgent[] {
+  const out: ApexAgent[] = [];
+  for (let i = 0; i < count; i++) {
+    const n = i + 1;
+    out.push({
+      id: "APX-" + String(n).padStart(3, "0"),
+      name: "Apex Agent " + String(n).padStart(3, "0"),
+      company: APEX_COMPANY_ID,
+      reportsTo: APEX_COMPANY_ID,
+      district: APEX_DISTRICT,
+      location: APEX_LOCATION_LABEL,
+      schedule: "24/7",
+      tasks: [APEX_TASKS[i % APEX_TASKS.length]],
+    });
+  }
+  return out;
+}
+
+// ---- Certification exam for the teachers: 3 modules, supervised by APX examiners. ----
+// SIMULATION: scores are a deterministic function of (teacher id, module). They are not real assessments.
+export const EXAM_MODULES = ["Fachkompetenz", "Stadt-Kodex", "Ethik/Support"] as const;
+export type ExamModule = typeof EXAM_MODULES[number];
+export const EXAM_PASS_SCORE = 70;
+
+export interface ModuleResult { module: ExamModule; score: number; passed: boolean; examiner: string; }
+export interface TeacherExamResult { teacherId: string; subject: TeacherSubject; modules: ModuleResult[]; certified: boolean; }
+export interface ExamAudit { total: number; certified: number; failed: number; passRateByModule: Record<ExamModule, number>; results: TeacherExamResult[]; }
+
+function stableHash(s: string): number {
+  let h = 2166136261;
+  for (let i = 0; i < s.length; i++) { h ^= s.charCodeAt(i); h = Math.imul(h, 16777619) >>> 0; }
+  return h;
+}
+
+export function examScore(teacherId: string, module: ExamModule): number {
+  return 50 + (stableHash(teacherId + "|" + module) % 51); // 50..100
+}
+
+// Each teacher is examined by one APX examiner per module (round-robin over the 15 APX agents).
+export function examinerFor(index: number, module: ExamModule, examiners: ApexAgent[]): string {
+  const m = EXAM_MODULES.indexOf(module);
+  return examiners[(index + m) % examiners.length].id;
+}
+
+export function runTeacherExams(teachers: Teacher[] = buildTeacherRoster(), examiners: ApexAgent[] = buildApexCompany()): ExamAudit {
+  const results: TeacherExamResult[] = teachers.map((t, i) => {
+    const modules: ModuleResult[] = EXAM_MODULES.map((m) => {
+      const score = examScore(t.id, m);
+      return { module: m, score, passed: score >= EXAM_PASS_SCORE, examiner: examinerFor(i, m, examiners) };
+    });
+    return { teacherId: t.id, subject: t.subject, modules, certified: modules.every((x) => x.passed) };
+  });
+  const certified = results.filter((r) => r.certified).length;
+  const passRateByModule = {} as Record<ExamModule, number>;
+  EXAM_MODULES.forEach((m) => {
+    passRateByModule[m] = results.filter((r) => r.modules.find((x) => x.module === m)!.passed).length / results.length;
+  });
+  return { total: results.length, certified, failed: results.length - certified, passRateByModule, results };
+}
+
+// ---- Step 1: Campus learning session at D3 Nexus Campus. Citizens learn in small batches under certified teachers. ----
+export const CAMPUS_DISTRICT: District = "D3";
+export const CAMPUS_LOCATION_LABEL = "D3 Nexus Campus";
+export const CAMPUS_BATCH_SIZE = 10;
+
+export interface CampusAssignment { citizenId: string; teacherId: string; subject: TeacherSubject; classroom: string; batch: number; }
+export interface CampusSession { untilTimestamp: string; assignments: CampusAssignment[]; }
+export interface CampusStatus { active: boolean; untilTimestamp: string | null; learners: number; batches: number; teachers: number; subjects: Record<string, number>; }
+
+// Most recent session started in this process. getCampusLearningStatus reads it.
+let campusSession: CampusSession | null = null;
+
+// Assigns every non-KKH citizen to a batch of CAMPUS_BATCH_SIZE. Each batch is taught by one certified teacher.
+// Sets status IN_TRAINING and moves the citizen to D3. Returns a new roster; the input is not mutated.
+export function startCampusLearningSession(roster: Citizen[], untilTimestamp: string): { roster: Citizen[]; session: CampusSession } {
+  if (!Number.isFinite(Date.parse(untilTimestamp))) throw new Error("untilTimestamp must be an ISO timestamp");
+  const certifiedIds = runTeacherExams().results.filter((r) => r.certified).map((r) => r.teacherId);
+  const teachers = buildTeacherRoster().filter((t) => certifiedIds.indexOf(t.id) !== -1);
+  if (teachers.length === 0) throw new Error("no certified teachers available for campus training");
+  const learners = roster.filter((c) => c.status !== "IN_KKH");
+  const assignments: CampusAssignment[] = learners.map((c, i) => {
+    const batch = Math.floor(i / CAMPUS_BATCH_SIZE);
+    const teacher = teachers[batch % teachers.length];
+    return { citizenId: c.id, teacherId: teacher.id, subject: teacher.subject, classroom: CAMPUS_LOCATION_LABEL + " classroom " + ((batch % 6) + 1), batch };
+  });
+  const byId = new Map<string, CampusAssignment>(assignments.map((a) => [a.citizenId, a] as [string, CampusAssignment]));
+  const c0 = DISTRICT_CENTER[CAMPUS_DISTRICT];
+  const updated = roster.map((c): Citizen => {
+    const a = byId.get(c.id);
+    if (!a) return c;
+    return {
+      ...c,
+      status: "IN_TRAINING",
+      district: CAMPUS_DISTRICT,
+      location: { district: CAMPUS_DISTRICT, x: c0.x, y: c0.y, label: a.classroom },
+      training: { teacherId: a.teacherId, subject: a.subject, classroom: a.classroom, batch: a.batch, untilTimestamp },
+    };
+  });
+  campusSession = { untilTimestamp, assignments };
+  return { roster: updated, session: campusSession };
+}
+
+// Active learners and subjects for the most recent campus session. Inactive when none was started.
+export function getCampusLearningStatus(): CampusStatus {
+  if (!campusSession) return { active: false, untilTimestamp: null, learners: 0, batches: 0, teachers: 0, subjects: {} };
+  const subjects: Record<string, number> = {};
+  campusSession.assignments.forEach((a) => { subjects[a.subject] = (subjects[a.subject] || 0) + 1; });
+  return {
+    active: true,
+    untilTimestamp: campusSession.untilTimestamp,
+    learners: campusSession.assignments.length,
+    batches: new Set(campusSession.assignments.map((a) => a.batch)).size,
+    teachers: new Set(campusSession.assignments.map((a) => a.teacherId)).size,
+    subjects,
+  };
+}
+
+// ---- Step 2: KKH (medical checkup) and re-exam with mentoring. ----
+export const KKH_DISTRICT: District = "D2";
+export const KKH_LOCATION_LABEL = "D2 KKH";
+export const REEXAM_MAX_ATTEMPTS = 50;
+
+// Pure. Marks one citizen IN_KKH in D2 and clears any campus training record. Returns a new roster.
+export function sendToKkh(roster: Citizen[], citizenId: string): Citizen[] {
+  if (!roster.some((c) => c.id === citizenId)) throw new Error("unknown citizen " + citizenId);
+  const c0 = DISTRICT_CENTER[KKH_DISTRICT];
+  return roster.map((c) => {
+    if (c.id !== citizenId) return c;
+    const { training: _t, ...rest } = c;
+    return { ...rest, status: "IN_KKH", district: KKH_DISTRICT, location: { district: KKH_DISTRICT, x: c0.x, y: c0.y, label: KKH_LOCATION_LABEL } };
+  });
+}
+
+export interface MentorGroup { mentorId: string; menteeIds: string[]; }
+
+// Certified teachers mentor the failed teachers. Round-robin, so group sizes differ by at most one.
+export function mentorRetakeGroup(failedTeacherIds: string[], certifiedTeacherIds: string[]): MentorGroup[] {
+  if (certifiedTeacherIds.length === 0) throw new Error("no certified mentors available");
+  const groups: MentorGroup[] = certifiedTeacherIds.map((id) => ({ mentorId: id, menteeIds: [] }));
+  failedTeacherIds.forEach((id, i) => { groups[i % groups.length].menteeIds.push(id); });
+  return groups;
+}
+
+// Score for one re-exam attempt. Attempt 0 is the original audit score, so the first result matches runTeacherExams.
+export function reExamScore(teacherId: string, module: ExamModule, attempt: number): number {
+  if (attempt === 0) return examScore(teacherId, module);
+  return 50 + (stableHash(teacherId + "|" + module + "|" + attempt) % 51);
+}
+
+export interface ReExamResult { teacherId: string; subject: TeacherSubject; attempts: number; certified: boolean; modules: ModuleResult[]; }
+
+// Re-tests one teacher until all modules pass, or until maxAttempts is reached.
+export function runReExam(teacherId: string, maxAttempts = REEXAM_MAX_ATTEMPTS): ReExamResult {
+  if (!Number.isInteger(maxAttempts) || maxAttempts < 1) throw new Error("maxAttempts must be a positive integer");
+  const teachers = buildTeacherRoster();
+  const index = teachers.findIndex((t) => t.id === teacherId);
+  if (index === -1) throw new Error("unknown teacher " + teacherId);
+  const examiners = buildApexCompany();
+  let modules: ModuleResult[] = [];
+  for (let attempt = 0; attempt < maxAttempts; attempt++) {
+    modules = EXAM_MODULES.map((m) => {
+      const score = reExamScore(teacherId, m, attempt);
+      return { module: m, score, passed: score >= EXAM_PASS_SCORE, examiner: examinerFor(index, m, examiners) };
+    });
+    if (modules.every((x) => x.passed)) return { teacherId, subject: teachers[index].subject, attempts: attempt + 1, certified: true, modules };
+  }
+  return { teacherId, subject: teachers[index].subject, attempts: maxAttempts, certified: false, modules };
 }

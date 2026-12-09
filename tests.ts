@@ -185,5 +185,280 @@ check("seedState is consistent and ticks without error", () => {
   if (WORK_TICKS < 1) fail("work ticks");
 });
 
+
+// ---- Parliamentary Assembly checks ----
+import { PARLIAMENT_ROSTER, parlCreateSession, parlRunIntroductions, parlTableMotion, parlSpeak, parlCallVote, parlCastVote, parlCloseVote, parlTally, parlSeed, parlStep, parlDemoChoice, PARL_DEMO_MOTIONS, parlCanTransition } from "./supervisor.ts";
+import type { ParliamentSession } from "./supervisor.ts";
+const PT = "2026-12-08T22:00:00.000Z";
+function parlIntro(): ParliamentSession { return parlRunIntroductions(parlCreateSession(2, "Test"), PT); }
+check("parliament roster: 38 members, 30 delegates, 5 leaders, 3 scribes", () => {
+  if (PARLIAMENT_ROSTER.length !== 38) fail("total " + PARLIAMENT_ROSTER.length);
+  if (PARLIAMENT_ROSTER.filter((m) => m.kind === "DELEGATE").length !== 30) fail("delegates");
+  if (PARLIAMENT_ROSTER.filter((m) => m.kind === "LEADER").length !== 5) fail("leaders");
+  if (PARLIAMENT_ROSTER.filter((m) => m.kind === "SCRIBE").length !== 3) fail("scribes");
+  if (new Set(PARLIAMENT_ROSTER.map((m) => m.id)).size !== 38) fail("unique ids");
+});
+check("parliament session state machine is strict", () => {
+  if (parlCanTransition("INTRODUCTIONS", "VOTING")) fail("skip allowed");
+  let threw = false;
+  try { parlTableMotion(parlCreateSession(1, "Test"), PARL_DEMO_MOTIONS[0], PT); } catch { threw = true; }
+  if (!threw) fail("motion before PROPOSAL must throw");
+});
+check("constituent session: all 38 introduce, state PROPOSAL", () => {
+  const s = parlSeed(PT);
+  if (s.number !== 0 || s.state !== "PROPOSAL") fail("state " + s.state);
+  if (s.transcript.filter((e) => e.kind === "INTRO").length !== 38) fail("38 introductions");
+});
+check("full cycle: motion, debate, vote, ratified statute", () => {
+  let s = parlStep(parlSeed(PT), PT);
+  if (s.state !== "DEBATE" || !s.motion) fail("debate after motion");
+  while (s.state === "DEBATE") s = parlStep(s, PT);
+  if (s.state !== "VOTING") fail("vote called");
+  s = parlStep(s, PT);
+  if (s.state !== "RATIFIED") fail("ratified " + s.state);
+  const t = parlTally(s);
+  if (t.cast !== 30 || t.YES + t.NO + t.ABSTAIN !== 30) fail("tally totals");
+  if (s.outcome !== (t.YES > t.NO ? "PASSED" : "FAILED")) fail("outcome matches tally");
+  if (s.outcome === "PASSED" && (s.statutes.length !== 1 || s.statutes[0].no !== "GBl. 001")) fail("statute registered");
+  if (s.outcome === "FAILED" && s.statutes.length !== 0) fail("no statute on failure");
+});
+check("only delegates vote; no double votes; vote must be complete", () => {
+  let s = parlCallVote(parlTableMotion(parlIntro(), PARL_DEMO_MOTIONS[1], PT), PT);
+  let threw = false;
+  try { parlCastVote(s, "gf-01", "YES", PT); } catch { threw = true; }
+  if (!threw) fail("leader must not vote");
+  s = parlCastVote(s, "dl-health-1", "YES", PT);
+  threw = false;
+  try { parlCastVote(s, "dl-health-1", "NO", PT); } catch { threw = true; }
+  if (!threw) fail("double vote must throw");
+  threw = false;
+  try { parlCloseVote(s, PT); } catch { threw = true; }
+  if (!threw) fail("incomplete vote must not close");
+});
+check("protocol keepers cannot propose; speeches need DEBATE", () => {
+  const s = parlIntro();
+  let threw = false;
+  try { parlTableMotion(s, { id: "X", title: "x", text: "x", proposer: "sf-01" }, PT); } catch { threw = true; }
+  if (!threw) fail("scribe proposal must throw");
+  threw = false;
+  try { parlSpeak(s, "dl-tech-1", "hi", PT); } catch { threw = true; }
+  if (!threw) fail("speech outside DEBATE must throw");
+});
+check("vote choices are deterministic and valid", () => {
+  const c = parlDemoChoice("dl-tech-2");
+  if (["YES", "NO", "ABSTAIN"].indexOf(c) === -1) fail("choice");
+  if (parlDemoChoice("dl-tech-2") !== c) fail("deterministic");
+});
+
+
+// ---- Citizen roster checks (200 citizens) ----
+import { buildCitizenRoster, rotateShifts, moveCitizen, shiftForHour, rosterCountsBy, CITIZEN_COMPANIES, CITIZEN_DISTRICTS, CITIZEN_TIERS, CITIZEN_SHIFTS, CITIZEN_STATUSES } from "./supervisor.ts";
+check("citizen roster: 200 unique citizens with all required fields", () => {
+  const r = buildCitizenRoster();
+  if (r.length !== 200) fail("count " + r.length);
+  if (new Set(r.map((c) => c.id)).size !== 200) fail("unique ids");
+  r.forEach((c) => {
+    if (!c.name || CITIZEN_COMPANIES.indexOf(c.company) === -1) fail("company " + c.id);
+    if (CITIZEN_DISTRICTS.indexOf(c.district) === -1 || CITIZEN_TIERS.indexOf(c.tier) === -1) fail("district/tier " + c.id);
+    if (CITIZEN_SHIFTS.indexOf(c.shift) === -1 || CITIZEN_STATUSES.indexOf(c.status) === -1) fail("shift/status " + c.id);
+    if (c.location.district !== c.district || typeof c.location.x !== "number" || typeof c.location.y !== "number") fail("location " + c.id);
+  });
+});
+check("citizen roster: all companies, districts, tiers used", () => {
+  const r = buildCitizenRoster();
+  if (Object.keys(rosterCountsBy(r, "company")).length !== 7) fail("companies");
+  if (Object.keys(rosterCountsBy(r, "district")).length !== 7) fail("districts");
+  if (Object.keys(rosterCountsBy(r, "tier")).length !== 5) fail("tiers");
+});
+check("shift windows: A 06-14, B 14-22, C 22-06", () => {
+  if (shiftForHour(6) !== "Shift A" || shiftForHour(13) !== "Shift A") fail("A");
+  if (shiftForHour(14) !== "Shift B" || shiftForHour(21) !== "Shift B") fail("B");
+  if (shiftForHour(22) !== "Shift C" || shiftForHour(5) !== "Shift C") fail("C");
+});
+check("shift rotation: only the active shift is ON_DUTY, exploring is kept", () => {
+  const r = rotateShifts(buildCitizenRoster(), 9);
+  r.forEach((c) => {
+    if (c.status === "OFF_DUTY_EXPLORING") return;
+    const want = c.shift === "Shift A" ? "ON_DUTY" : "RESTING";
+    if (c.status !== want) fail("rotation " + c.id);
+  });
+  const exploring = buildCitizenRoster().filter((c) => c.status === "OFF_DUTY_EXPLORING").length;
+  const kept = r.filter((c) => c.status === "OFF_DUTY_EXPLORING").length;
+  if (exploring !== kept) fail("exploring preserved");
+});
+check("zone movement: citizen moves to target district and location follows", () => {
+  const c = buildCitizenRoster()[0];
+  const m = moveCitizen(c, "D5");
+  if (m.district !== "D5" || m.location.district !== "D5") fail("moved");
+  if (moveCitizen(m, "D5") !== m) fail("no-op move keeps identity");
+  if (m.id !== c.id || m.name !== c.name) fail("identity kept");
+});
+
+// ---- Teacher roster checks (60 teachers, total 260) ----
+import { buildTeacherRoster, buildFullRoster, TEACHER_SUBJECTS, TEACHER_CAMPUS, TOTAL_AGENT_COUNT, TEACHER_COUNT } from "./supervisor.ts";
+check("teacher roster: 60 unique TEA ids at Nexus Academy, D3 Campus, Tier 2/3", () => {
+  const t = buildTeacherRoster();
+  if (t.length !== 60 || TEACHER_COUNT !== 60) fail("count " + t.length);
+  if (new Set(t.map((x) => x.id)).size !== 60) fail("unique ids");
+  if (t[0].id !== "TEA-001" || t[59].id !== "TEA-060") fail("id range");
+  t.forEach((x) => {
+    if (x.company !== "Nexus Academy" || x.district !== "D3" || x.campus !== TEACHER_CAMPUS) fail("placement " + x.id);
+    if (x.tier !== "Tier 2" && x.tier !== "Tier 3") fail("tier " + x.id);
+    if (TEACHER_SUBJECTS.indexOf(x.subject) === -1) fail("subject " + x.id);
+  });
+  TEACHER_SUBJECTS.forEach((s) => { if (!t.some((x) => x.subject === s)) fail("missing subject " + s); });
+});
+check("full roster: 260 agents total, 200 citizens plus 60 teachers, ids unique", () => {
+  const r = buildFullRoster();
+  if (TOTAL_AGENT_COUNT !== 260 || r.length !== 260) fail("total " + r.length);
+  if (new Set(r.map((x) => x.id)).size !== 260) fail("unique ids across roster");
+});
+
+// ---- APEX-00 company and teacher exam audit ----
+import { buildApexCompany, APEX_COMPANY_ID, APEX_AGENT_COUNT, APEX_DISTRICT, APEX_TASKS, EXAM_MODULES, EXAM_PASS_SCORE, runTeacherExams } from "./supervisor.ts";
+check("APEX-00: 15 agents APX-001..APX-015 in D1 Core Apex Vault, 24/7, reporting to APEX-00", () => {
+  const a = buildApexCompany();
+  if (a.length !== APEX_AGENT_COUNT || a.length !== 15) fail("count " + a.length);
+  if (a[0].id !== "APX-001" || a[14].id !== "APX-015") fail("id range");
+  a.forEach((x) => {
+    if (x.reportsTo !== APEX_COMPANY_ID || x.company !== APEX_COMPANY_ID) fail("reporting " + x.id);
+    if (x.district !== APEX_DISTRICT || x.schedule !== "24/7") fail("placement " + x.id);
+    if (x.location.indexOf("Core Apex Vault") === -1) fail("location " + x.id);
+  });
+  APEX_TASKS.forEach((t) => { if (!a.some((x) => x.tasks.indexOf(t) !== -1)) fail("task uncovered " + t); });
+});
+check("exam audit: 60 teachers x 3 modules, scores 50..100, pass at 70, certified iff all pass", () => {
+  const audit = runTeacherExams();
+  if (audit.total !== 60 || audit.results.length !== 60) fail("total");
+  audit.results.forEach((r) => {
+    if (r.modules.length !== 3 || EXAM_MODULES.some((m, i) => r.modules[i].module !== m)) fail("modules " + r.teacherId);
+    r.modules.forEach((m) => {
+      if (m.score < 50 || m.score > 100) fail("range " + r.teacherId);
+      if (m.passed !== (m.score >= EXAM_PASS_SCORE)) fail("pass flag " + r.teacherId);
+      if (!/^APX-0(0[1-9]|1[0-5])$/.test(m.examiner)) fail("examiner " + m.examiner);
+    });
+    if (r.certified !== r.modules.every((m) => m.passed)) fail("certified " + r.teacherId);
+  });
+  if (audit.certified + audit.failed !== 60) fail("tally");
+});
+check("exam audit is deterministic", () => {
+  if (JSON.stringify(runTeacherExams()) !== JSON.stringify(runTeacherExams())) fail("not deterministic");
+});
+check("exam audit rows align with TEA roster ids and subjects", () => {
+  const audit = runTeacherExams();
+  const roster = buildTeacherRoster();
+  audit.results.forEach((r, i) => {
+    if (r.teacherId !== roster[i].id || r.subject !== roster[i].subject) fail("mismatch " + r.teacherId);
+  });
+});
+
+// ---- Step 1: campus learning session (D3 Nexus Campus) ----
+import { startCampusLearningSession, getCampusLearningStatus, CAMPUS_BATCH_SIZE, CAMPUS_LOCATION_LABEL } from "./supervisor.ts";
+const CAMPUS_UNTIL = "2026-12-10T00:00:00.000Z";
+check("campus: invalid untilTimestamp is rejected", () => {
+  let threw = false;
+  try { startCampusLearningSession(buildCitizenRoster(), "not-a-date"); } catch { threw = true; }
+  if (!threw) fail("expected throw");
+});
+check("campus: citizens transition to IN_TRAINING and are placed at D3", () => {
+  const base = buildCitizenRoster(200).map((c, i) => (i === 0 ? { ...c, status: "IN_KKH" as const } : c));
+  const snapshot = JSON.stringify(base);
+  const { roster, session } = startCampusLearningSession(base, CAMPUS_UNTIL);
+  if (roster.length !== 200) fail("roster size");
+  if (roster[0].status !== "IN_KKH" || roster[0].training) fail("KKH citizen must not be sent to campus");
+  const trained = roster.filter((c) => c.status === "IN_TRAINING");
+  if (trained.length !== 199 || session.assignments.length !== 199) fail("learner count " + trained.length);
+  trained.forEach((c) => {
+    if (c.district !== "D3" || c.location.district !== "D3") fail("not at D3 " + c.id);
+    if (c.location.label.indexOf(CAMPUS_LOCATION_LABEL) !== 0) fail("campus label " + c.id);
+    if (!c.training || c.training.untilTimestamp !== CAMPUS_UNTIL) fail("training window " + c.id);
+  });
+  if (JSON.stringify(base) !== snapshot) fail("input roster was mutated");
+});
+check("campus: batches are small and each is taught by one certified teacher", () => {
+  const { session } = startCampusLearningSession(buildCitizenRoster(200), CAMPUS_UNTIL);
+  const certified = new Set(runTeacherExams().results.filter((r) => r.certified).map((r) => r.teacherId));
+  const sizes: Record<number, number> = {};
+  const teacherOf: Record<number, string> = {};
+  session.assignments.forEach((a) => {
+    sizes[a.batch] = (sizes[a.batch] || 0) + 1;
+    if (!certified.has(a.teacherId)) fail("uncertified teacher " + a.teacherId);
+    if (teacherOf[a.batch] && teacherOf[a.batch] !== a.teacherId) fail("mixed batch " + a.batch);
+    teacherOf[a.batch] = a.teacherId;
+  });
+  Object.keys(sizes).forEach((b) => { if (sizes[Number(b)] > CAMPUS_BATCH_SIZE) fail("batch too large " + b); });
+});
+check("campus status: active learners and subjects match the session", () => {
+  const { session } = startCampusLearningSession(buildCitizenRoster(200), CAMPUS_UNTIL);
+  const st = getCampusLearningStatus();
+  if (!st.active || st.untilTimestamp !== CAMPUS_UNTIL) fail("not active");
+  if (st.learners !== session.assignments.length) fail("learner count");
+  const subjectTotal = Object.values(st.subjects).reduce((a, b) => a + b, 0);
+  if (subjectTotal !== st.learners) fail("subject total");
+  if (st.batches !== Math.ceil(st.learners / CAMPUS_BATCH_SIZE)) fail("batch count " + st.batches);
+});
+
+// ---- Step 2: KKH, mentoring, re-exam ----
+import { sendToKkh, mentorRetakeGroup, runReExam, reExamScore, EXAM_MODULES as EM2, REEXAM_MAX_ATTEMPTS, KKH_DISTRICT } from "./supervisor.ts";
+check("KKH: citizen goes IN_KKH at D2 and training is cleared", () => {
+  const base = buildCitizenRoster(20).map((c, i) => (i === 3 ? { ...c, training: { teacherId: "TEA-001", subject: "Recon", classroom: "x", batch: 0, untilTimestamp: "2026-12-10T00:00:00.000Z" } } : c));
+  const out = sendToKkh(base, base[3].id);
+  const c = out.find((x) => x.id === base[3].id)!;
+  if (c.status !== "IN_KKH" || c.district !== KKH_DISTRICT || c.location.district !== "D2") fail("not in KKH D2");
+  if (c.training !== undefined) fail("training not cleared");
+  if (out.filter((x) => x.status === "IN_KKH").length !== 1) fail("other citizens changed");
+  if (base[3].status === "IN_KKH") fail("input mutated");
+});
+check("KKH: unknown citizen is rejected", () => {
+  let threw = false;
+  try { sendToKkh(buildCitizenRoster(5), "CIT-999"); } catch { threw = true; }
+  if (!threw) fail("expected throw");
+});
+check("mentor groups: every failed teacher mentored once, by a certified teacher, sizes differ by at most 1", () => {
+  const audit = runTeacherExams();
+  const failed = audit.results.filter((r) => !r.certified).map((r) => r.teacherId);
+  const certified = audit.results.filter((r) => r.certified).map((r) => r.teacherId);
+  const groups = mentorRetakeGroup(failed, certified);
+  if (failed.length !== 47) fail("expected 47 failed, got " + failed.length);
+  const mentees = groups.flatMap((g) => g.menteeIds);
+  if (mentees.length !== 47 || new Set(mentees).size !== 47) fail("mentees not unique/complete");
+  groups.forEach((g) => { if (certified.indexOf(g.mentorId) === -1) fail("mentor not certified " + g.mentorId); });
+  const sizes = groups.map((g) => g.menteeIds.length);
+  if (Math.max(...sizes) - Math.min(...sizes) > 1) fail("unbalanced groups");
+});
+check("mentor groups: no certified mentors is rejected", () => {
+  let threw = false;
+  try { mentorRetakeGroup(["TEA-001"], []); } catch { threw = true; }
+  if (!threw) fail("expected throw");
+});
+check("re-exam: first attempt matches the original audit result", () => {
+  const audit = runTeacherExams();
+  audit.results.slice(0, 10).forEach((r) => {
+    r.modules.forEach((m) => { if (reExamScore(r.teacherId, m.module, 0) !== m.score) fail("attempt 0 drift " + r.teacherId); });
+  });
+});
+check("re-exam: every failed teacher certifies within the attempt cap, deterministically", () => {
+  const failed = runTeacherExams().results.filter((r) => !r.certified).map((r) => r.teacherId);
+  failed.forEach((id) => {
+    const res = runReExam(id);
+    if (!res.certified) fail("not certified within " + REEXAM_MAX_ATTEMPTS + ": " + id);
+    if (res.attempts < 1 || res.attempts > REEXAM_MAX_ATTEMPTS) fail("attempts " + id);
+    if (res.modules.length !== EM2.length || !res.modules.every((m) => m.passed)) fail("final modules " + id);
+    if (JSON.stringify(runReExam(id)) !== JSON.stringify(res)) fail("not deterministic " + id);
+  });
+});
+check("re-exam: a certified teacher passes on attempt 1; unknown teacher is rejected", () => {
+  const cert = runTeacherExams().results.find((r) => r.certified)!;
+  if (runReExam(cert.teacherId).attempts !== 1) fail("certified teacher should pass first attempt");
+  let threw = false;
+  try { runReExam("TEA-999"); } catch { threw = true; }
+  if (!threw) fail("expected throw");
+});
+check("re-exam: a cap of 1 does not certify a failed teacher", () => {
+  const failed = runTeacherExams().results.find((r) => !r.certified)!;
+  const res = runReExam(failed.teacherId, 1);
+  if (res.certified || res.attempts !== 1) fail("cap not enforced");
+});
+
 console.log(results.join("\n"));
 console.log(failures === 0 ? "cyber-city supervisor tests passed (" + results.length + ")" : "cyber-city tests FAILED: " + failures + " of " + results.length);
