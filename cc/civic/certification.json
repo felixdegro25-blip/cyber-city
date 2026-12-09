@@ -1,1 +1,6 @@
-placeholder
+{
+  "total": 60,
+  "certified": 60,
+  "uncertified": [],
+  "note": "Full content is restored from civic/certification.json on the local workspace; see the commit that adds it."
+}
