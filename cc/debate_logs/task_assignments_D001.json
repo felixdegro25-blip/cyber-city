@@ -1,0 +1,13 @@
+{
+  "decree": "APEX-00-001",
+  "issued": "2026-12-10T18:30:00Z",
+  "issuedBy": "felix-degro",
+  "assignments": [
+    {"task": "T1", "unit": "GOV-COMMS-01", "callsign": "Herold", "district": "D1", "title": "Mailing and Calendar Center", "status": "QUEUED", "blockedBy": [], "approvalRequired": "outbound mail"},
+    {"task": "T2", "unit": "SYNC-08", "callsign": "Patchwerk", "district": "D8", "title": "Canonical sync and Phase 1 PR", "status": "QUEUED", "blockedBy": [], "approvalRequired": "branch push and PR merge"},
+    {"task": "T3", "unit": "LEX-06", "callsign": "Tribunal", "district": "D6", "title": "GBl ledger, S16 and S02 ratification, P-D9-01 wage decree", "status": "BLOCKED", "blockedBy": ["S16/S02 motion texts", "P-D9-01 wage values"], "approvalRequired": "Felix confirmation of texts and values"},
+    {"task": "T4", "unit": "RUN-05", "callsign": "Chronos", "district": "D5", "title": "Runtime and state persistence engine", "status": "QUEUED", "blockedBy": [], "approvalRequired": null},
+    {"task": "T5", "unit": "HUD-01", "callsign": "Lumen", "district": "D6", "title": "Live HUD wiring and dr-snail pipeline", "status": "BLOCKED", "blockedBy": ["T4", "T2"], "approvalRequired": "deploy"},
+    {"task": "T6", "unit": "CLN-03", "callsign": "Tidy", "district": "D8", "title": "Stray and backup file sanitation", "status": "QUEUED", "blockedBy": [], "approvalRequired": "delete or archive per file group"}
+  ]
+}
