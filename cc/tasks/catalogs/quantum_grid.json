@@ -1,0 +1,41 @@
+{
+  "version": 4,
+  "category": "QUANTUM_GRID",
+  "source": "catalog_v4_expansion.json",
+  "tasks": [
+    {
+      "id": "QTG-01",
+      "title": "Quantum-grid load model for D1-D9 power and compute balancing",
+      "phase": "OPS",
+      "category": "QUANTUM_GRID",
+      "source": "APEX00",
+      "priority": "NORMAL",
+      "dependsOn": [],
+      "note": "APEX-00 review required before any squad work. Model only, no grid writes."
+    },
+    {
+      "id": "QTG-02",
+      "title": "AI-synthetic citizen behaviour audit: bias and drift checks",
+      "phase": "OPS",
+      "category": "QUANTUM_GRID",
+      "source": "APEX00",
+      "priority": "HIGH",
+      "dependsOn": [
+        "QTG-01"
+      ],
+      "note": "APEX-00 review required. Findings go to Codex APEX Registry."
+    },
+    {
+      "id": "QTG-03",
+      "title": "Synthetic workforce kill-switch and rollback procedure",
+      "phase": "OPS",
+      "category": "QUANTUM_GRID",
+      "source": "APEX00",
+      "priority": "DIRECTIVE",
+      "dependsOn": [
+        "QTG-02"
+      ],
+      "note": "APEX-00 review required. Must be tested before any synthetic worker goes live."
+    }
+  ]
+}

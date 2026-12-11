@@ -1,0 +1,30 @@
+const fs = require("fs");
+const P = "/workspace/user/cc/supervisor.ts";
+let s = fs.readFileSync(P, "utf8");
+const oldHead = "// 38 members: 30 delegates (Abgeordnete) in six factions, 5 Discussion Leaders (Gesprächsführer), 3 Protocol Keepers (Schriftführer).";
+if (!s.includes(oldHead)) throw new Error("supervisor header not found");
+s = s.replace(oldHead, "// 41 members: 30 delegates (Abgeordnete) in six factions, 5 Discussion Leaders (Gesprächsführer), 3 Protocol Keepers (Schriftführer), plus 3 district chairs (Vorstände) for D7, D8, D9 (DECREE APEX00_002, ratified).");
+const chairBlock = "// Permanent district chairs (Vorstände). Rule: every new district receives one voting chair seat on creation.\nexport const DISTRICT_CHAIRS: { id: string; name: string; district: string }[] = [\n  { id: \"vs-07\", name: \"Kael-07\", district: \"D7\" },\n  { id: \"vs-08\", name: \"Vex-08\", district: \"D8\" },\n  { id: \"vs-09\", name: \"Orion-09\", district: \"D9\" },\n];\n\n";
+const rosterAnchor = "export const PARLIAMENT_ROSTER: ParlMember[] = (() => {";
+if (!s.includes(rosterAnchor)) throw new Error("roster anchor not found");
+s = s.replace(rosterAnchor, chairBlock + rosterAnchor);
+const scribeEnd = "      district: \"governance\", jurisdiction: \"transcript, vote record and statute registry\" });\n  }\n  return out;";
+if (!s.includes(scribeEnd)) throw new Error("scribe end not found");
+s = s.replace(scribeEnd, "      district: \"governance\", jurisdiction: \"transcript, vote record and statute registry\" });\n  }\n  for (const c of DISTRICT_CHAIRS) {\n    out.push({ id: c.id, name: c.name, kind: \"LEADER\", rank: \"Vorstand\", faction: null,\n      district: c.district, jurisdiction: \"district \" + c.district + \" affairs and seat in the Assembly\" });\n  }\n  return out;");
+fs.writeFileSync(P, s);
+
+const T = "/workspace/user/cc/tests.ts";
+let t = fs.readFileSync(T, "utf8");
+const a1 = "check(\"parliament roster: 38 members, 30 delegates, 5 leaders, 3 scribes\", () => {\n  if (PARLIAMENT_ROSTER.length !== 38) fail(\"total \" + PARLIAMENT_ROSTER.length);\n  if (PARLIAMENT_ROSTER.filter((m) => m.kind === \"DELEGATE\").length !== 30) fail(\"delegates\");\n  if (PARLIAMENT_ROSTER.filter((m) => m.kind === \"LEADER\").length !== 5) fail(\"leaders\");\n  if (PARLIAMENT_ROSTER.filter((m) => m.kind === \"SCRIBE\").length !== 3) fail(\"scribes\");\n  if (new Set(PARLIAMENT_ROSTER.map((m) => m.id)).size !== 38) fail(\"unique ids\");\n});";
+if (!t.includes(a1)) throw new Error("tests roster block not found");
+t = t.replace(a1, "check(\"parliament roster: 41 members, 30 delegates, 8 leaders (5 + 3 district chairs), 3 scribes\", () => {\n  if (PARLIAMENT_ROSTER.length !== 41) fail(\"total \" + PARLIAMENT_ROSTER.length);\n  if (PARLIAMENT_ROSTER.filter((m) => m.kind === \"DELEGATE\").length !== 30) fail(\"delegates\");\n  if (PARLIAMENT_ROSTER.filter((m) => m.kind === \"LEADER\").length !== 8) fail(\"leaders\");\n  if (PARLIAMENT_ROSTER.filter((m) => m.kind === \"SCRIBE\").length !== 3) fail(\"scribes\");\n  if (new Set(PARLIAMENT_ROSTER.map((m) => m.id)).size !== 41) fail(\"unique ids\");\n  const chairs = PARLIAMENT_ROSTER.filter((m) => m.rank === \"Vorstand\").map((m) => m.district).sort().join(\",\");\n  if (chairs !== \"D7,D8,D9\") fail(\"district chairs \" + chairs);\n});");
+t = t.replace("constituent session: all 38 introduce", "constituent session: all 41 introduce");
+t = t.replace("!== 38) fail(\"38 introductions\")", "!== 41) fail(\"41 introductions\")");
+fs.writeFileSync(T, t);
+
+const H = "/workspace/user/cc/parliament_hybrid_test.ts";
+let h = fs.readFileSync(H, "utf8");
+h = h.replace("check(s.agenda.invitedDelegates === 38, \"invited != 38\");", "check(s.agenda.invitedDelegates === 41, \"invited != 41\");");
+h = h.replace("check(/^[0-9]+ von 38$/.test(s.closing.attendance), \"attendance format\");", "check(/^[0-9]+ von 41$/.test(s.closing.attendance), \"attendance format\");");
+fs.writeFileSync(H, h);
+console.log("patched supervisor, tests, hybrid test");

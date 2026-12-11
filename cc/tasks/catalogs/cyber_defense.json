@@ -1,0 +1,41 @@
+{
+  "version": 4,
+  "category": "CYBER_DEFENSE",
+  "source": "catalog_v4_expansion.json",
+  "tasks": [
+    {
+      "id": "CYB-01",
+      "title": "Intrusion detection baseline for Cyber-City state store and HUD endpoints",
+      "phase": "OPS",
+      "category": "CYBER_DEFENSE",
+      "source": "POKE",
+      "priority": "HIGH",
+      "dependsOn": [],
+      "note": "Target squad: T1, peer review by T5. Read-only sensors first, no blocking rules."
+    },
+    {
+      "id": "CYB-02",
+      "title": "Rate-limit and audit log for ingest endpoints (HealthKit, location, webhooks)",
+      "phase": "OPS",
+      "category": "CYBER_DEFENSE",
+      "source": "POKE",
+      "priority": "NORMAL",
+      "dependsOn": [
+        "CYB-01"
+      ],
+      "note": "Target squad: T2, peer review by T4. Log only, no drop in v1."
+    },
+    {
+      "id": "CYB-03",
+      "title": "Red-team drill: simulated credential leak against the squad roster",
+      "phase": "OPS",
+      "category": "CYBER_DEFENSE",
+      "source": "POKE",
+      "priority": "NORMAL",
+      "dependsOn": [
+        "CYB-01"
+      ],
+      "note": "Target squad: T3, peer review by T6. Simulation only, results to Exams Ledger."
+    }
+  ]
+}

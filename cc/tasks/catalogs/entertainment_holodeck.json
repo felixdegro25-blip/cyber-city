@@ -1,0 +1,41 @@
+{
+  "version": 4,
+  "category": "ENTERTAINMENT_HOLODECK",
+  "source": "catalog_v4_expansion.json",
+  "tasks": [
+    {
+      "id": "ENT-01",
+      "title": "Holodeck programme catalogue with age and district access tags",
+      "phase": "OPS",
+      "category": "ENTERTAINMENT_HOLODECK",
+      "source": "POKE",
+      "priority": "LOW",
+      "dependsOn": [],
+      "note": "Target squad: T6. Catalogue only."
+    },
+    {
+      "id": "ENT-02",
+      "title": "Citizen leisure-hour scheduling for holodeck sessions",
+      "phase": "OPS",
+      "category": "ENTERTAINMENT_HOLODECK",
+      "source": "POKE",
+      "priority": "LOW",
+      "dependsOn": [
+        "ENT-01"
+      ],
+      "note": "Target squad: T4. Must not reduce shift coverage."
+    },
+    {
+      "id": "ENT-03",
+      "title": "Holodeck scenario safety review and exit-protocol checks",
+      "phase": "OPS",
+      "category": "ENTERTAINMENT_HOLODECK",
+      "source": "POKE",
+      "priority": "NORMAL",
+      "dependsOn": [
+        "ENT-01"
+      ],
+      "note": "Target squad: T2, peer review by T5."
+    }
+  ]
+}

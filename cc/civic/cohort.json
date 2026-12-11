@@ -1,0 +1,5643 @@
+{
+  "note": "Qualification scores are SIMULATED (deterministic), not measured competence.",
+  "candidates": 200,
+  "passed": 25,
+  "failed": 175,
+  "teams": {
+    "Map/3D Engine": [
+      "CIT-002",
+      "CIT-027",
+      "CIT-073",
+      "CIT-090",
+      "CIT-149",
+      "CIT-161",
+      "CIT-200"
+    ],
+    "HUD & UI Frontend": [
+      "CIT-005",
+      "CIT-044",
+      "CIT-075",
+      "CIT-108",
+      "CIT-153",
+      "CIT-190"
+    ],
+    "State & Heartbeat": [
+      "CIT-008",
+      "CIT-052",
+      "CIT-076",
+      "CIT-112",
+      "CIT-155",
+      "CIT-191"
+    ],
+    "QA & Gatekeeper": [
+      "CIT-019",
+      "CIT-068",
+      "CIT-079",
+      "CIT-144",
+      "CIT-159",
+      "CIT-198"
+    ]
+  },
+  "members": [
+    {
+      "citizenId": "CIT-001",
+      "result": {
+        "citizenId": "CIT-001",
+        "modules": [
+          {
+            "module": "System-Architektur",
+            "score": 55,
+            "passed": false
+          },
+          {
+            "module": "Code-Sicherheit",
+            "score": 63,
+            "passed": false
+          },
+          {
+            "module": "Aufgabenausführung",
+            "score": 96,
+            "passed": true
+          }
+        ],
+        "passed": false,
+        "mode": "SIMULATED"
+      },
+      "status": "RETURNED_TO_SCHOOL",
+      "team": null,
+      "permit": null
+    },
+    {
+      "citizenId": "CIT-002",
+      "result": {
+        "citizenId": "CIT-002",
+        "modules": [
+          {
+            "module": "System-Architektur",
+            "score": 77,
+            "passed": true
+          },
+          {
+            "module": "Code-Sicherheit",
+            "score": 78,
+            "passed": true
+          },
+          {
+            "module": "Aufgabenausführung",
+            "score": 87,
+            "passed": true
+          }
+        ],
+        "passed": true,
+        "mode": "SIMULATED"
+      },
+      "status": "RELEASED",
+      "team": "Map/3D Engine",
+      "permit": "INTERIM_WORK_PERMIT"
+    },
+    {
+      "citizenId": "CIT-003",
+      "result": {
+        "citizenId": "CIT-003",
+        "modules": [
+          {
+            "module": "System-Architektur",
+            "score": 62,
+            "passed": false
+          },
+          {
+            "module": "Code-Sicherheit",
+            "score": 77,
+            "passed": true
+          },
+          {
+            "module": "Aufgabenausführung",
+            "score": 48,
+            "passed": false
+          }
+        ],
+        "passed": false,
+        "mode": "SIMULATED"
+      },
+      "status": "RETURNED_TO_SCHOOL",
+      "team": null,
+      "permit": null
+    },
+    {
+      "citizenId": "CIT-004",
+      "result": {
+        "citizenId": "CIT-004",
+        "modules": [
+          {
+            "module": "System-Architektur",
+            "score": 75,
+            "passed": true
+          },
+          {
+            "module": "Code-Sicherheit",
+            "score": 70,
+            "passed": true
+          },
+          {
+            "module": "Aufgabenausführung",
+            "score": 65,
+            "passed": false
+          }
+        ],
+        "passed": false,
+        "mode": "SIMULATED"
+      },
+      "status": "RETURNED_TO_SCHOOL",
+      "team": null,
+      "permit": null
+    },
+    {
+      "citizenId": "CIT-005",
+      "result": {
+        "citizenId": "CIT-005",
+        "modules": [
+          {
+            "module": "System-Architektur",
+            "score": 95,
+            "passed": true
+          },
+          {
+            "module": "Code-Sicherheit",
+            "score": 99,
+            "passed": true
+          },
+          {
+            "module": "Aufgabenausführung",
+            "score": 80,
+            "passed": true
+          }
+        ],
+        "passed": true,
+        "mode": "SIMULATED"
+      },
+      "status": "RELEASED",
+      "team": "HUD & UI Frontend",
+      "permit": "INTERIM_WORK_PERMIT"
+    },
+    {
+      "citizenId": "CIT-006",
+      "result": {
+        "citizenId": "CIT-006",
+        "modules": [
+          {
+            "module": "System-Architektur",
+            "score": 51,
+            "passed": false
+          },
+          {
+            "module": "Code-Sicherheit",
+            "score": 71,
+            "passed": true
+          },
+          {
+            "module": "Aufgabenausführung",
+            "score": 69,
+            "passed": false
+          }
+        ],
+        "passed": false,
+        "mode": "SIMULATED"
+      },
+      "status": "RETURNED_TO_SCHOOL",
+      "team": null,
+      "permit": null
+    },
+    {
+      "citizenId": "CIT-007",
+      "result": {
+        "citizenId": "CIT-007",
+        "modules": [
+          {
+            "module": "System-Architektur",
+            "score": 72,
+            "passed": true
+          },
+          {
+            "module": "Code-Sicherheit",
+            "score": 91,
+            "passed": true
+          },
+          {
+            "module": "Aufgabenausführung",
+            "score": 60,
+            "passed": false
+          }
+        ],
+        "passed": false,
+        "mode": "SIMULATED"
+      },
+      "status": "RETURNED_TO_SCHOOL",
+      "team": null,
+      "permit": null
+    },
+    {
+      "citizenId": "CIT-008",
+      "result": {
+        "citizenId": "CIT-008",
+        "modules": [
+          {
+            "module": "System-Architektur",
+            "score": 84,
+            "passed": true
+          },
+          {
+            "module": "Code-Sicherheit",
+            "score": 93,
+            "passed": true
+          },
+          {
+            "module": "Aufgabenausführung",
+            "score": 77,
+            "passed": true
+          }
+        ],
+        "passed": true,
+        "mode": "SIMULATED"
+      },
+      "status": "RELEASED",
+      "team": "State & Heartbeat",
+      "permit": "INTERIM_WORK_PERMIT"
+    },
+    {
+      "citizenId": "CIT-009",
+      "result": {
+        "citizenId": "CIT-009",
+        "modules": [
+          {
+            "module": "System-Architektur",
+            "score": 61,
+            "passed": false
+          },
+          {
+            "module": "Code-Sicherheit",
+            "score": 56,
+            "passed": false
+          },
+          {
+            "module": "Aufgabenausführung",
+            "score": 78,
+            "passed": true
+          }
+        ],
+        "passed": false,
+        "mode": "SIMULATED"
+      },
+      "status": "RETURNED_TO_SCHOOL",
+      "team": null,
+      "permit": null
+    },
+    {
+      "citizenId": "CIT-010",
+      "result": {
+        "citizenId": "CIT-010",
+        "modules": [
+          {
+            "module": "System-Architektur",
+            "score": 74,
+            "passed": true
+          },
+          {
+            "module": "Code-Sicherheit",
+            "score": 61,
+            "passed": false
+          },
+          {
+            "module": "Aufgabenausführung",
+            "score": 85,
+            "passed": true
+          }
+        ],
+        "passed": false,
+        "mode": "SIMULATED"
+      },
+      "status": "RETURNED_TO_SCHOOL",
+      "team": null,
+      "permit": null
+    },
+    {
+      "citizenId": "CIT-011",
+      "result": {
+        "citizenId": "CIT-011",
+        "modules": [
+          {
+            "module": "System-Architektur",
+            "score": 66,
+            "passed": false
+          },
+          {
+            "module": "Code-Sicherheit",
+            "score": 80,
+            "passed": true
+          },
+          {
+            "module": "Aufgabenausführung",
+            "score": 88,
+            "passed": true
+          }
+        ],
+        "passed": false,
+        "mode": "SIMULATED"
+      },
+      "status": "RETURNED_TO_SCHOOL",
+      "team": null,
+      "permit": null
+    },
+    {
+      "citizenId": "CIT-012",
+      "result": {
+        "citizenId": "CIT-012",
+        "modules": [
+          {
+            "module": "System-Architektur",
+            "score": 59,
+            "passed": false
+          },
+          {
+            "module": "Code-Sicherheit",
+            "score": 62,
+            "passed": false
+          },
+          {
+            "module": "Aufgabenausführung",
+            "score": 68,
+            "passed": false
+          }
+        ],
+        "passed": false,
+        "mode": "SIMULATED"
+      },
+      "status": "RETURNED_TO_SCHOOL",
+      "team": null,
+      "permit": null
+    },
+    {
+      "citizenId": "CIT-013",
+      "result": {
+        "citizenId": "CIT-013",
+        "modules": [
+          {
+            "module": "System-Architektur",
+            "score": 55,
+            "passed": false
+          },
+          {
+            "module": "Code-Sicherheit",
+            "score": 74,
+            "passed": true
+          },
+          {
+            "module": "Aufgabenausführung",
+            "score": 85,
+            "passed": true
+          }
+        ],
+        "passed": false,
+        "mode": "SIMULATED"
+      },
+      "status": "RETURNED_TO_SCHOOL",
+      "team": null,
+      "permit": null
+    },
+    {
+      "citizenId": "CIT-014",
+      "result": {
+        "citizenId": "CIT-014",
+        "modules": [
+          {
+            "module": "System-Architektur",
+            "score": 79,
+            "passed": true
+          },
+          {
+            "module": "Code-Sicherheit",
+            "score": 48,
+            "passed": false
+          },
+          {
+            "module": "Aufgabenausführung",
+            "score": 64,
+            "passed": false
+          }
+        ],
+        "passed": false,
+        "mode": "SIMULATED"
+      },
+      "status": "RETURNED_TO_SCHOOL",
+      "team": null,
+      "permit": null
+    },
+    {
+      "citizenId": "CIT-015",
+      "result": {
+        "citizenId": "CIT-015",
+        "modules": [
+          {
+            "module": "System-Architektur",
+            "score": 87,
+            "passed": true
+          },
+          {
+            "module": "Code-Sicherheit",
+            "score": 67,
+            "passed": false
+          },
+          {
+            "module": "Aufgabenausführung",
+            "score": 46,
+            "passed": false
+          }
+        ],
+        "passed": false,
+        "mode": "SIMULATED"
+      },
+      "status": "RETURNED_TO_SCHOOL",
+      "team": null,
+      "permit": null
+    },
+    {
+      "citizenId": "CIT-016",
+      "result": {
+        "citizenId": "CIT-016",
+        "modules": [
+          {
+            "module": "System-Architektur",
+            "score": 96,
+            "passed": true
+          },
+          {
+            "module": "Code-Sicherheit",
+            "score": 45,
+            "passed": false
+          },
+          {
+            "module": "Aufgabenausführung",
+            "score": 55,
+            "passed": false
+          }
+        ],
+        "passed": false,
+        "mode": "SIMULATED"
+      },
+      "status": "RETURNED_TO_SCHOOL",
+      "team": null,
+      "permit": null
+    },
+    {
+      "citizenId": "CIT-017",
+      "result": {
+        "citizenId": "CIT-017",
+        "modules": [
+          {
+            "module": "System-Architektur",
+            "score": 70,
+            "passed": true
+          },
+          {
+            "module": "Code-Sicherheit",
+            "score": 72,
+            "passed": true
+          },
+          {
+            "module": "Aufgabenausführung",
+            "score": 49,
+            "passed": false
+          }
+        ],
+        "passed": false,
+        "mode": "SIMULATED"
+      },
+      "status": "RETURNED_TO_SCHOOL",
+      "team": null,
+      "permit": null
+    },
+    {
+      "citizenId": "CIT-018",
+      "result": {
+        "citizenId": "CIT-018",
+        "modules": [
+          {
+            "module": "System-Architektur",
+            "score": 95,
+            "passed": true
+          },
+          {
+            "module": "Code-Sicherheit",
+            "score": 87,
+            "passed": true
+          },
+          {
+            "module": "Aufgabenausführung",
+            "score": 40,
+            "passed": false
+          }
+        ],
+        "passed": false,
+        "mode": "SIMULATED"
+      },
+      "status": "RETURNED_TO_SCHOOL",
+      "team": null,
+      "permit": null
+    },
+    {
+      "citizenId": "CIT-019",
+      "result": {
+        "citizenId": "CIT-019",
+        "modules": [
+          {
+            "module": "System-Architektur",
+            "score": 71,
+            "passed": true
+          },
+          {
+            "module": "Code-Sicherheit",
+            "score": 92,
+            "passed": true
+          },
+          {
+            "module": "Aufgabenausführung",
+            "score": 97,
+            "passed": true
+          }
+        ],
+        "passed": true,
+        "mode": "SIMULATED"
+      },
+      "status": "RELEASED",
+      "team": "QA & Gatekeeper",
+      "permit": "INTERIM_WORK_PERMIT"
+    },
+    {
+      "citizenId": "CIT-020",
+      "result": {
+        "citizenId": "CIT-020",
+        "modules": [
+          {
+            "module": "System-Architektur",
+            "score": 90,
+            "passed": true
+          },
+          {
+            "module": "Code-Sicherheit",
+            "score": 58,
+            "passed": false
+          },
+          {
+            "module": "Aufgabenausführung",
+            "score": 58,
+            "passed": false
+          }
+        ],
+        "passed": false,
+        "mode": "SIMULATED"
+      },
+      "status": "RETURNED_TO_SCHOOL",
+      "team": null,
+      "permit": null
+    },
+    {
+      "citizenId": "CIT-021",
+      "result": {
+        "citizenId": "CIT-021",
+        "modules": [
+          {
+            "module": "System-Architektur",
+            "score": 50,
+            "passed": false
+          },
+          {
+            "module": "Code-Sicherheit",
+            "score": 93,
+            "passed": true
+          },
+          {
+            "module": "Aufgabenausführung",
+            "score": 89,
+            "passed": true
+          }
+        ],
+        "passed": false,
+        "mode": "SIMULATED"
+      },
+      "status": "RETURNED_TO_SCHOOL",
+      "team": null,
+      "permit": null
+    },
+    {
+      "citizenId": "CIT-022",
+      "result": {
+        "citizenId": "CIT-022",
+        "modules": [
+          {
+            "module": "System-Architektur",
+            "score": 45,
+            "passed": false
+          },
+          {
+            "module": "Code-Sicherheit",
+            "score": 65,
+            "passed": false
+          },
+          {
+            "module": "Aufgabenausführung",
+            "score": 50,
+            "passed": false
+          }
+        ],
+        "passed": false,
+        "mode": "SIMULATED"
+      },
+      "status": "RETURNED_TO_SCHOOL",
+      "team": null,
+      "permit": null
+    },
+    {
+      "citizenId": "CIT-023",
+      "result": {
+        "citizenId": "CIT-023",
+        "modules": [
+          {
+            "module": "System-Architektur",
+            "score": 99,
+            "passed": true
+          },
+          {
+            "module": "Code-Sicherheit",
+            "score": 43,
+            "passed": false
+          },
+          {
+            "module": "Aufgabenausführung",
+            "score": 58,
+            "passed": false
+          }
+        ],
+        "passed": false,
+        "mode": "SIMULATED"
+      },
+      "status": "RETURNED_TO_SCHOOL",
+      "team": null,
+      "permit": null
+    },
+    {
+      "citizenId": "CIT-024",
+      "result": {
+        "citizenId": "CIT-024",
+        "modules": [
+          {
+            "module": "System-Architektur",
+            "score": 62,
+            "passed": false
+          },
+          {
+            "module": "Code-Sicherheit",
+            "score": 40,
+            "passed": false
+          },
+          {
+            "module": "Aufgabenausführung",
+            "score": 94,
+            "passed": true
+          }
+        ],
+        "passed": false,
+        "mode": "SIMULATED"
+      },
+      "status": "RETURNED_TO_SCHOOL",
+      "team": null,
+      "permit": null
+    },
+    {
+      "citizenId": "CIT-025",
+      "result": {
+        "citizenId": "CIT-025",
+        "modules": [
+          {
+            "module": "System-Architektur",
+            "score": 54,
+            "passed": false
+          },
+          {
+            "module": "Code-Sicherheit",
+            "score": 71,
+            "passed": true
+          },
+          {
+            "module": "Aufgabenausführung",
+            "score": 46,
+            "passed": false
+          }
+        ],
+        "passed": false,
+        "mode": "SIMULATED"
+      },
+      "status": "RETURNED_TO_SCHOOL",
+      "team": null,
+      "permit": null
+    },
+    {
+      "citizenId": "CIT-026",
+      "result": {
+        "citizenId": "CIT-026",
+        "modules": [
+          {
+            "module": "System-Architektur",
+            "score": 87,
+            "passed": true
+          },
+          {
+            "module": "Code-Sicherheit",
+            "score": 75,
+            "passed": true
+          },
+          {
+            "module": "Aufgabenausführung",
+            "score": 59,
+            "passed": false
+          }
+        ],
+        "passed": false,
+        "mode": "SIMULATED"
+      },
+      "status": "RETURNED_TO_SCHOOL",
+      "team": null,
+      "permit": null
+    },
+    {
+      "citizenId": "CIT-027",
+      "result": {
+        "citizenId": "CIT-027",
+        "modules": [
+          {
+            "module": "System-Architektur",
+            "score": 91,
+            "passed": true
+          },
+          {
+            "module": "Code-Sicherheit",
+            "score": 90,
+            "passed": true
+          },
+          {
+            "module": "Aufgabenausführung",
+            "score": 97,
+            "passed": true
+          }
+        ],
+        "passed": true,
+        "mode": "SIMULATED"
+      },
+      "status": "RELEASED",
+      "team": "Map/3D Engine",
+      "permit": "INTERIM_WORK_PERMIT"
+    },
+    {
+      "citizenId": "CIT-028",
+      "result": {
+        "citizenId": "CIT-028",
+        "modules": [
+          {
+            "module": "System-Architektur",
+            "score": 50,
+            "passed": false
+          },
+          {
+            "module": "Code-Sicherheit",
+            "score": 54,
+            "passed": false
+          },
+          {
+            "module": "Aufgabenausführung",
+            "score": 45,
+            "passed": false
+          }
+        ],
+        "passed": false,
+        "mode": "SIMULATED"
+      },
+      "status": "RETURNED_TO_SCHOOL",
+      "team": null,
+      "permit": null
+    },
+    {
+      "citizenId": "CIT-029",
+      "result": {
+        "citizenId": "CIT-029",
+        "modules": [
+          {
+            "module": "System-Architektur",
+            "score": 68,
+            "passed": false
+          },
+          {
+            "module": "Code-Sicherheit",
+            "score": 97,
+            "passed": true
+          },
+          {
+            "module": "Aufgabenausführung",
+            "score": 57,
+            "passed": false
+          }
+        ],
+        "passed": false,
+        "mode": "SIMULATED"
+      },
+      "status": "RETURNED_TO_SCHOOL",
+      "team": null,
+      "permit": null
+    },
+    {
+      "citizenId": "CIT-030",
+      "result": {
+        "citizenId": "CIT-030",
+        "modules": [
+          {
+            "module": "System-Architektur",
+            "score": 72,
+            "passed": true
+          },
+          {
+            "module": "Code-Sicherheit",
+            "score": 40,
+            "passed": false
+          },
+          {
+            "module": "Aufgabenausführung",
+            "score": 53,
+            "passed": false
+          }
+        ],
+        "passed": false,
+        "mode": "SIMULATED"
+      },
+      "status": "RETURNED_TO_SCHOOL",
+      "team": null,
+      "permit": null
+    },
+    {
+      "citizenId": "CIT-031",
+      "result": {
+        "citizenId": "CIT-031",
+        "modules": [
+          {
+            "module": "System-Architektur",
+            "score": 65,
+            "passed": false
+          },
+          {
+            "module": "Code-Sicherheit",
+            "score": 42,
+            "passed": false
+          },
+          {
+            "module": "Aufgabenausführung",
+            "score": 65,
+            "passed": false
+          }
+        ],
+        "passed": false,
+        "mode": "SIMULATED"
+      },
+      "status": "RETURNED_TO_SCHOOL",
+      "team": null,
+      "permit": null
+    },
+    {
+      "citizenId": "CIT-032",
+      "result": {
+        "citizenId": "CIT-032",
+        "modules": [
+          {
+            "module": "System-Architektur",
+            "score": 44,
+            "passed": false
+          },
+          {
+            "module": "Code-Sicherheit",
+            "score": 96,
+            "passed": true
+          },
+          {
+            "module": "Aufgabenausführung",
+            "score": 65,
+            "passed": false
+          }
+        ],
+        "passed": false,
+        "mode": "SIMULATED"
+      },
+      "status": "RETURNED_TO_SCHOOL",
+      "team": null,
+      "permit": null
+    },
+    {
+      "citizenId": "CIT-033",
+      "result": {
+        "citizenId": "CIT-033",
+        "modules": [
+          {
+            "module": "System-Architektur",
+            "score": 83,
+            "passed": true
+          },
+          {
+            "module": "Code-Sicherheit",
+            "score": 73,
+            "passed": true
+          },
+          {
+            "module": "Aufgabenausführung",
+            "score": 67,
+            "passed": false
+          }
+        ],
+        "passed": false,
+        "mode": "SIMULATED"
+      },
+      "status": "RETURNED_TO_SCHOOL",
+      "team": null,
+      "permit": null
+    },
+    {
+      "citizenId": "CIT-034",
+      "result": {
+        "citizenId": "CIT-034",
+        "modules": [
+          {
+            "module": "System-Architektur",
+            "score": 58,
+            "passed": false
+          },
+          {
+            "module": "Code-Sicherheit",
+            "score": 89,
+            "passed": true
+          },
+          {
+            "module": "Aufgabenausführung",
+            "score": 49,
+            "passed": false
+          }
+        ],
+        "passed": false,
+        "mode": "SIMULATED"
+      },
+      "status": "RETURNED_TO_SCHOOL",
+      "team": null,
+      "permit": null
+    },
+    {
+      "citizenId": "CIT-035",
+      "result": {
+        "citizenId": "CIT-035",
+        "modules": [
+          {
+            "module": "System-Architektur",
+            "score": 53,
+            "passed": false
+          },
+          {
+            "module": "Code-Sicherheit",
+            "score": 47,
+            "passed": false
+          },
+          {
+            "module": "Aufgabenausführung",
+            "score": 83,
+            "passed": true
+          }
+        ],
+        "passed": false,
+        "mode": "SIMULATED"
+      },
+      "status": "RETURNED_TO_SCHOOL",
+      "team": null,
+      "permit": null
+    },
+    {
+      "citizenId": "CIT-036",
+      "result": {
+        "citizenId": "CIT-036",
+        "modules": [
+          {
+            "module": "System-Architektur",
+            "score": 72,
+            "passed": true
+          },
+          {
+            "module": "Code-Sicherheit",
+            "score": 65,
+            "passed": false
+          },
+          {
+            "module": "Aufgabenausführung",
+            "score": 49,
+            "passed": false
+          }
+        ],
+        "passed": false,
+        "mode": "SIMULATED"
+      },
+      "status": "RETURNED_TO_SCHOOL",
+      "team": null,
+      "permit": null
+    },
+    {
+      "citizenId": "CIT-037",
+      "result": {
+        "citizenId": "CIT-037",
+        "modules": [
+          {
+            "module": "System-Architektur",
+            "score": 69,
+            "passed": false
+          },
+          {
+            "module": "Code-Sicherheit",
+            "score": 96,
+            "passed": true
+          },
+          {
+            "module": "Aufgabenausführung",
+            "score": 53,
+            "passed": false
+          }
+        ],
+        "passed": false,
+        "mode": "SIMULATED"
+      },
+      "status": "RETURNED_TO_SCHOOL",
+      "team": null,
+      "permit": null
+    },
+    {
+      "citizenId": "CIT-038",
+      "result": {
+        "citizenId": "CIT-038",
+        "modules": [
+          {
+            "module": "System-Architektur",
+            "score": 83,
+            "passed": true
+          },
+          {
+            "module": "Code-Sicherheit",
+            "score": 53,
+            "passed": false
+          },
+          {
+            "module": "Aufgabenausführung",
+            "score": 64,
+            "passed": false
+          }
+        ],
+        "passed": false,
+        "mode": "SIMULATED"
+      },
+      "status": "RETURNED_TO_SCHOOL",
+      "team": null,
+      "permit": null
+    },
+    {
+      "citizenId": "CIT-039",
+      "result": {
+        "citizenId": "CIT-039",
+        "modules": [
+          {
+            "module": "System-Architektur",
+            "score": 75,
+            "passed": true
+          },
+          {
+            "module": "Code-Sicherheit",
+            "score": 74,
+            "passed": true
+          },
+          {
+            "module": "Aufgabenausführung",
+            "score": 46,
+            "passed": false
+          }
+        ],
+        "passed": false,
+        "mode": "SIMULATED"
+      },
+      "status": "RETURNED_TO_SCHOOL",
+      "team": null,
+      "permit": null
+    },
+    {
+      "citizenId": "CIT-040",
+      "result": {
+        "citizenId": "CIT-040",
+        "modules": [
+          {
+            "module": "System-Architektur",
+            "score": 64,
+            "passed": false
+          },
+          {
+            "module": "Code-Sicherheit",
+            "score": 91,
+            "passed": true
+          },
+          {
+            "module": "Aufgabenausführung",
+            "score": 100,
+            "passed": true
+          }
+        ],
+        "passed": false,
+        "mode": "SIMULATED"
+      },
+      "status": "RETURNED_TO_SCHOOL",
+      "team": null,
+      "permit": null
+    },
+    {
+      "citizenId": "CIT-041",
+      "result": {
+        "citizenId": "CIT-041",
+        "modules": [
+          {
+            "module": "System-Architektur",
+            "score": 66,
+            "passed": false
+          },
+          {
+            "module": "Code-Sicherheit",
+            "score": 85,
+            "passed": true
+          },
+          {
+            "module": "Aufgabenausführung",
+            "score": 61,
+            "passed": false
+          }
+        ],
+        "passed": false,
+        "mode": "SIMULATED"
+      },
+      "status": "RETURNED_TO_SCHOOL",
+      "team": null,
+      "permit": null
+    },
+    {
+      "citizenId": "CIT-042",
+      "result": {
+        "citizenId": "CIT-042",
+        "modules": [
+          {
+            "module": "System-Architektur",
+            "score": 56,
+            "passed": false
+          },
+          {
+            "module": "Code-Sicherheit",
+            "score": 78,
+            "passed": true
+          },
+          {
+            "module": "Aufgabenausführung",
+            "score": 68,
+            "passed": false
+          }
+        ],
+        "passed": false,
+        "mode": "SIMULATED"
+      },
+      "status": "RETURNED_TO_SCHOOL",
+      "team": null,
+      "permit": null
+    },
+    {
+      "citizenId": "CIT-043",
+      "result": {
+        "citizenId": "CIT-043",
+        "modules": [
+          {
+            "module": "System-Architektur",
+            "score": 94,
+            "passed": true
+          },
+          {
+            "module": "Code-Sicherheit",
+            "score": 69,
+            "passed": false
+          },
+          {
+            "module": "Aufgabenausführung",
+            "score": 99,
+            "passed": true
+          }
+        ],
+        "passed": false,
+        "mode": "SIMULATED"
+      },
+      "status": "RETURNED_TO_SCHOOL",
+      "team": null,
+      "permit": null
+    },
+    {
+      "citizenId": "CIT-044",
+      "result": {
+        "citizenId": "CIT-044",
+        "modules": [
+          {
+            "module": "System-Architektur",
+            "score": 96,
+            "passed": true
+          },
+          {
+            "module": "Code-Sicherheit",
+            "score": 89,
+            "passed": true
+          },
+          {
+            "module": "Aufgabenausführung",
+            "score": 86,
+            "passed": true
+          }
+        ],
+        "passed": true,
+        "mode": "SIMULATED"
+      },
+      "status": "RELEASED",
+      "team": "HUD & UI Frontend",
+      "permit": "INTERIM_WORK_PERMIT"
+    },
+    {
+      "citizenId": "CIT-045",
+      "result": {
+        "citizenId": "CIT-045",
+        "modules": [
+          {
+            "module": "System-Architektur",
+            "score": 49,
+            "passed": false
+          },
+          {
+            "module": "Code-Sicherheit",
+            "score": 75,
+            "passed": true
+          },
+          {
+            "module": "Aufgabenausführung",
+            "score": 94,
+            "passed": true
+          }
+        ],
+        "passed": false,
+        "mode": "SIMULATED"
+      },
+      "status": "RETURNED_TO_SCHOOL",
+      "team": null,
+      "permit": null
+    },
+    {
+      "citizenId": "CIT-046",
+      "result": {
+        "citizenId": "CIT-046",
+        "modules": [
+          {
+            "module": "System-Architektur",
+            "score": 50,
+            "passed": false
+          },
+          {
+            "module": "Code-Sicherheit",
+            "score": 53,
+            "passed": false
+          },
+          {
+            "module": "Aufgabenausführung",
+            "score": 60,
+            "passed": false
+          }
+        ],
+        "passed": false,
+        "mode": "SIMULATED"
+      },
+      "status": "RETURNED_TO_SCHOOL",
+      "team": null,
+      "permit": null
+    },
+    {
+      "citizenId": "CIT-047",
+      "result": {
+        "citizenId": "CIT-047",
+        "modules": [
+          {
+            "module": "System-Architektur",
+            "score": 45,
+            "passed": false
+          },
+          {
+            "module": "Code-Sicherheit",
+            "score": 45,
+            "passed": false
+          },
+          {
+            "module": "Aufgabenausführung",
+            "score": 72,
+            "passed": true
+          }
+        ],
+        "passed": false,
+        "mode": "SIMULATED"
+      },
+      "status": "RETURNED_TO_SCHOOL",
+      "team": null,
+      "permit": null
+    },
+    {
+      "citizenId": "CIT-048",
+      "result": {
+        "citizenId": "CIT-048",
+        "modules": [
+          {
+            "module": "System-Architektur",
+            "score": 51,
+            "passed": false
+          },
+          {
+            "module": "Code-Sicherheit",
+            "score": 94,
+            "passed": true
+          },
+          {
+            "module": "Aufgabenausführung",
+            "score": 50,
+            "passed": false
+          }
+        ],
+        "passed": false,
+        "mode": "SIMULATED"
+      },
+      "status": "RETURNED_TO_SCHOOL",
+      "team": null,
+      "permit": null
+    },
+    {
+      "citizenId": "CIT-049",
+      "result": {
+        "citizenId": "CIT-049",
+        "modules": [
+          {
+            "module": "System-Architektur",
+            "score": 93,
+            "passed": true
+          },
+          {
+            "module": "Code-Sicherheit",
+            "score": 65,
+            "passed": false
+          },
+          {
+            "module": "Aufgabenausführung",
+            "score": 41,
+            "passed": false
+          }
+        ],
+        "passed": false,
+        "mode": "SIMULATED"
+      },
+      "status": "RETURNED_TO_SCHOOL",
+      "team": null,
+      "permit": null
+    },
+    {
+      "citizenId": "CIT-050",
+      "result": {
+        "citizenId": "CIT-050",
+        "modules": [
+          {
+            "module": "System-Architektur",
+            "score": 56,
+            "passed": false
+          },
+          {
+            "module": "Code-Sicherheit",
+            "score": 50,
+            "passed": false
+          },
+          {
+            "module": "Aufgabenausführung",
+            "score": 48,
+            "passed": false
+          }
+        ],
+        "passed": false,
+        "mode": "SIMULATED"
+      },
+      "status": "RETURNED_TO_SCHOOL",
+      "team": null,
+      "permit": null
+    },
+    {
+      "citizenId": "CIT-051",
+      "result": {
+        "citizenId": "CIT-051",
+        "modules": [
+          {
+            "module": "System-Architektur",
+            "score": 64,
+            "passed": false
+          },
+          {
+            "module": "Code-Sicherheit",
+            "score": 84,
+            "passed": true
+          },
+          {
+            "module": "Aufgabenausführung",
+            "score": 96,
+            "passed": true
+          }
+        ],
+        "passed": false,
+        "mode": "SIMULATED"
+      },
+      "status": "RETURNED_TO_SCHOOL",
+      "team": null,
+      "permit": null
+    },
+    {
+      "citizenId": "CIT-052",
+      "result": {
+        "citizenId": "CIT-052",
+        "modules": [
+          {
+            "module": "System-Architektur",
+            "score": 93,
+            "passed": true
+          },
+          {
+            "module": "Code-Sicherheit",
+            "score": 73,
+            "passed": true
+          },
+          {
+            "module": "Aufgabenausführung",
+            "score": 99,
+            "passed": true
+          }
+        ],
+        "passed": true,
+        "mode": "SIMULATED"
+      },
+      "status": "RELEASED",
+      "team": "State & Heartbeat",
+      "permit": "INTERIM_WORK_PERMIT"
+    },
+    {
+      "citizenId": "CIT-053",
+      "result": {
+        "citizenId": "CIT-053",
+        "modules": [
+          {
+            "module": "System-Architektur",
+            "score": 89,
+            "passed": true
+          },
+          {
+            "module": "Code-Sicherheit",
+            "score": 58,
+            "passed": false
+          },
+          {
+            "module": "Aufgabenausführung",
+            "score": 61,
+            "passed": false
+          }
+        ],
+        "passed": false,
+        "mode": "SIMULATED"
+      },
+      "status": "RETURNED_TO_SCHOOL",
+      "team": null,
+      "permit": null
+    },
+    {
+      "citizenId": "CIT-054",
+      "result": {
+        "citizenId": "CIT-054",
+        "modules": [
+          {
+            "module": "System-Architektur",
+            "score": 56,
+            "passed": false
+          },
+          {
+            "module": "Code-Sicherheit",
+            "score": 76,
+            "passed": true
+          },
+          {
+            "module": "Aufgabenausführung",
+            "score": 95,
+            "passed": true
+          }
+        ],
+        "passed": false,
+        "mode": "SIMULATED"
+      },
+      "status": "RETURNED_TO_SCHOOL",
+      "team": null,
+      "permit": null
+    },
+    {
+      "citizenId": "CIT-055",
+      "result": {
+        "citizenId": "CIT-055",
+        "modules": [
+          {
+            "module": "System-Architektur",
+            "score": 92,
+            "passed": true
+          },
+          {
+            "module": "Code-Sicherheit",
+            "score": 98,
+            "passed": true
+          },
+          {
+            "module": "Aufgabenausführung",
+            "score": 60,
+            "passed": false
+          }
+        ],
+        "passed": false,
+        "mode": "SIMULATED"
+      },
+      "status": "RETURNED_TO_SCHOOL",
+      "team": null,
+      "permit": null
+    },
+    {
+      "citizenId": "CIT-056",
+      "result": {
+        "citizenId": "CIT-056",
+        "modules": [
+          {
+            "module": "System-Architektur",
+            "score": 40,
+            "passed": false
+          },
+          {
+            "module": "Code-Sicherheit",
+            "score": 83,
+            "passed": true
+          },
+          {
+            "module": "Aufgabenausführung",
+            "score": 60,
+            "passed": false
+          }
+        ],
+        "passed": false,
+        "mode": "SIMULATED"
+      },
+      "status": "RETURNED_TO_SCHOOL",
+      "team": null,
+      "permit": null
+    },
+    {
+      "citizenId": "CIT-057",
+      "result": {
+        "citizenId": "CIT-057",
+        "modules": [
+          {
+            "module": "System-Architektur",
+            "score": 51,
+            "passed": false
+          },
+          {
+            "module": "Code-Sicherheit",
+            "score": 48,
+            "passed": false
+          },
+          {
+            "module": "Aufgabenausführung",
+            "score": 52,
+            "passed": false
+          }
+        ],
+        "passed": false,
+        "mode": "SIMULATED"
+      },
+      "status": "RETURNED_TO_SCHOOL",
+      "team": null,
+      "permit": null
+    },
+    {
+      "citizenId": "CIT-058",
+      "result": {
+        "citizenId": "CIT-058",
+        "modules": [
+          {
+            "module": "System-Architektur",
+            "score": 64,
+            "passed": false
+          },
+          {
+            "module": "Code-Sicherheit",
+            "score": 51,
+            "passed": false
+          },
+          {
+            "module": "Aufgabenausführung",
+            "score": 44,
+            "passed": false
+          }
+        ],
+        "passed": false,
+        "mode": "SIMULATED"
+      },
+      "status": "RETURNED_TO_SCHOOL",
+      "team": null,
+      "permit": null
+    },
+    {
+      "citizenId": "CIT-059",
+      "result": {
+        "citizenId": "CIT-059",
+        "modules": [
+          {
+            "module": "System-Architektur",
+            "score": 88,
+            "passed": true
+          },
+          {
+            "module": "Code-Sicherheit",
+            "score": 51,
+            "passed": false
+          },
+          {
+            "module": "Aufgabenausführung",
+            "score": 69,
+            "passed": false
+          }
+        ],
+        "passed": false,
+        "mode": "SIMULATED"
+      },
+      "status": "RETURNED_TO_SCHOOL",
+      "team": null,
+      "permit": null
+    },
+    {
+      "citizenId": "CIT-060",
+      "result": {
+        "citizenId": "CIT-060",
+        "modules": [
+          {
+            "module": "System-Architektur",
+            "score": 61,
+            "passed": false
+          },
+          {
+            "module": "Code-Sicherheit",
+            "score": 66,
+            "passed": false
+          },
+          {
+            "module": "Aufgabenausführung",
+            "score": 42,
+            "passed": false
+          }
+        ],
+        "passed": false,
+        "mode": "SIMULATED"
+      },
+      "status": "RETURNED_TO_SCHOOL",
+      "team": null,
+      "permit": null
+    },
+    {
+      "citizenId": "CIT-061",
+      "result": {
+        "citizenId": "CIT-061",
+        "modules": [
+          {
+            "module": "System-Architektur",
+            "score": 78,
+            "passed": true
+          },
+          {
+            "module": "Code-Sicherheit",
+            "score": 74,
+            "passed": true
+          },
+          {
+            "module": "Aufgabenausführung",
+            "score": 46,
+            "passed": false
+          }
+        ],
+        "passed": false,
+        "mode": "SIMULATED"
+      },
+      "status": "RETURNED_TO_SCHOOL",
+      "team": null,
+      "permit": null
+    },
+    {
+      "citizenId": "CIT-062",
+      "result": {
+        "citizenId": "CIT-062",
+        "modules": [
+          {
+            "module": "System-Architektur",
+            "score": 69,
+            "passed": false
+          },
+          {
+            "module": "Code-Sicherheit",
+            "score": 63,
+            "passed": false
+          },
+          {
+            "module": "Aufgabenausführung",
+            "score": 55,
+            "passed": false
+          }
+        ],
+        "passed": false,
+        "mode": "SIMULATED"
+      },
+      "status": "RETURNED_TO_SCHOOL",
+      "team": null,
+      "permit": null
+    },
+    {
+      "citizenId": "CIT-063",
+      "result": {
+        "citizenId": "CIT-063",
+        "modules": [
+          {
+            "module": "System-Architektur",
+            "score": 42,
+            "passed": false
+          },
+          {
+            "module": "Code-Sicherheit",
+            "score": 97,
+            "passed": true
+          },
+          {
+            "module": "Aufgabenausführung",
+            "score": 86,
+            "passed": true
+          }
+        ],
+        "passed": false,
+        "mode": "SIMULATED"
+      },
+      "status": "RETURNED_TO_SCHOOL",
+      "team": null,
+      "permit": null
+    },
+    {
+      "citizenId": "CIT-064",
+      "result": {
+        "citizenId": "CIT-064",
+        "modules": [
+          {
+            "module": "System-Architektur",
+            "score": 69,
+            "passed": false
+          },
+          {
+            "module": "Code-Sicherheit",
+            "score": 62,
+            "passed": false
+          },
+          {
+            "module": "Aufgabenausführung",
+            "score": 96,
+            "passed": true
+          }
+        ],
+        "passed": false,
+        "mode": "SIMULATED"
+      },
+      "status": "RETURNED_TO_SCHOOL",
+      "team": null,
+      "permit": null
+    },
+    {
+      "citizenId": "CIT-065",
+      "result": {
+        "citizenId": "CIT-065",
+        "modules": [
+          {
+            "module": "System-Architektur",
+            "score": 93,
+            "passed": true
+          },
+          {
+            "module": "Code-Sicherheit",
+            "score": 79,
+            "passed": true
+          },
+          {
+            "module": "Aufgabenausführung",
+            "score": 48,
+            "passed": false
+          }
+        ],
+        "passed": false,
+        "mode": "SIMULATED"
+      },
+      "status": "RETURNED_TO_SCHOOL",
+      "team": null,
+      "permit": null
+    },
+    {
+      "citizenId": "CIT-066",
+      "result": {
+        "citizenId": "CIT-066",
+        "modules": [
+          {
+            "module": "System-Architektur",
+            "score": 43,
+            "passed": false
+          },
+          {
+            "module": "Code-Sicherheit",
+            "score": 65,
+            "passed": false
+          },
+          {
+            "module": "Aufgabenausführung",
+            "score": 40,
+            "passed": false
+          }
+        ],
+        "passed": false,
+        "mode": "SIMULATED"
+      },
+      "status": "RETURNED_TO_SCHOOL",
+      "team": null,
+      "permit": null
+    },
+    {
+      "citizenId": "CIT-067",
+      "result": {
+        "citizenId": "CIT-067",
+        "modules": [
+          {
+            "module": "System-Architektur",
+            "score": 59,
+            "passed": false
+          },
+          {
+            "module": "Code-Sicherheit",
+            "score": 78,
+            "passed": true
+          },
+          {
+            "module": "Aufgabenausführung",
+            "score": 94,
+            "passed": true
+          }
+        ],
+        "passed": false,
+        "mode": "SIMULATED"
+      },
+      "status": "RETURNED_TO_SCHOOL",
+      "team": null,
+      "permit": null
+    },
+    {
+      "citizenId": "CIT-068",
+      "result": {
+        "citizenId": "CIT-068",
+        "modules": [
+          {
+            "module": "System-Architektur",
+            "score": 88,
+            "passed": true
+          },
+          {
+            "module": "Code-Sicherheit",
+            "score": 79,
+            "passed": true
+          },
+          {
+            "module": "Aufgabenausführung",
+            "score": 98,
+            "passed": true
+          }
+        ],
+        "passed": true,
+        "mode": "SIMULATED"
+      },
+      "status": "RELEASED",
+      "team": "QA & Gatekeeper",
+      "permit": "INTERIM_WORK_PERMIT"
+    },
+    {
+      "citizenId": "CIT-069",
+      "result": {
+        "citizenId": "CIT-069",
+        "modules": [
+          {
+            "module": "System-Architektur",
+            "score": 67,
+            "passed": false
+          },
+          {
+            "module": "Code-Sicherheit",
+            "score": 48,
+            "passed": false
+          },
+          {
+            "module": "Aufgabenausführung",
+            "score": 45,
+            "passed": false
+          }
+        ],
+        "passed": false,
+        "mode": "SIMULATED"
+      },
+      "status": "RETURNED_TO_SCHOOL",
+      "team": null,
+      "permit": null
+    },
+    {
+      "citizenId": "CIT-070",
+      "result": {
+        "citizenId": "CIT-070",
+        "modules": [
+          {
+            "module": "System-Architektur",
+            "score": 66,
+            "passed": false
+          },
+          {
+            "module": "Code-Sicherheit",
+            "score": 80,
+            "passed": true
+          },
+          {
+            "module": "Aufgabenausführung",
+            "score": 44,
+            "passed": false
+          }
+        ],
+        "passed": false,
+        "mode": "SIMULATED"
+      },
+      "status": "RETURNED_TO_SCHOOL",
+      "team": null,
+      "permit": null
+    },
+    {
+      "citizenId": "CIT-071",
+      "result": {
+        "citizenId": "CIT-071",
+        "modules": [
+          {
+            "module": "System-Architektur",
+            "score": 93,
+            "passed": true
+          },
+          {
+            "module": "Code-Sicherheit",
+            "score": 69,
+            "passed": false
+          },
+          {
+            "module": "Aufgabenausführung",
+            "score": 52,
+            "passed": false
+          }
+        ],
+        "passed": false,
+        "mode": "SIMULATED"
+      },
+      "status": "RETURNED_TO_SCHOOL",
+      "team": null,
+      "permit": null
+    },
+    {
+      "citizenId": "CIT-072",
+      "result": {
+        "citizenId": "CIT-072",
+        "modules": [
+          {
+            "module": "System-Architektur",
+            "score": 58,
+            "passed": false
+          },
+          {
+            "module": "Code-Sicherheit",
+            "score": 42,
+            "passed": false
+          },
+          {
+            "module": "Aufgabenausführung",
+            "score": 45,
+            "passed": false
+          }
+        ],
+        "passed": false,
+        "mode": "SIMULATED"
+      },
+      "status": "RETURNED_TO_SCHOOL",
+      "team": null,
+      "permit": null
+    },
+    {
+      "citizenId": "CIT-073",
+      "result": {
+        "citizenId": "CIT-073",
+        "modules": [
+          {
+            "module": "System-Architektur",
+            "score": 82,
+            "passed": true
+          },
+          {
+            "module": "Code-Sicherheit",
+            "score": 73,
+            "passed": true
+          },
+          {
+            "module": "Aufgabenausführung",
+            "score": 70,
+            "passed": true
+          }
+        ],
+        "passed": true,
+        "mode": "SIMULATED"
+      },
+      "status": "RELEASED",
+      "team": "Map/3D Engine",
+      "permit": "INTERIM_WORK_PERMIT"
+    },
+    {
+      "citizenId": "CIT-074",
+      "result": {
+        "citizenId": "CIT-074",
+        "modules": [
+          {
+            "module": "System-Architektur",
+            "score": 47,
+            "passed": false
+          },
+          {
+            "module": "Code-Sicherheit",
+            "score": 53,
+            "passed": false
+          },
+          {
+            "module": "Aufgabenausführung",
+            "score": 52,
+            "passed": false
+          }
+        ],
+        "passed": false,
+        "mode": "SIMULATED"
+      },
+      "status": "RETURNED_TO_SCHOOL",
+      "team": null,
+      "permit": null
+    },
+    {
+      "citizenId": "CIT-075",
+      "result": {
+        "citizenId": "CIT-075",
+        "modules": [
+          {
+            "module": "System-Architektur",
+            "score": 97,
+            "passed": true
+          },
+          {
+            "module": "Code-Sicherheit",
+            "score": 82,
+            "passed": true
+          },
+          {
+            "module": "Aufgabenausführung",
+            "score": 89,
+            "passed": true
+          }
+        ],
+        "passed": true,
+        "mode": "SIMULATED"
+      },
+      "status": "RELEASED",
+      "team": "HUD & UI Frontend",
+      "permit": "INTERIM_WORK_PERMIT"
+    },
+    {
+      "citizenId": "CIT-076",
+      "result": {
+        "citizenId": "CIT-076",
+        "modules": [
+          {
+            "module": "System-Architektur",
+            "score": 85,
+            "passed": true
+          },
+          {
+            "module": "Code-Sicherheit",
+            "score": 87,
+            "passed": true
+          },
+          {
+            "module": "Aufgabenausführung",
+            "score": 95,
+            "passed": true
+          }
+        ],
+        "passed": true,
+        "mode": "SIMULATED"
+      },
+      "status": "RELEASED",
+      "team": "State & Heartbeat",
+      "permit": "INTERIM_WORK_PERMIT"
+    },
+    {
+      "citizenId": "CIT-077",
+      "result": {
+        "citizenId": "CIT-077",
+        "modules": [
+          {
+            "module": "System-Architektur",
+            "score": 57,
+            "passed": false
+          },
+          {
+            "module": "Code-Sicherheit",
+            "score": 51,
+            "passed": false
+          },
+          {
+            "module": "Aufgabenausführung",
+            "score": 52,
+            "passed": false
+          }
+        ],
+        "passed": false,
+        "mode": "SIMULATED"
+      },
+      "status": "RETURNED_TO_SCHOOL",
+      "team": null,
+      "permit": null
+    },
+    {
+      "citizenId": "CIT-078",
+      "result": {
+        "citizenId": "CIT-078",
+        "modules": [
+          {
+            "module": "System-Architektur",
+            "score": 93,
+            "passed": true
+          },
+          {
+            "module": "Code-Sicherheit",
+            "score": 84,
+            "passed": true
+          },
+          {
+            "module": "Aufgabenausführung",
+            "score": 55,
+            "passed": false
+          }
+        ],
+        "passed": false,
+        "mode": "SIMULATED"
+      },
+      "status": "RETURNED_TO_SCHOOL",
+      "team": null,
+      "permit": null
+    },
+    {
+      "citizenId": "CIT-079",
+      "result": {
+        "citizenId": "CIT-079",
+        "modules": [
+          {
+            "module": "System-Architektur",
+            "score": 72,
+            "passed": true
+          },
+          {
+            "module": "Code-Sicherheit",
+            "score": 75,
+            "passed": true
+          },
+          {
+            "module": "Aufgabenausführung",
+            "score": 94,
+            "passed": true
+          }
+        ],
+        "passed": true,
+        "mode": "SIMULATED"
+      },
+      "status": "RELEASED",
+      "team": "QA & Gatekeeper",
+      "permit": "INTERIM_WORK_PERMIT"
+    },
+    {
+      "citizenId": "CIT-080",
+      "result": {
+        "citizenId": "CIT-080",
+        "modules": [
+          {
+            "module": "System-Architektur",
+            "score": 72,
+            "passed": true
+          },
+          {
+            "module": "Code-Sicherheit",
+            "score": 51,
+            "passed": false
+          },
+          {
+            "module": "Aufgabenausführung",
+            "score": 51,
+            "passed": false
+          }
+        ],
+        "passed": false,
+        "mode": "SIMULATED"
+      },
+      "status": "RETURNED_TO_SCHOOL",
+      "team": null,
+      "permit": null
+    },
+    {
+      "citizenId": "CIT-081",
+      "result": {
+        "citizenId": "CIT-081",
+        "modules": [
+          {
+            "module": "System-Architektur",
+            "score": 98,
+            "passed": true
+          },
+          {
+            "module": "Code-Sicherheit",
+            "score": 89,
+            "passed": true
+          },
+          {
+            "module": "Aufgabenausführung",
+            "score": 57,
+            "passed": false
+          }
+        ],
+        "passed": false,
+        "mode": "SIMULATED"
+      },
+      "status": "RETURNED_TO_SCHOOL",
+      "team": null,
+      "permit": null
+    },
+    {
+      "citizenId": "CIT-082",
+      "result": {
+        "citizenId": "CIT-082",
+        "modules": [
+          {
+            "module": "System-Architektur",
+            "score": 89,
+            "passed": true
+          },
+          {
+            "module": "Code-Sicherheit",
+            "score": 46,
+            "passed": false
+          },
+          {
+            "module": "Aufgabenausführung",
+            "score": 48,
+            "passed": false
+          }
+        ],
+        "passed": false,
+        "mode": "SIMULATED"
+      },
+      "status": "RETURNED_TO_SCHOOL",
+      "team": null,
+      "permit": null
+    },
+    {
+      "citizenId": "CIT-083",
+      "result": {
+        "citizenId": "CIT-083",
+        "modules": [
+          {
+            "module": "System-Architektur",
+            "score": 81,
+            "passed": true
+          },
+          {
+            "module": "Code-Sicherheit",
+            "score": 92,
+            "passed": true
+          },
+          {
+            "module": "Aufgabenausführung",
+            "score": 66,
+            "passed": false
+          }
+        ],
+        "passed": false,
+        "mode": "SIMULATED"
+      },
+      "status": "RETURNED_TO_SCHOOL",
+      "team": null,
+      "permit": null
+    },
+    {
+      "citizenId": "CIT-084",
+      "result": {
+        "citizenId": "CIT-084",
+        "modules": [
+          {
+            "module": "System-Architektur",
+            "score": 57,
+            "passed": false
+          },
+          {
+            "module": "Code-Sicherheit",
+            "score": 53,
+            "passed": false
+          },
+          {
+            "module": "Aufgabenausführung",
+            "score": 87,
+            "passed": true
+          }
+        ],
+        "passed": false,
+        "mode": "SIMULATED"
+      },
+      "status": "RETURNED_TO_SCHOOL",
+      "team": null,
+      "permit": null
+    },
+    {
+      "citizenId": "CIT-085",
+      "result": {
+        "citizenId": "CIT-085",
+        "modules": [
+          {
+            "module": "System-Architektur",
+            "score": 61,
+            "passed": false
+          },
+          {
+            "module": "Code-Sicherheit",
+            "score": 41,
+            "passed": false
+          },
+          {
+            "module": "Aufgabenausführung",
+            "score": 70,
+            "passed": true
+          }
+        ],
+        "passed": false,
+        "mode": "SIMULATED"
+      },
+      "status": "RETURNED_TO_SCHOOL",
+      "team": null,
+      "permit": null
+    },
+    {
+      "citizenId": "CIT-086",
+      "result": {
+        "citizenId": "CIT-086",
+        "modules": [
+          {
+            "module": "System-Architektur",
+            "score": 68,
+            "passed": false
+          },
+          {
+            "module": "Code-Sicherheit",
+            "score": 59,
+            "passed": false
+          },
+          {
+            "module": "Aufgabenausführung",
+            "score": 90,
+            "passed": true
+          }
+        ],
+        "passed": false,
+        "mode": "SIMULATED"
+      },
+      "status": "RETURNED_TO_SCHOOL",
+      "team": null,
+      "permit": null
+    },
+    {
+      "citizenId": "CIT-087",
+      "result": {
+        "citizenId": "CIT-087",
+        "modules": [
+          {
+            "module": "System-Architektur",
+            "score": 76,
+            "passed": true
+          },
+          {
+            "module": "Code-Sicherheit",
+            "score": 44,
+            "passed": false
+          },
+          {
+            "module": "Aufgabenausführung",
+            "score": 87,
+            "passed": true
+          }
+        ],
+        "passed": false,
+        "mode": "SIMULATED"
+      },
+      "status": "RETURNED_TO_SCHOOL",
+      "team": null,
+      "permit": null
+    },
+    {
+      "citizenId": "CIT-088",
+      "result": {
+        "citizenId": "CIT-088",
+        "modules": [
+          {
+            "module": "System-Architektur",
+            "score": 43,
+            "passed": false
+          },
+          {
+            "module": "Code-Sicherheit",
+            "score": 84,
+            "passed": true
+          },
+          {
+            "module": "Aufgabenausführung",
+            "score": 100,
+            "passed": true
+          }
+        ],
+        "passed": false,
+        "mode": "SIMULATED"
+      },
+      "status": "RETURNED_TO_SCHOOL",
+      "team": null,
+      "permit": null
+    },
+    {
+      "citizenId": "CIT-089",
+      "result": {
+        "citizenId": "CIT-089",
+        "modules": [
+          {
+            "module": "System-Architektur",
+            "score": 49,
+            "passed": false
+          },
+          {
+            "module": "Code-Sicherheit",
+            "score": 59,
+            "passed": false
+          },
+          {
+            "module": "Aufgabenausführung",
+            "score": 76,
+            "passed": true
+          }
+        ],
+        "passed": false,
+        "mode": "SIMULATED"
+      },
+      "status": "RETURNED_TO_SCHOOL",
+      "team": null,
+      "permit": null
+    },
+    {
+      "citizenId": "CIT-090",
+      "result": {
+        "citizenId": "CIT-090",
+        "modules": [
+          {
+            "module": "System-Architektur",
+            "score": 87,
+            "passed": true
+          },
+          {
+            "module": "Code-Sicherheit",
+            "score": 78,
+            "passed": true
+          },
+          {
+            "module": "Aufgabenausführung",
+            "score": 94,
+            "passed": true
+          }
+        ],
+        "passed": true,
+        "mode": "SIMULATED"
+      },
+      "status": "RELEASED",
+      "team": "Map/3D Engine",
+      "permit": "INTERIM_WORK_PERMIT"
+    },
+    {
+      "citizenId": "CIT-091",
+      "result": {
+        "citizenId": "CIT-091",
+        "modules": [
+          {
+            "module": "System-Architektur",
+            "score": 63,
+            "passed": false
+          },
+          {
+            "module": "Code-Sicherheit",
+            "score": 51,
+            "passed": false
+          },
+          {
+            "module": "Aufgabenausführung",
+            "score": 62,
+            "passed": false
+          }
+        ],
+        "passed": false,
+        "mode": "SIMULATED"
+      },
+      "status": "RETURNED_TO_SCHOOL",
+      "team": null,
+      "permit": null
+    },
+    {
+      "citizenId": "CIT-092",
+      "result": {
+        "citizenId": "CIT-092",
+        "modules": [
+          {
+            "module": "System-Architektur",
+            "score": 43,
+            "passed": false
+          },
+          {
+            "module": "Code-Sicherheit",
+            "score": 70,
+            "passed": true
+          },
+          {
+            "module": "Aufgabenausführung",
+            "score": 40,
+            "passed": false
+          }
+        ],
+        "passed": false,
+        "mode": "SIMULATED"
+      },
+      "status": "RETURNED_TO_SCHOOL",
+      "team": null,
+      "permit": null
+    },
+    {
+      "citizenId": "CIT-093",
+      "result": {
+        "citizenId": "CIT-093",
+        "modules": [
+          {
+            "module": "System-Architektur",
+            "score": 84,
+            "passed": true
+          },
+          {
+            "module": "Code-Sicherheit",
+            "score": 72,
+            "passed": true
+          },
+          {
+            "module": "Aufgabenausführung",
+            "score": 56,
+            "passed": false
+          }
+        ],
+        "passed": false,
+        "mode": "SIMULATED"
+      },
+      "status": "RETURNED_TO_SCHOOL",
+      "team": null,
+      "permit": null
+    },
+    {
+      "citizenId": "CIT-094",
+      "result": {
+        "citizenId": "CIT-094",
+        "modules": [
+          {
+            "module": "System-Architektur",
+            "score": 54,
+            "passed": false
+          },
+          {
+            "module": "Code-Sicherheit",
+            "score": 80,
+            "passed": true
+          },
+          {
+            "module": "Aufgabenausführung",
+            "score": 45,
+            "passed": false
+          }
+        ],
+        "passed": false,
+        "mode": "SIMULATED"
+      },
+      "status": "RETURNED_TO_SCHOOL",
+      "team": null,
+      "permit": null
+    },
+    {
+      "citizenId": "CIT-095",
+      "result": {
+        "citizenId": "CIT-095",
+        "modules": [
+          {
+            "module": "System-Architektur",
+            "score": 58,
+            "passed": false
+          },
+          {
+            "module": "Code-Sicherheit",
+            "score": 72,
+            "passed": true
+          },
+          {
+            "module": "Aufgabenausführung",
+            "score": 61,
+            "passed": false
+          }
+        ],
+        "passed": false,
+        "mode": "SIMULATED"
+      },
+      "status": "RETURNED_TO_SCHOOL",
+      "team": null,
+      "permit": null
+    },
+    {
+      "citizenId": "CIT-096",
+      "result": {
+        "citizenId": "CIT-096",
+        "modules": [
+          {
+            "module": "System-Architektur",
+            "score": 100,
+            "passed": true
+          },
+          {
+            "module": "Code-Sicherheit",
+            "score": 78,
+            "passed": true
+          },
+          {
+            "module": "Aufgabenausführung",
+            "score": 62,
+            "passed": false
+          }
+        ],
+        "passed": false,
+        "mode": "SIMULATED"
+      },
+      "status": "RETURNED_TO_SCHOOL",
+      "team": null,
+      "permit": null
+    },
+    {
+      "citizenId": "CIT-097",
+      "result": {
+        "citizenId": "CIT-097",
+        "modules": [
+          {
+            "module": "System-Architektur",
+            "score": 75,
+            "passed": true
+          },
+          {
+            "module": "Code-Sicherheit",
+            "score": 69,
+            "passed": false
+          },
+          {
+            "module": "Aufgabenausführung",
+            "score": 97,
+            "passed": true
+          }
+        ],
+        "passed": false,
+        "mode": "SIMULATED"
+      },
+      "status": "RETURNED_TO_SCHOOL",
+      "team": null,
+      "permit": null
+    },
+    {
+      "citizenId": "CIT-098",
+      "result": {
+        "citizenId": "CIT-098",
+        "modules": [
+          {
+            "module": "System-Architektur",
+            "score": 92,
+            "passed": true
+          },
+          {
+            "module": "Code-Sicherheit",
+            "score": 81,
+            "passed": true
+          },
+          {
+            "module": "Aufgabenausführung",
+            "score": 41,
+            "passed": false
+          }
+        ],
+        "passed": false,
+        "mode": "SIMULATED"
+      },
+      "status": "RETURNED_TO_SCHOOL",
+      "team": null,
+      "permit": null
+    },
+    {
+      "citizenId": "CIT-099",
+      "result": {
+        "citizenId": "CIT-099",
+        "modules": [
+          {
+            "module": "System-Architektur",
+            "score": 64,
+            "passed": false
+          },
+          {
+            "module": "Code-Sicherheit",
+            "score": 45,
+            "passed": false
+          },
+          {
+            "module": "Aufgabenausführung",
+            "score": 55,
+            "passed": false
+          }
+        ],
+        "passed": false,
+        "mode": "SIMULATED"
+      },
+      "status": "RETURNED_TO_SCHOOL",
+      "team": null,
+      "permit": null
+    },
+    {
+      "citizenId": "CIT-100",
+      "result": {
+        "citizenId": "CIT-100",
+        "modules": [
+          {
+            "module": "System-Architektur",
+            "score": 44,
+            "passed": false
+          },
+          {
+            "module": "Code-Sicherheit",
+            "score": 80,
+            "passed": true
+          },
+          {
+            "module": "Aufgabenausführung",
+            "score": 61,
+            "passed": false
+          }
+        ],
+        "passed": false,
+        "mode": "SIMULATED"
+      },
+      "status": "RETURNED_TO_SCHOOL",
+      "team": null,
+      "permit": null
+    },
+    {
+      "citizenId": "CIT-101",
+      "result": {
+        "citizenId": "CIT-101",
+        "modules": [
+          {
+            "module": "System-Architektur",
+            "score": 67,
+            "passed": false
+          },
+          {
+            "module": "Code-Sicherheit",
+            "score": 56,
+            "passed": false
+          },
+          {
+            "module": "Aufgabenausführung",
+            "score": 60,
+            "passed": false
+          }
+        ],
+        "passed": false,
+        "mode": "SIMULATED"
+      },
+      "status": "RETURNED_TO_SCHOOL",
+      "team": null,
+      "permit": null
+    },
+    {
+      "citizenId": "CIT-102",
+      "result": {
+        "citizenId": "CIT-102",
+        "modules": [
+          {
+            "module": "System-Architektur",
+            "score": 87,
+            "passed": true
+          },
+          {
+            "module": "Code-Sicherheit",
+            "score": 40,
+            "passed": false
+          },
+          {
+            "module": "Aufgabenausführung",
+            "score": 40,
+            "passed": false
+          }
+        ],
+        "passed": false,
+        "mode": "SIMULATED"
+      },
+      "status": "RETURNED_TO_SCHOOL",
+      "team": null,
+      "permit": null
+    },
+    {
+      "citizenId": "CIT-103",
+      "result": {
+        "citizenId": "CIT-103",
+        "modules": [
+          {
+            "module": "System-Architektur",
+            "score": 56,
+            "passed": false
+          },
+          {
+            "module": "Code-Sicherheit",
+            "score": 50,
+            "passed": false
+          },
+          {
+            "module": "Aufgabenausführung",
+            "score": 70,
+            "passed": true
+          }
+        ],
+        "passed": false,
+        "mode": "SIMULATED"
+      },
+      "status": "RETURNED_TO_SCHOOL",
+      "team": null,
+      "permit": null
+    },
+    {
+      "citizenId": "CIT-104",
+      "result": {
+        "citizenId": "CIT-104",
+        "modules": [
+          {
+            "module": "System-Architektur",
+            "score": 86,
+            "passed": true
+          },
+          {
+            "module": "Code-Sicherheit",
+            "score": 41,
+            "passed": false
+          },
+          {
+            "module": "Aufgabenausführung",
+            "score": 88,
+            "passed": true
+          }
+        ],
+        "passed": false,
+        "mode": "SIMULATED"
+      },
+      "status": "RETURNED_TO_SCHOOL",
+      "team": null,
+      "permit": null
+    },
+    {
+      "citizenId": "CIT-105",
+      "result": {
+        "citizenId": "CIT-105",
+        "modules": [
+          {
+            "module": "System-Architektur",
+            "score": 92,
+            "passed": true
+          },
+          {
+            "module": "Code-Sicherheit",
+            "score": 52,
+            "passed": false
+          },
+          {
+            "module": "Aufgabenausführung",
+            "score": 95,
+            "passed": true
+          }
+        ],
+        "passed": false,
+        "mode": "SIMULATED"
+      },
+      "status": "RETURNED_TO_SCHOOL",
+      "team": null,
+      "permit": null
+    },
+    {
+      "citizenId": "CIT-106",
+      "result": {
+        "citizenId": "CIT-106",
+        "modules": [
+          {
+            "module": "System-Architektur",
+            "score": 73,
+            "passed": true
+          },
+          {
+            "module": "Code-Sicherheit",
+            "score": 62,
+            "passed": false
+          },
+          {
+            "module": "Aufgabenausführung",
+            "score": 75,
+            "passed": true
+          }
+        ],
+        "passed": false,
+        "mode": "SIMULATED"
+      },
+      "status": "RETURNED_TO_SCHOOL",
+      "team": null,
+      "permit": null
+    },
+    {
+      "citizenId": "CIT-107",
+      "result": {
+        "citizenId": "CIT-107",
+        "modules": [
+          {
+            "module": "System-Architektur",
+            "score": 54,
+            "passed": false
+          },
+          {
+            "module": "Code-Sicherheit",
+            "score": 71,
+            "passed": true
+          },
+          {
+            "module": "Aufgabenausführung",
+            "score": 69,
+            "passed": false
+          }
+        ],
+        "passed": false,
+        "mode": "SIMULATED"
+      },
+      "status": "RETURNED_TO_SCHOOL",
+      "team": null,
+      "permit": null
+    },
+    {
+      "citizenId": "CIT-108",
+      "result": {
+        "citizenId": "CIT-108",
+        "modules": [
+          {
+            "module": "System-Architektur",
+            "score": 99,
+            "passed": true
+          },
+          {
+            "module": "Code-Sicherheit",
+            "score": 87,
+            "passed": true
+          },
+          {
+            "module": "Aufgabenausführung",
+            "score": 79,
+            "passed": true
+          }
+        ],
+        "passed": true,
+        "mode": "SIMULATED"
+      },
+      "status": "RELEASED",
+      "team": "HUD & UI Frontend",
+      "permit": "INTERIM_WORK_PERMIT"
+    },
+    {
+      "citizenId": "CIT-109",
+      "result": {
+        "citizenId": "CIT-109",
+        "modules": [
+          {
+            "module": "System-Architektur",
+            "score": 88,
+            "passed": true
+          },
+          {
+            "module": "Code-Sicherheit",
+            "score": 86,
+            "passed": true
+          },
+          {
+            "module": "Aufgabenausführung",
+            "score": 68,
+            "passed": false
+          }
+        ],
+        "passed": false,
+        "mode": "SIMULATED"
+      },
+      "status": "RETURNED_TO_SCHOOL",
+      "team": null,
+      "permit": null
+    },
+    {
+      "citizenId": "CIT-110",
+      "result": {
+        "citizenId": "CIT-110",
+        "modules": [
+          {
+            "module": "System-Architektur",
+            "score": 41,
+            "passed": false
+          },
+          {
+            "module": "Code-Sicherheit",
+            "score": 91,
+            "passed": true
+          },
+          {
+            "module": "Aufgabenausführung",
+            "score": 59,
+            "passed": false
+          }
+        ],
+        "passed": false,
+        "mode": "SIMULATED"
+      },
+      "status": "RETURNED_TO_SCHOOL",
+      "team": null,
+      "permit": null
+    },
+    {
+      "citizenId": "CIT-111",
+      "result": {
+        "citizenId": "CIT-111",
+        "modules": [
+          {
+            "module": "System-Architektur",
+            "score": 68,
+            "passed": false
+          },
+          {
+            "module": "Code-Sicherheit",
+            "score": 46,
+            "passed": false
+          },
+          {
+            "module": "Aufgabenausführung",
+            "score": 84,
+            "passed": true
+          }
+        ],
+        "passed": false,
+        "mode": "SIMULATED"
+      },
+      "status": "RETURNED_TO_SCHOOL",
+      "team": null,
+      "permit": null
+    },
+    {
+      "citizenId": "CIT-112",
+      "result": {
+        "citizenId": "CIT-112",
+        "modules": [
+          {
+            "module": "System-Architektur",
+            "score": 94,
+            "passed": true
+          },
+          {
+            "module": "Code-Sicherheit",
+            "score": 80,
+            "passed": true
+          },
+          {
+            "module": "Aufgabenausführung",
+            "score": 82,
+            "passed": true
+          }
+        ],
+        "passed": true,
+        "mode": "SIMULATED"
+      },
+      "status": "RELEASED",
+      "team": "State & Heartbeat",
+      "permit": "INTERIM_WORK_PERMIT"
+    },
+    {
+      "citizenId": "CIT-113",
+      "result": {
+        "citizenId": "CIT-113",
+        "modules": [
+          {
+            "module": "System-Architektur",
+            "score": 41,
+            "passed": false
+          },
+          {
+            "module": "Code-Sicherheit",
+            "score": 51,
+            "passed": false
+          },
+          {
+            "module": "Aufgabenausführung",
+            "score": 54,
+            "passed": false
+          }
+        ],
+        "passed": false,
+        "mode": "SIMULATED"
+      },
+      "status": "RETURNED_TO_SCHOOL",
+      "team": null,
+      "permit": null
+    },
+    {
+      "citizenId": "CIT-114",
+      "result": {
+        "citizenId": "CIT-114",
+        "modules": [
+          {
+            "module": "System-Architektur",
+            "score": 52,
+            "passed": false
+          },
+          {
+            "module": "Code-Sicherheit",
+            "score": 77,
+            "passed": true
+          },
+          {
+            "module": "Aufgabenausführung",
+            "score": 79,
+            "passed": true
+          }
+        ],
+        "passed": false,
+        "mode": "SIMULATED"
+      },
+      "status": "RETURNED_TO_SCHOOL",
+      "team": null,
+      "permit": null
+    },
+    {
+      "citizenId": "CIT-115",
+      "result": {
+        "citizenId": "CIT-115",
+        "modules": [
+          {
+            "module": "System-Architektur",
+            "score": 66,
+            "passed": false
+          },
+          {
+            "module": "Code-Sicherheit",
+            "score": 99,
+            "passed": true
+          },
+          {
+            "module": "Aufgabenausführung",
+            "score": 95,
+            "passed": true
+          }
+        ],
+        "passed": false,
+        "mode": "SIMULATED"
+      },
+      "status": "RETURNED_TO_SCHOOL",
+      "team": null,
+      "permit": null
+    },
+    {
+      "citizenId": "CIT-116",
+      "result": {
+        "citizenId": "CIT-116",
+        "modules": [
+          {
+            "module": "System-Architektur",
+            "score": 58,
+            "passed": false
+          },
+          {
+            "module": "Code-Sicherheit",
+            "score": 98,
+            "passed": true
+          },
+          {
+            "module": "Aufgabenausführung",
+            "score": 90,
+            "passed": true
+          }
+        ],
+        "passed": false,
+        "mode": "SIMULATED"
+      },
+      "status": "RETURNED_TO_SCHOOL",
+      "team": null,
+      "permit": null
+    },
+    {
+      "citizenId": "CIT-117",
+      "result": {
+        "citizenId": "CIT-117",
+        "modules": [
+          {
+            "module": "System-Architektur",
+            "score": 66,
+            "passed": false
+          },
+          {
+            "module": "Code-Sicherheit",
+            "score": 77,
+            "passed": true
+          },
+          {
+            "module": "Aufgabenausführung",
+            "score": 47,
+            "passed": false
+          }
+        ],
+        "passed": false,
+        "mode": "SIMULATED"
+      },
+      "status": "RETURNED_TO_SCHOOL",
+      "team": null,
+      "permit": null
+    },
+    {
+      "citizenId": "CIT-118",
+      "result": {
+        "citizenId": "CIT-118",
+        "modules": [
+          {
+            "module": "System-Architektur",
+            "score": 52,
+            "passed": false
+          },
+          {
+            "module": "Code-Sicherheit",
+            "score": 59,
+            "passed": false
+          },
+          {
+            "module": "Aufgabenausführung",
+            "score": 97,
+            "passed": true
+          }
+        ],
+        "passed": false,
+        "mode": "SIMULATED"
+      },
+      "status": "RETURNED_TO_SCHOOL",
+      "team": null,
+      "permit": null
+    },
+    {
+      "citizenId": "CIT-119",
+      "result": {
+        "citizenId": "CIT-119",
+        "modules": [
+          {
+            "module": "System-Architektur",
+            "score": 55,
+            "passed": false
+          },
+          {
+            "module": "Code-Sicherheit",
+            "score": 89,
+            "passed": true
+          },
+          {
+            "module": "Aufgabenausführung",
+            "score": 93,
+            "passed": true
+          }
+        ],
+        "passed": false,
+        "mode": "SIMULATED"
+      },
+      "status": "RETURNED_TO_SCHOOL",
+      "team": null,
+      "permit": null
+    },
+    {
+      "citizenId": "CIT-120",
+      "result": {
+        "citizenId": "CIT-120",
+        "modules": [
+          {
+            "module": "System-Architektur",
+            "score": 92,
+            "passed": true
+          },
+          {
+            "module": "Code-Sicherheit",
+            "score": 60,
+            "passed": false
+          },
+          {
+            "module": "Aufgabenausführung",
+            "score": 83,
+            "passed": true
+          }
+        ],
+        "passed": false,
+        "mode": "SIMULATED"
+      },
+      "status": "RETURNED_TO_SCHOOL",
+      "team": null,
+      "permit": null
+    },
+    {
+      "citizenId": "CIT-121",
+      "result": {
+        "citizenId": "CIT-121",
+        "modules": [
+          {
+            "module": "System-Architektur",
+            "score": 96,
+            "passed": true
+          },
+          {
+            "module": "Code-Sicherheit",
+            "score": 52,
+            "passed": false
+          },
+          {
+            "module": "Aufgabenausführung",
+            "score": 42,
+            "passed": false
+          }
+        ],
+        "passed": false,
+        "mode": "SIMULATED"
+      },
+      "status": "RETURNED_TO_SCHOOL",
+      "team": null,
+      "permit": null
+    },
+    {
+      "citizenId": "CIT-122",
+      "result": {
+        "citizenId": "CIT-122",
+        "modules": [
+          {
+            "module": "System-Architektur",
+            "score": 81,
+            "passed": true
+          },
+          {
+            "module": "Code-Sicherheit",
+            "score": 62,
+            "passed": false
+          },
+          {
+            "module": "Aufgabenausführung",
+            "score": 43,
+            "passed": false
+          }
+        ],
+        "passed": false,
+        "mode": "SIMULATED"
+      },
+      "status": "RETURNED_TO_SCHOOL",
+      "team": null,
+      "permit": null
+    },
+    {
+      "citizenId": "CIT-123",
+      "result": {
+        "citizenId": "CIT-123",
+        "modules": [
+          {
+            "module": "System-Architektur",
+            "score": 56,
+            "passed": false
+          },
+          {
+            "module": "Code-Sicherheit",
+            "score": 53,
+            "passed": false
+          },
+          {
+            "module": "Aufgabenausführung",
+            "score": 78,
+            "passed": true
+          }
+        ],
+        "passed": false,
+        "mode": "SIMULATED"
+      },
+      "status": "RETURNED_TO_SCHOOL",
+      "team": null,
+      "permit": null
+    },
+    {
+      "citizenId": "CIT-124",
+      "result": {
+        "citizenId": "CIT-124",
+        "modules": [
+          {
+            "module": "System-Architektur",
+            "score": 68,
+            "passed": false
+          },
+          {
+            "module": "Code-Sicherheit",
+            "score": 62,
+            "passed": false
+          },
+          {
+            "module": "Aufgabenausführung",
+            "score": 75,
+            "passed": true
+          }
+        ],
+        "passed": false,
+        "mode": "SIMULATED"
+      },
+      "status": "RETURNED_TO_SCHOOL",
+      "team": null,
+      "permit": null
+    },
+    {
+      "citizenId": "CIT-125",
+      "result": {
+        "citizenId": "CIT-125",
+        "modules": [
+          {
+            "module": "System-Architektur",
+            "score": 44,
+            "passed": false
+          },
+          {
+            "module": "Code-Sicherheit",
+            "score": 92,
+            "passed": true
+          },
+          {
+            "module": "Aufgabenausführung",
+            "score": 43,
+            "passed": false
+          }
+        ],
+        "passed": false,
+        "mode": "SIMULATED"
+      },
+      "status": "RETURNED_TO_SCHOOL",
+      "team": null,
+      "permit": null
+    },
+    {
+      "citizenId": "CIT-126",
+      "result": {
+        "citizenId": "CIT-126",
+        "modules": [
+          {
+            "module": "System-Architektur",
+            "score": 85,
+            "passed": true
+          },
+          {
+            "module": "Code-Sicherheit",
+            "score": 54,
+            "passed": false
+          },
+          {
+            "module": "Aufgabenausführung",
+            "score": 78,
+            "passed": true
+          }
+        ],
+        "passed": false,
+        "mode": "SIMULATED"
+      },
+      "status": "RETURNED_TO_SCHOOL",
+      "team": null,
+      "permit": null
+    },
+    {
+      "citizenId": "CIT-127",
+      "result": {
+        "citizenId": "CIT-127",
+        "modules": [
+          {
+            "module": "System-Architektur",
+            "score": 65,
+            "passed": false
+          },
+          {
+            "module": "Code-Sicherheit",
+            "score": 52,
+            "passed": false
+          },
+          {
+            "module": "Aufgabenausführung",
+            "score": 94,
+            "passed": true
+          }
+        ],
+        "passed": false,
+        "mode": "SIMULATED"
+      },
+      "status": "RETURNED_TO_SCHOOL",
+      "team": null,
+      "permit": null
+    },
+    {
+      "citizenId": "CIT-128",
+      "result": {
+        "citizenId": "CIT-128",
+        "modules": [
+          {
+            "module": "System-Architektur",
+            "score": 46,
+            "passed": false
+          },
+          {
+            "module": "Code-Sicherheit",
+            "score": 81,
+            "passed": true
+          },
+          {
+            "module": "Aufgabenausführung",
+            "score": 90,
+            "passed": true
+          }
+        ],
+        "passed": false,
+        "mode": "SIMULATED"
+      },
+      "status": "RETURNED_TO_SCHOOL",
+      "team": null,
+      "permit": null
+    },
+    {
+      "citizenId": "CIT-129",
+      "result": {
+        "citizenId": "CIT-129",
+        "modules": [
+          {
+            "module": "System-Architektur",
+            "score": 66,
+            "passed": false
+          },
+          {
+            "module": "Code-Sicherheit",
+            "score": 51,
+            "passed": false
+          },
+          {
+            "module": "Aufgabenausführung",
+            "score": 54,
+            "passed": false
+          }
+        ],
+        "passed": false,
+        "mode": "SIMULATED"
+      },
+      "status": "RETURNED_TO_SCHOOL",
+      "team": null,
+      "permit": null
+    },
+    {
+      "citizenId": "CIT-130",
+      "result": {
+        "citizenId": "CIT-130",
+        "modules": [
+          {
+            "module": "System-Architektur",
+            "score": 67,
+            "passed": false
+          },
+          {
+            "module": "Code-Sicherheit",
+            "score": 63,
+            "passed": false
+          },
+          {
+            "module": "Aufgabenausführung",
+            "score": 53,
+            "passed": false
+          }
+        ],
+        "passed": false,
+        "mode": "SIMULATED"
+      },
+      "status": "RETURNED_TO_SCHOOL",
+      "team": null,
+      "permit": null
+    },
+    {
+      "citizenId": "CIT-131",
+      "result": {
+        "citizenId": "CIT-131",
+        "modules": [
+          {
+            "module": "System-Architektur",
+            "score": 84,
+            "passed": true
+          },
+          {
+            "module": "Code-Sicherheit",
+            "score": 87,
+            "passed": true
+          },
+          {
+            "module": "Aufgabenausführung",
+            "score": 56,
+            "passed": false
+          }
+        ],
+        "passed": false,
+        "mode": "SIMULATED"
+      },
+      "status": "RETURNED_TO_SCHOOL",
+      "team": null,
+      "permit": null
+    },
+    {
+      "citizenId": "CIT-132",
+      "result": {
+        "citizenId": "CIT-132",
+        "modules": [
+          {
+            "module": "System-Architektur",
+            "score": 76,
+            "passed": true
+          },
+          {
+            "module": "Code-Sicherheit",
+            "score": 88,
+            "passed": true
+          },
+          {
+            "module": "Aufgabenausführung",
+            "score": 62,
+            "passed": false
+          }
+        ],
+        "passed": false,
+        "mode": "SIMULATED"
+      },
+      "status": "RETURNED_TO_SCHOOL",
+      "team": null,
+      "permit": null
+    },
+    {
+      "citizenId": "CIT-133",
+      "result": {
+        "citizenId": "CIT-133",
+        "modules": [
+          {
+            "module": "System-Architektur",
+            "score": 55,
+            "passed": false
+          },
+          {
+            "module": "Code-Sicherheit",
+            "score": 86,
+            "passed": true
+          },
+          {
+            "module": "Aufgabenausführung",
+            "score": 55,
+            "passed": false
+          }
+        ],
+        "passed": false,
+        "mode": "SIMULATED"
+      },
+      "status": "RETURNED_TO_SCHOOL",
+      "team": null,
+      "permit": null
+    },
+    {
+      "citizenId": "CIT-134",
+      "result": {
+        "citizenId": "CIT-134",
+        "modules": [
+          {
+            "module": "System-Architektur",
+            "score": 86,
+            "passed": true
+          },
+          {
+            "module": "Code-Sicherheit",
+            "score": 71,
+            "passed": true
+          },
+          {
+            "module": "Aufgabenausführung",
+            "score": 51,
+            "passed": false
+          }
+        ],
+        "passed": false,
+        "mode": "SIMULATED"
+      },
+      "status": "RETURNED_TO_SCHOOL",
+      "team": null,
+      "permit": null
+    },
+    {
+      "citizenId": "CIT-135",
+      "result": {
+        "citizenId": "CIT-135",
+        "modules": [
+          {
+            "module": "System-Architektur",
+            "score": 52,
+            "passed": false
+          },
+          {
+            "module": "Code-Sicherheit",
+            "score": 81,
+            "passed": true
+          },
+          {
+            "module": "Aufgabenausführung",
+            "score": 54,
+            "passed": false
+          }
+        ],
+        "passed": false,
+        "mode": "SIMULATED"
+      },
+      "status": "RETURNED_TO_SCHOOL",
+      "team": null,
+      "permit": null
+    },
+    {
+      "citizenId": "CIT-136",
+      "result": {
+        "citizenId": "CIT-136",
+        "modules": [
+          {
+            "module": "System-Architektur",
+            "score": 72,
+            "passed": true
+          },
+          {
+            "module": "Code-Sicherheit",
+            "score": 57,
+            "passed": false
+          },
+          {
+            "module": "Aufgabenausführung",
+            "score": 82,
+            "passed": true
+          }
+        ],
+        "passed": false,
+        "mode": "SIMULATED"
+      },
+      "status": "RETURNED_TO_SCHOOL",
+      "team": null,
+      "permit": null
+    },
+    {
+      "citizenId": "CIT-137",
+      "result": {
+        "citizenId": "CIT-137",
+        "modules": [
+          {
+            "module": "System-Architektur",
+            "score": 51,
+            "passed": false
+          },
+          {
+            "module": "Code-Sicherheit",
+            "score": 87,
+            "passed": true
+          },
+          {
+            "module": "Aufgabenausführung",
+            "score": 94,
+            "passed": true
+          }
+        ],
+        "passed": false,
+        "mode": "SIMULATED"
+      },
+      "status": "RETURNED_TO_SCHOOL",
+      "team": null,
+      "permit": null
+    },
+    {
+      "citizenId": "CIT-138",
+      "result": {
+        "citizenId": "CIT-138",
+        "modules": [
+          {
+            "module": "System-Architektur",
+            "score": 88,
+            "passed": true
+          },
+          {
+            "module": "Code-Sicherheit",
+            "score": 43,
+            "passed": false
+          },
+          {
+            "module": "Aufgabenausführung",
+            "score": 89,
+            "passed": true
+          }
+        ],
+        "passed": false,
+        "mode": "SIMULATED"
+      },
+      "status": "RETURNED_TO_SCHOOL",
+      "team": null,
+      "permit": null
+    },
+    {
+      "citizenId": "CIT-139",
+      "result": {
+        "citizenId": "CIT-139",
+        "modules": [
+          {
+            "module": "System-Architektur",
+            "score": 47,
+            "passed": false
+          },
+          {
+            "module": "Code-Sicherheit",
+            "score": 56,
+            "passed": false
+          },
+          {
+            "module": "Aufgabenausführung",
+            "score": 86,
+            "passed": true
+          }
+        ],
+        "passed": false,
+        "mode": "SIMULATED"
+      },
+      "status": "RETURNED_TO_SCHOOL",
+      "team": null,
+      "permit": null
+    },
+    {
+      "citizenId": "CIT-140",
+      "result": {
+        "citizenId": "CIT-140",
+        "modules": [
+          {
+            "module": "System-Architektur",
+            "score": 63,
+            "passed": false
+          },
+          {
+            "module": "Code-Sicherheit",
+            "score": 53,
+            "passed": false
+          },
+          {
+            "module": "Aufgabenausführung",
+            "score": 87,
+            "passed": true
+          }
+        ],
+        "passed": false,
+        "mode": "SIMULATED"
+      },
+      "status": "RETURNED_TO_SCHOOL",
+      "team": null,
+      "permit": null
+    },
+    {
+      "citizenId": "CIT-141",
+      "result": {
+        "citizenId": "CIT-141",
+        "modules": [
+          {
+            "module": "System-Architektur",
+            "score": 80,
+            "passed": true
+          },
+          {
+            "module": "Code-Sicherheit",
+            "score": 52,
+            "passed": false
+          },
+          {
+            "module": "Aufgabenausführung",
+            "score": 88,
+            "passed": true
+          }
+        ],
+        "passed": false,
+        "mode": "SIMULATED"
+      },
+      "status": "RETURNED_TO_SCHOOL",
+      "team": null,
+      "permit": null
+    },
+    {
+      "citizenId": "CIT-142",
+      "result": {
+        "citizenId": "CIT-142",
+        "modules": [
+          {
+            "module": "System-Architektur",
+            "score": 55,
+            "passed": false
+          },
+          {
+            "module": "Code-Sicherheit",
+            "score": 72,
+            "passed": true
+          },
+          {
+            "module": "Aufgabenausführung",
+            "score": 97,
+            "passed": true
+          }
+        ],
+        "passed": false,
+        "mode": "SIMULATED"
+      },
+      "status": "RETURNED_TO_SCHOOL",
+      "team": null,
+      "permit": null
+    },
+    {
+      "citizenId": "CIT-143",
+      "result": {
+        "citizenId": "CIT-143",
+        "modules": [
+          {
+            "module": "System-Architektur",
+            "score": 53,
+            "passed": false
+          },
+          {
+            "module": "Code-Sicherheit",
+            "score": 81,
+            "passed": true
+          },
+          {
+            "module": "Aufgabenausführung",
+            "score": 48,
+            "passed": false
+          }
+        ],
+        "passed": false,
+        "mode": "SIMULATED"
+      },
+      "status": "RETURNED_TO_SCHOOL",
+      "team": null,
+      "permit": null
+    },
+    {
+      "citizenId": "CIT-144",
+      "result": {
+        "citizenId": "CIT-144",
+        "modules": [
+          {
+            "module": "System-Architektur",
+            "score": 99,
+            "passed": true
+          },
+          {
+            "module": "Code-Sicherheit",
+            "score": 74,
+            "passed": true
+          },
+          {
+            "module": "Aufgabenausführung",
+            "score": 87,
+            "passed": true
+          }
+        ],
+        "passed": true,
+        "mode": "SIMULATED"
+      },
+      "status": "RELEASED",
+      "team": "QA & Gatekeeper",
+      "permit": "INTERIM_WORK_PERMIT"
+    },
+    {
+      "citizenId": "CIT-145",
+      "result": {
+        "citizenId": "CIT-145",
+        "modules": [
+          {
+            "module": "System-Architektur",
+            "score": 54,
+            "passed": false
+          },
+          {
+            "module": "Code-Sicherheit",
+            "score": 64,
+            "passed": false
+          },
+          {
+            "module": "Aufgabenausführung",
+            "score": 76,
+            "passed": true
+          }
+        ],
+        "passed": false,
+        "mode": "SIMULATED"
+      },
+      "status": "RETURNED_TO_SCHOOL",
+      "team": null,
+      "permit": null
+    },
+    {
+      "citizenId": "CIT-146",
+      "result": {
+        "citizenId": "CIT-146",
+        "modules": [
+          {
+            "module": "System-Architektur",
+            "score": 75,
+            "passed": true
+          },
+          {
+            "module": "Code-Sicherheit",
+            "score": 60,
+            "passed": false
+          },
+          {
+            "module": "Aufgabenausführung",
+            "score": 53,
+            "passed": false
+          }
+        ],
+        "passed": false,
+        "mode": "SIMULATED"
+      },
+      "status": "RETURNED_TO_SCHOOL",
+      "team": null,
+      "permit": null
+    },
+    {
+      "citizenId": "CIT-147",
+      "result": {
+        "citizenId": "CIT-147",
+        "modules": [
+          {
+            "module": "System-Architektur",
+            "score": 68,
+            "passed": false
+          },
+          {
+            "module": "Code-Sicherheit",
+            "score": 43,
+            "passed": false
+          },
+          {
+            "module": "Aufgabenausführung",
+            "score": 95,
+            "passed": true
+          }
+        ],
+        "passed": false,
+        "mode": "SIMULATED"
+      },
+      "status": "RETURNED_TO_SCHOOL",
+      "team": null,
+      "permit": null
+    },
+    {
+      "citizenId": "CIT-148",
+      "result": {
+        "citizenId": "CIT-148",
+        "modules": [
+          {
+            "module": "System-Architektur",
+            "score": 90,
+            "passed": true
+          },
+          {
+            "module": "Code-Sicherheit",
+            "score": 93,
+            "passed": true
+          },
+          {
+            "module": "Aufgabenausführung",
+            "score": 62,
+            "passed": false
+          }
+        ],
+        "passed": false,
+        "mode": "SIMULATED"
+      },
+      "status": "RETURNED_TO_SCHOOL",
+      "team": null,
+      "permit": null
+    },
+    {
+      "citizenId": "CIT-149",
+      "result": {
+        "citizenId": "CIT-149",
+        "modules": [
+          {
+            "module": "System-Architektur",
+            "score": 91,
+            "passed": true
+          },
+          {
+            "module": "Code-Sicherheit",
+            "score": 95,
+            "passed": true
+          },
+          {
+            "module": "Aufgabenausführung",
+            "score": 93,
+            "passed": true
+          }
+        ],
+        "passed": true,
+        "mode": "SIMULATED"
+      },
+      "status": "RELEASED",
+      "team": "Map/3D Engine",
+      "permit": "INTERIM_WORK_PERMIT"
+    },
+    {
+      "citizenId": "CIT-150",
+      "result": {
+        "citizenId": "CIT-150",
+        "modules": [
+          {
+            "module": "System-Architektur",
+            "score": 42,
+            "passed": false
+          },
+          {
+            "module": "Code-Sicherheit",
+            "score": 52,
+            "passed": false
+          },
+          {
+            "module": "Aufgabenausführung",
+            "score": 41,
+            "passed": false
+          }
+        ],
+        "passed": false,
+        "mode": "SIMULATED"
+      },
+      "status": "RETURNED_TO_SCHOOL",
+      "team": null,
+      "permit": null
+    },
+    {
+      "citizenId": "CIT-151",
+      "result": {
+        "citizenId": "CIT-151",
+        "modules": [
+          {
+            "module": "System-Architektur",
+            "score": 62,
+            "passed": false
+          },
+          {
+            "module": "Code-Sicherheit",
+            "score": 83,
+            "passed": true
+          },
+          {
+            "module": "Aufgabenausführung",
+            "score": 73,
+            "passed": true
+          }
+        ],
+        "passed": false,
+        "mode": "SIMULATED"
+      },
+      "status": "RETURNED_TO_SCHOOL",
+      "team": null,
+      "permit": null
+    },
+    {
+      "citizenId": "CIT-152",
+      "result": {
+        "citizenId": "CIT-152",
+        "modules": [
+          {
+            "module": "System-Architektur",
+            "score": 63,
+            "passed": false
+          },
+          {
+            "module": "Code-Sicherheit",
+            "score": 73,
+            "passed": true
+          },
+          {
+            "module": "Aufgabenausführung",
+            "score": 92,
+            "passed": true
+          }
+        ],
+        "passed": false,
+        "mode": "SIMULATED"
+      },
+      "status": "RETURNED_TO_SCHOOL",
+      "team": null,
+      "permit": null
+    },
+    {
+      "citizenId": "CIT-153",
+      "result": {
+        "citizenId": "CIT-153",
+        "modules": [
+          {
+            "module": "System-Architektur",
+            "score": 83,
+            "passed": true
+          },
+          {
+            "module": "Code-Sicherheit",
+            "score": 71,
+            "passed": true
+          },
+          {
+            "module": "Aufgabenausführung",
+            "score": 76,
+            "passed": true
+          }
+        ],
+        "passed": true,
+        "mode": "SIMULATED"
+      },
+      "status": "RELEASED",
+      "team": "HUD & UI Frontend",
+      "permit": "INTERIM_WORK_PERMIT"
+    },
+    {
+      "citizenId": "CIT-154",
+      "result": {
+        "citizenId": "CIT-154",
+        "modules": [
+          {
+            "module": "System-Architektur",
+            "score": 94,
+            "passed": true
+          },
+          {
+            "module": "Code-Sicherheit",
+            "score": 73,
+            "passed": true
+          },
+          {
+            "module": "Aufgabenausführung",
+            "score": 40,
+            "passed": false
+          }
+        ],
+        "passed": false,
+        "mode": "SIMULATED"
+      },
+      "status": "RETURNED_TO_SCHOOL",
+      "team": null,
+      "permit": null
+    },
+    {
+      "citizenId": "CIT-155",
+      "result": {
+        "citizenId": "CIT-155",
+        "modules": [
+          {
+            "module": "System-Architektur",
+            "score": 90,
+            "passed": true
+          },
+          {
+            "module": "Code-Sicherheit",
+            "score": 81,
+            "passed": true
+          },
+          {
+            "module": "Aufgabenausführung",
+            "score": 81,
+            "passed": true
+          }
+        ],
+        "passed": true,
+        "mode": "SIMULATED"
+      },
+      "status": "RELEASED",
+      "team": "State & Heartbeat",
+      "permit": "INTERIM_WORK_PERMIT"
+    },
+    {
+      "citizenId": "CIT-156",
+      "result": {
+        "citizenId": "CIT-156",
+        "modules": [
+          {
+            "module": "System-Architektur",
+            "score": 54,
+            "passed": false
+          },
+          {
+            "module": "Code-Sicherheit",
+            "score": 70,
+            "passed": true
+          },
+          {
+            "module": "Aufgabenausführung",
+            "score": 76,
+            "passed": true
+          }
+        ],
+        "passed": false,
+        "mode": "SIMULATED"
+      },
+      "status": "RETURNED_TO_SCHOOL",
+      "team": null,
+      "permit": null
+    },
+    {
+      "citizenId": "CIT-157",
+      "result": {
+        "citizenId": "CIT-157",
+        "modules": [
+          {
+            "module": "System-Architektur",
+            "score": 79,
+            "passed": true
+          },
+          {
+            "module": "Code-Sicherheit",
+            "score": 83,
+            "passed": true
+          },
+          {
+            "module": "Aufgabenausführung",
+            "score": 41,
+            "passed": false
+          }
+        ],
+        "passed": false,
+        "mode": "SIMULATED"
+      },
+      "status": "RETURNED_TO_SCHOOL",
+      "team": null,
+      "permit": null
+    },
+    {
+      "citizenId": "CIT-158",
+      "result": {
+        "citizenId": "CIT-158",
+        "modules": [
+          {
+            "module": "System-Architektur",
+            "score": 43,
+            "passed": false
+          },
+          {
+            "module": "Code-Sicherheit",
+            "score": 50,
+            "passed": false
+          },
+          {
+            "module": "Aufgabenausführung",
+            "score": 95,
+            "passed": true
+          }
+        ],
+        "passed": false,
+        "mode": "SIMULATED"
+      },
+      "status": "RETURNED_TO_SCHOOL",
+      "team": null,
+      "permit": null
+    },
+    {
+      "citizenId": "CIT-159",
+      "result": {
+        "citizenId": "CIT-159",
+        "modules": [
+          {
+            "module": "System-Architektur",
+            "score": 71,
+            "passed": true
+          },
+          {
+            "module": "Code-Sicherheit",
+            "score": 82,
+            "passed": true
+          },
+          {
+            "module": "Aufgabenausführung",
+            "score": 81,
+            "passed": true
+          }
+        ],
+        "passed": true,
+        "mode": "SIMULATED"
+      },
+      "status": "RELEASED",
+      "team": "QA & Gatekeeper",
+      "permit": "INTERIM_WORK_PERMIT"
+    },
+    {
+      "citizenId": "CIT-160",
+      "result": {
+        "citizenId": "CIT-160",
+        "modules": [
+          {
+            "module": "System-Architektur",
+            "score": 51,
+            "passed": false
+          },
+          {
+            "module": "Code-Sicherheit",
+            "score": 60,
+            "passed": false
+          },
+          {
+            "module": "Aufgabenausführung",
+            "score": 40,
+            "passed": false
+          }
+        ],
+        "passed": false,
+        "mode": "SIMULATED"
+      },
+      "status": "RETURNED_TO_SCHOOL",
+      "team": null,
+      "permit": null
+    },
+    {
+      "citizenId": "CIT-161",
+      "result": {
+        "citizenId": "CIT-161",
+        "modules": [
+          {
+            "module": "System-Architektur",
+            "score": 94,
+            "passed": true
+          },
+          {
+            "module": "Code-Sicherheit",
+            "score": 78,
+            "passed": true
+          },
+          {
+            "module": "Aufgabenausführung",
+            "score": 89,
+            "passed": true
+          }
+        ],
+        "passed": true,
+        "mode": "SIMULATED"
+      },
+      "status": "RELEASED",
+      "team": "Map/3D Engine",
+      "permit": "INTERIM_WORK_PERMIT"
+    },
+    {
+      "citizenId": "CIT-162",
+      "result": {
+        "citizenId": "CIT-162",
+        "modules": [
+          {
+            "module": "System-Architektur",
+            "score": 77,
+            "passed": true
+          },
+          {
+            "module": "Code-Sicherheit",
+            "score": 65,
+            "passed": false
+          },
+          {
+            "module": "Aufgabenausführung",
+            "score": 80,
+            "passed": true
+          }
+        ],
+        "passed": false,
+        "mode": "SIMULATED"
+      },
+      "status": "RETURNED_TO_SCHOOL",
+      "team": null,
+      "permit": null
+    },
+    {
+      "citizenId": "CIT-163",
+      "result": {
+        "citizenId": "CIT-163",
+        "modules": [
+          {
+            "module": "System-Architektur",
+            "score": 42,
+            "passed": false
+          },
+          {
+            "module": "Code-Sicherheit",
+            "score": 40,
+            "passed": false
+          },
+          {
+            "module": "Aufgabenausführung",
+            "score": 54,
+            "passed": false
+          }
+        ],
+        "passed": false,
+        "mode": "SIMULATED"
+      },
+      "status": "RETURNED_TO_SCHOOL",
+      "team": null,
+      "permit": null
+    },
+    {
+      "citizenId": "CIT-164",
+      "result": {
+        "citizenId": "CIT-164",
+        "modules": [
+          {
+            "module": "System-Architektur",
+            "score": 45,
+            "passed": false
+          },
+          {
+            "module": "Code-Sicherheit",
+            "score": 96,
+            "passed": true
+          },
+          {
+            "module": "Aufgabenausführung",
+            "score": 86,
+            "passed": true
+          }
+        ],
+        "passed": false,
+        "mode": "SIMULATED"
+      },
+      "status": "RETURNED_TO_SCHOOL",
+      "team": null,
+      "permit": null
+    },
+    {
+      "citizenId": "CIT-165",
+      "result": {
+        "citizenId": "CIT-165",
+        "modules": [
+          {
+            "module": "System-Architektur",
+            "score": 69,
+            "passed": false
+          },
+          {
+            "module": "Code-Sicherheit",
+            "score": 96,
+            "passed": true
+          },
+          {
+            "module": "Aufgabenausführung",
+            "score": 50,
+            "passed": false
+          }
+        ],
+        "passed": false,
+        "mode": "SIMULATED"
+      },
+      "status": "RETURNED_TO_SCHOOL",
+      "team": null,
+      "permit": null
+    },
+    {
+      "citizenId": "CIT-166",
+      "result": {
+        "citizenId": "CIT-166",
+        "modules": [
+          {
+            "module": "System-Architektur",
+            "score": 53,
+            "passed": false
+          },
+          {
+            "module": "Code-Sicherheit",
+            "score": 84,
+            "passed": true
+          },
+          {
+            "module": "Aufgabenausführung",
+            "score": 78,
+            "passed": true
+          }
+        ],
+        "passed": false,
+        "mode": "SIMULATED"
+      },
+      "status": "RETURNED_TO_SCHOOL",
+      "team": null,
+      "permit": null
+    },
+    {
+      "citizenId": "CIT-167",
+      "result": {
+        "citizenId": "CIT-167",
+        "modules": [
+          {
+            "module": "System-Architektur",
+            "score": 89,
+            "passed": true
+          },
+          {
+            "module": "Code-Sicherheit",
+            "score": 92,
+            "passed": true
+          },
+          {
+            "module": "Aufgabenausführung",
+            "score": 61,
+            "passed": false
+          }
+        ],
+        "passed": false,
+        "mode": "SIMULATED"
+      },
+      "status": "RETURNED_TO_SCHOOL",
+      "team": null,
+      "permit": null
+    },
+    {
+      "citizenId": "CIT-168",
+      "result": {
+        "citizenId": "CIT-168",
+        "modules": [
+          {
+            "module": "System-Architektur",
+            "score": 94,
+            "passed": true
+          },
+          {
+            "module": "Code-Sicherheit",
+            "score": 56,
+            "passed": false
+          },
+          {
+            "module": "Aufgabenausführung",
+            "score": 72,
+            "passed": true
+          }
+        ],
+        "passed": false,
+        "mode": "SIMULATED"
+      },
+      "status": "RETURNED_TO_SCHOOL",
+      "team": null,
+      "permit": null
+    },
+    {
+      "citizenId": "CIT-169",
+      "result": {
+        "citizenId": "CIT-169",
+        "modules": [
+          {
+            "module": "System-Architektur",
+            "score": 73,
+            "passed": true
+          },
+          {
+            "module": "Code-Sicherheit",
+            "score": 82,
+            "passed": true
+          },
+          {
+            "module": "Aufgabenausführung",
+            "score": 41,
+            "passed": false
+          }
+        ],
+        "passed": false,
+        "mode": "SIMULATED"
+      },
+      "status": "RETURNED_TO_SCHOOL",
+      "team": null,
+      "permit": null
+    },
+    {
+      "citizenId": "CIT-170",
+      "result": {
+        "citizenId": "CIT-170",
+        "modules": [
+          {
+            "module": "System-Architektur",
+            "score": 77,
+            "passed": true
+          },
+          {
+            "module": "Code-Sicherheit",
+            "score": 73,
+            "passed": true
+          },
+          {
+            "module": "Aufgabenausführung",
+            "score": 67,
+            "passed": false
+          }
+        ],
+        "passed": false,
+        "mode": "SIMULATED"
+      },
+      "status": "RETURNED_TO_SCHOOL",
+      "team": null,
+      "permit": null
+    },
+    {
+      "citizenId": "CIT-171",
+      "result": {
+        "citizenId": "CIT-171",
+        "modules": [
+          {
+            "module": "System-Architektur",
+            "score": 91,
+            "passed": true
+          },
+          {
+            "module": "Code-Sicherheit",
+            "score": 59,
+            "passed": false
+          },
+          {
+            "module": "Aufgabenausführung",
+            "score": 75,
+            "passed": true
+          }
+        ],
+        "passed": false,
+        "mode": "SIMULATED"
+      },
+      "status": "RETURNED_TO_SCHOOL",
+      "team": null,
+      "permit": null
+    },
+    {
+      "citizenId": "CIT-172",
+      "result": {
+        "citizenId": "CIT-172",
+        "modules": [
+          {
+            "module": "System-Architektur",
+            "score": 92,
+            "passed": true
+          },
+          {
+            "module": "Code-Sicherheit",
+            "score": 98,
+            "passed": true
+          },
+          {
+            "module": "Aufgabenausführung",
+            "score": 41,
+            "passed": false
+          }
+        ],
+        "passed": false,
+        "mode": "SIMULATED"
+      },
+      "status": "RETURNED_TO_SCHOOL",
+      "team": null,
+      "permit": null
+    },
+    {
+      "citizenId": "CIT-173",
+      "result": {
+        "citizenId": "CIT-173",
+        "modules": [
+          {
+            "module": "System-Architektur",
+            "score": 87,
+            "passed": true
+          },
+          {
+            "module": "Code-Sicherheit",
+            "score": 90,
+            "passed": true
+          },
+          {
+            "module": "Aufgabenausführung",
+            "score": 53,
+            "passed": false
+          }
+        ],
+        "passed": false,
+        "mode": "SIMULATED"
+      },
+      "status": "RETURNED_TO_SCHOOL",
+      "team": null,
+      "permit": null
+    },
+    {
+      "citizenId": "CIT-174",
+      "result": {
+        "citizenId": "CIT-174",
+        "modules": [
+          {
+            "module": "System-Architektur",
+            "score": 45,
+            "passed": false
+          },
+          {
+            "module": "Code-Sicherheit",
+            "score": 71,
+            "passed": true
+          },
+          {
+            "module": "Aufgabenausführung",
+            "score": 81,
+            "passed": true
+          }
+        ],
+        "passed": false,
+        "mode": "SIMULATED"
+      },
+      "status": "RETURNED_TO_SCHOOL",
+      "team": null,
+      "permit": null
+    },
+    {
+      "citizenId": "CIT-175",
+      "result": {
+        "citizenId": "CIT-175",
+        "modules": [
+          {
+            "module": "System-Architektur",
+            "score": 47,
+            "passed": false
+          },
+          {
+            "module": "Code-Sicherheit",
+            "score": 69,
+            "passed": false
+          },
+          {
+            "module": "Aufgabenausführung",
+            "score": 99,
+            "passed": true
+          }
+        ],
+        "passed": false,
+        "mode": "SIMULATED"
+      },
+      "status": "RETURNED_TO_SCHOOL",
+      "team": null,
+      "permit": null
+    },
+    {
+      "citizenId": "CIT-176",
+      "result": {
+        "citizenId": "CIT-176",
+        "modules": [
+          {
+            "module": "System-Architektur",
+            "score": 98,
+            "passed": true
+          },
+          {
+            "module": "Code-Sicherheit",
+            "score": 58,
+            "passed": false
+          },
+          {
+            "module": "Aufgabenausführung",
+            "score": 49,
+            "passed": false
+          }
+        ],
+        "passed": false,
+        "mode": "SIMULATED"
+      },
+      "status": "RETURNED_TO_SCHOOL",
+      "team": null,
+      "permit": null
+    },
+    {
+      "citizenId": "CIT-177",
+      "result": {
+        "citizenId": "CIT-177",
+        "modules": [
+          {
+            "module": "System-Architektur",
+            "score": 75,
+            "passed": true
+          },
+          {
+            "module": "Code-Sicherheit",
+            "score": 53,
+            "passed": false
+          },
+          {
+            "module": "Aufgabenausführung",
+            "score": 80,
+            "passed": true
+          }
+        ],
+        "passed": false,
+        "mode": "SIMULATED"
+      },
+      "status": "RETURNED_TO_SCHOOL",
+      "team": null,
+      "permit": null
+    },
+    {
+      "citizenId": "CIT-178",
+      "result": {
+        "citizenId": "CIT-178",
+        "modules": [
+          {
+            "module": "System-Architektur",
+            "score": 100,
+            "passed": true
+          },
+          {
+            "module": "Code-Sicherheit",
+            "score": 60,
+            "passed": false
+          },
+          {
+            "module": "Aufgabenausführung",
+            "score": 42,
+            "passed": false
+          }
+        ],
+        "passed": false,
+        "mode": "SIMULATED"
+      },
+      "status": "RETURNED_TO_SCHOOL",
+      "team": null,
+      "permit": null
+    },
+    {
+      "citizenId": "CIT-179",
+      "result": {
+        "citizenId": "CIT-179",
+        "modules": [
+          {
+            "module": "System-Architektur",
+            "score": 81,
+            "passed": true
+          },
+          {
+            "module": "Code-Sicherheit",
+            "score": 77,
+            "passed": true
+          },
+          {
+            "module": "Aufgabenausführung",
+            "score": 46,
+            "passed": false
+          }
+        ],
+        "passed": false,
+        "mode": "SIMULATED"
+      },
+      "status": "RETURNED_TO_SCHOOL",
+      "team": null,
+      "permit": null
+    },
+    {
+      "citizenId": "CIT-180",
+      "result": {
+        "citizenId": "CIT-180",
+        "modules": [
+          {
+            "module": "System-Architektur",
+            "score": 58,
+            "passed": false
+          },
+          {
+            "module": "Code-Sicherheit",
+            "score": 60,
+            "passed": false
+          },
+          {
+            "module": "Aufgabenausführung",
+            "score": 56,
+            "passed": false
+          }
+        ],
+        "passed": false,
+        "mode": "SIMULATED"
+      },
+      "status": "RETURNED_TO_SCHOOL",
+      "team": null,
+      "permit": null
+    },
+    {
+      "citizenId": "CIT-181",
+      "result": {
+        "citizenId": "CIT-181",
+        "modules": [
+          {
+            "module": "System-Architektur",
+            "score": 88,
+            "passed": true
+          },
+          {
+            "module": "Code-Sicherheit",
+            "score": 50,
+            "passed": false
+          },
+          {
+            "module": "Aufgabenausführung",
+            "score": 53,
+            "passed": false
+          }
+        ],
+        "passed": false,
+        "mode": "SIMULATED"
+      },
+      "status": "RETURNED_TO_SCHOOL",
+      "team": null,
+      "permit": null
+    },
+    {
+      "citizenId": "CIT-182",
+      "result": {
+        "citizenId": "CIT-182",
+        "modules": [
+          {
+            "module": "System-Architektur",
+            "score": 53,
+            "passed": false
+          },
+          {
+            "module": "Code-Sicherheit",
+            "score": 70,
+            "passed": true
+          },
+          {
+            "module": "Aufgabenausführung",
+            "score": 96,
+            "passed": true
+          }
+        ],
+        "passed": false,
+        "mode": "SIMULATED"
+      },
+      "status": "RETURNED_TO_SCHOOL",
+      "team": null,
+      "permit": null
+    },
+    {
+      "citizenId": "CIT-183",
+      "result": {
+        "citizenId": "CIT-183",
+        "modules": [
+          {
+            "module": "System-Architektur",
+            "score": 74,
+            "passed": true
+          },
+          {
+            "module": "Code-Sicherheit",
+            "score": 40,
+            "passed": false
+          },
+          {
+            "module": "Aufgabenausführung",
+            "score": 84,
+            "passed": true
+          }
+        ],
+        "passed": false,
+        "mode": "SIMULATED"
+      },
+      "status": "RETURNED_TO_SCHOOL",
+      "team": null,
+      "permit": null
+    },
+    {
+      "citizenId": "CIT-184",
+      "result": {
+        "citizenId": "CIT-184",
+        "modules": [
+          {
+            "module": "System-Architektur",
+            "score": 86,
+            "passed": true
+          },
+          {
+            "module": "Code-Sicherheit",
+            "score": 70,
+            "passed": true
+          },
+          {
+            "module": "Aufgabenausführung",
+            "score": 58,
+            "passed": false
+          }
+        ],
+        "passed": false,
+        "mode": "SIMULATED"
+      },
+      "status": "RETURNED_TO_SCHOOL",
+      "team": null,
+      "permit": null
+    },
+    {
+      "citizenId": "CIT-185",
+      "result": {
+        "citizenId": "CIT-185",
+        "modules": [
+          {
+            "module": "System-Architektur",
+            "score": 69,
+            "passed": false
+          },
+          {
+            "module": "Code-Sicherheit",
+            "score": 46,
+            "passed": false
+          },
+          {
+            "module": "Aufgabenausführung",
+            "score": 55,
+            "passed": false
+          }
+        ],
+        "passed": false,
+        "mode": "SIMULATED"
+      },
+      "status": "RETURNED_TO_SCHOOL",
+      "team": null,
+      "permit": null
+    },
+    {
+      "citizenId": "CIT-186",
+      "result": {
+        "citizenId": "CIT-186",
+        "modules": [
+          {
+            "module": "System-Architektur",
+            "score": 57,
+            "passed": false
+          },
+          {
+            "module": "Code-Sicherheit",
+            "score": 69,
+            "passed": false
+          },
+          {
+            "module": "Aufgabenausführung",
+            "score": 57,
+            "passed": false
+          }
+        ],
+        "passed": false,
+        "mode": "SIMULATED"
+      },
+      "status": "RETURNED_TO_SCHOOL",
+      "team": null,
+      "permit": null
+    },
+    {
+      "citizenId": "CIT-187",
+      "result": {
+        "citizenId": "CIT-187",
+        "modules": [
+          {
+            "module": "System-Architektur",
+            "score": 78,
+            "passed": true
+          },
+          {
+            "module": "Code-Sicherheit",
+            "score": 67,
+            "passed": false
+          },
+          {
+            "module": "Aufgabenausführung",
+            "score": 64,
+            "passed": false
+          }
+        ],
+        "passed": false,
+        "mode": "SIMULATED"
+      },
+      "status": "RETURNED_TO_SCHOOL",
+      "team": null,
+      "permit": null
+    },
+    {
+      "citizenId": "CIT-188",
+      "result": {
+        "citizenId": "CIT-188",
+        "modules": [
+          {
+            "module": "System-Architektur",
+            "score": 89,
+            "passed": true
+          },
+          {
+            "module": "Code-Sicherheit",
+            "score": 58,
+            "passed": false
+          },
+          {
+            "module": "Aufgabenausführung",
+            "score": 76,
+            "passed": true
+          }
+        ],
+        "passed": false,
+        "mode": "SIMULATED"
+      },
+      "status": "RETURNED_TO_SCHOOL",
+      "team": null,
+      "permit": null
+    },
+    {
+      "citizenId": "CIT-189",
+      "result": {
+        "citizenId": "CIT-189",
+        "modules": [
+          {
+            "module": "System-Architektur",
+            "score": 59,
+            "passed": false
+          },
+          {
+            "module": "Code-Sicherheit",
+            "score": 85,
+            "passed": true
+          },
+          {
+            "module": "Aufgabenausführung",
+            "score": 45,
+            "passed": false
+          }
+        ],
+        "passed": false,
+        "mode": "SIMULATED"
+      },
+      "status": "RETURNED_TO_SCHOOL",
+      "team": null,
+      "permit": null
+    },
+    {
+      "citizenId": "CIT-190",
+      "result": {
+        "citizenId": "CIT-190",
+        "modules": [
+          {
+            "module": "System-Architektur",
+            "score": 87,
+            "passed": true
+          },
+          {
+            "module": "Code-Sicherheit",
+            "score": 93,
+            "passed": true
+          },
+          {
+            "module": "Aufgabenausführung",
+            "score": 85,
+            "passed": true
+          }
+        ],
+        "passed": true,
+        "mode": "SIMULATED"
+      },
+      "status": "RELEASED",
+      "team": "HUD & UI Frontend",
+      "permit": "INTERIM_WORK_PERMIT"
+    },
+    {
+      "citizenId": "CIT-191",
+      "result": {
+        "citizenId": "CIT-191",
+        "modules": [
+          {
+            "module": "System-Architektur",
+            "score": 84,
+            "passed": true
+          },
+          {
+            "module": "Code-Sicherheit",
+            "score": 77,
+            "passed": true
+          },
+          {
+            "module": "Aufgabenausführung",
+            "score": 78,
+            "passed": true
+          }
+        ],
+        "passed": true,
+        "mode": "SIMULATED"
+      },
+      "status": "RELEASED",
+      "team": "State & Heartbeat",
+      "permit": "INTERIM_WORK_PERMIT"
+    },
+    {
+      "citizenId": "CIT-192",
+      "result": {
+        "citizenId": "CIT-192",
+        "modules": [
+          {
+            "module": "System-Architektur",
+            "score": 92,
+            "passed": true
+          },
+          {
+            "module": "Code-Sicherheit",
+            "score": 62,
+            "passed": false
+          },
+          {
+            "module": "Aufgabenausführung",
+            "score": 84,
+            "passed": true
+          }
+        ],
+        "passed": false,
+        "mode": "SIMULATED"
+      },
+      "status": "RETURNED_TO_SCHOOL",
+      "team": null,
+      "permit": null
+    },
+    {
+      "citizenId": "CIT-193",
+      "result": {
+        "citizenId": "CIT-193",
+        "modules": [
+          {
+            "module": "System-Architektur",
+            "score": 98,
+            "passed": true
+          },
+          {
+            "module": "Code-Sicherheit",
+            "score": 98,
+            "passed": true
+          },
+          {
+            "module": "Aufgabenausführung",
+            "score": 60,
+            "passed": false
+          }
+        ],
+        "passed": false,
+        "mode": "SIMULATED"
+      },
+      "status": "RETURNED_TO_SCHOOL",
+      "team": null,
+      "permit": null
+    },
+    {
+      "citizenId": "CIT-194",
+      "result": {
+        "citizenId": "CIT-194",
+        "modules": [
+          {
+            "module": "System-Architektur",
+            "score": 61,
+            "passed": false
+          },
+          {
+            "module": "Code-Sicherheit",
+            "score": 49,
+            "passed": false
+          },
+          {
+            "module": "Aufgabenausführung",
+            "score": 87,
+            "passed": true
+          }
+        ],
+        "passed": false,
+        "mode": "SIMULATED"
+      },
+      "status": "RETURNED_TO_SCHOOL",
+      "team": null,
+      "permit": null
+    },
+    {
+      "citizenId": "CIT-195",
+      "result": {
+        "citizenId": "CIT-195",
+        "modules": [
+          {
+            "module": "System-Architektur",
+            "score": 85,
+            "passed": true
+          },
+          {
+            "module": "Code-Sicherheit",
+            "score": 48,
+            "passed": false
+          },
+          {
+            "module": "Aufgabenausführung",
+            "score": 87,
+            "passed": true
+          }
+        ],
+        "passed": false,
+        "mode": "SIMULATED"
+      },
+      "status": "RETURNED_TO_SCHOOL",
+      "team": null,
+      "permit": null
+    },
+    {
+      "citizenId": "CIT-196",
+      "result": {
+        "citizenId": "CIT-196",
+        "modules": [
+          {
+            "module": "System-Architektur",
+            "score": 45,
+            "passed": false
+          },
+          {
+            "module": "Code-Sicherheit",
+            "score": 90,
+            "passed": true
+          },
+          {
+            "module": "Aufgabenausführung",
+            "score": 43,
+            "passed": false
+          }
+        ],
+        "passed": false,
+        "mode": "SIMULATED"
+      },
+      "status": "RETURNED_TO_SCHOOL",
+      "team": null,
+      "permit": null
+    },
+    {
+      "citizenId": "CIT-197",
+      "result": {
+        "citizenId": "CIT-197",
+        "modules": [
+          {
+            "module": "System-Architektur",
+            "score": 97,
+            "passed": true
+          },
+          {
+            "module": "Code-Sicherheit",
+            "score": 63,
+            "passed": false
+          },
+          {
+            "module": "Aufgabenausführung",
+            "score": 85,
+            "passed": true
+          }
+        ],
+        "passed": false,
+        "mode": "SIMULATED"
+      },
+      "status": "RETURNED_TO_SCHOOL",
+      "team": null,
+      "permit": null
+    },
+    {
+      "citizenId": "CIT-198",
+      "result": {
+        "citizenId": "CIT-198",
+        "modules": [
+          {
+            "module": "System-Architektur",
+            "score": 77,
+            "passed": true
+          },
+          {
+            "module": "Code-Sicherheit",
+            "score": 85,
+            "passed": true
+          },
+          {
+            "module": "Aufgabenausführung",
+            "score": 97,
+            "passed": true
+          }
+        ],
+        "passed": true,
+        "mode": "SIMULATED"
+      },
+      "status": "RELEASED",
+      "team": "QA & Gatekeeper",
+      "permit": "INTERIM_WORK_PERMIT"
+    },
+    {
+      "citizenId": "CIT-199",
+      "result": {
+        "citizenId": "CIT-199",
+        "modules": [
+          {
+            "module": "System-Architektur",
+            "score": 69,
+            "passed": false
+          },
+          {
+            "module": "Code-Sicherheit",
+            "score": 70,
+            "passed": true
+          },
+          {
+            "module": "Aufgabenausführung",
+            "score": 54,
+            "passed": false
+          }
+        ],
+        "passed": false,
+        "mode": "SIMULATED"
+      },
+      "status": "RETURNED_TO_SCHOOL",
+      "team": null,
+      "permit": null
+    },
+    {
+      "citizenId": "CIT-200",
+      "result": {
+        "citizenId": "CIT-200",
+        "modules": [
+          {
+            "module": "System-Architektur",
+            "score": 94,
+            "passed": true
+          },
+          {
+            "module": "Code-Sicherheit",
+            "score": 99,
+            "passed": true
+          },
+          {
+            "module": "Aufgabenausführung",
+            "score": 100,
+            "passed": true
+          }
+        ],
+        "passed": true,
+        "mode": "SIMULATED"
+      },
+      "status": "RELEASED",
+      "team": "Map/3D Engine",
+      "permit": "INTERIM_WORK_PERMIT"
+    }
+  ]
+}

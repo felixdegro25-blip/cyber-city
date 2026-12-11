@@ -1,0 +1,14 @@
+{
+  "version": 5,
+  "source": "Felix-selected modules and tasks (parallel batch)",
+  "tasks": [
+    {"id":"MKT-01","title":"Marktplatz engine: trade routes and D1 to D9 transfer","phase":"OPS","category":"DISTRICT","source":"POKE","priority":"NORMAL","dependsOn":[],"note":"Target squad: T4. Model and ledger only, transfers must keep the ledger invariant."},
+    {"id":"WDG-01","title":"Infrastructure watchdog: server load, database and API health monitoring","phase":"OPS","category":"HEARTBEAT","source":"POKE","priority":"HIGH","dependsOn":[],"note":"Target squad: T1, peer review by T5. Read-only sensors first, feeds monitor/error_monitor.ts."},
+    {"id":"NWS-01","title":"News-feed generator: city headlines for the !news command","phase":"OPS","category":"FRONTEND_UI","source":"POKE","priority":"NORMAL","dependsOn":[],"note":"Target squad: T6, peer review by T3. Generated from ledger and board events only."},
+    {"id":"SEC-01","title":"Security audit module: deep-dive audit of citizen statuses and WRK logs","phase":"OPS","category":"CYBER_DEFENSE","source":"POKE","priority":"HIGH","dependsOn":["CYB-01"],"note":"Target squad: T3, peer review by T6. Read-only audit, no writes to citizen state."},
+    {"id":"ACA-01","title":"Academy recertification: 96-tick routine for expiring licenses","phase":"OPS","category":"AUDIT","source":"POKE","priority":"HIGH","dependsOn":[],"note":"Target squad: T5, peer review by T2. Uses dueForRecert in city/academy_exam.ts."},
+    {"id":"ELC-01","title":"District elections D7 to D9: seat allocation and mandates","phase":"OPS","category":"DISTRICT","source":"PARLIAMENT","priority":"NORMAL","dependsOn":[],"note":"Target squad: T3, peer review by T4. Seat and mandate ledger only."},
+    {"id":"GBL-01","title":"Gesetzblatt update: GBl statutes for Tier-0 veto rules","phase":"OPS","category":"TRIBUNAL_LEGAL","source":"APEX00","priority":"HIGH","dependsOn":[],"note":"APEX-00 review required. Tier-0 veto rules are constitutional and cannot be closed by agents."},
+    {"id":"FIN-01","title":"Finance rebalancing: budget allocation between sectors","phase":"OPS","category":"BUDGET","source":"POKE","priority":"NORMAL","dependsOn":[],"note":"Target squad: T2, peer review by T4. Must keep the ledger invariant."}
+  ]
+}

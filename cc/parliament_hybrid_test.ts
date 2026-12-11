@@ -6,14 +6,14 @@ const s = await runHybridSession(cfg);
 const failures: string[] = [];
 const check = (ok: boolean, msg: string) => { if (!ok) failures.push(msg); };
 
-check(s.agenda.invitedDelegates === 38, "invited != 38");
+check(s.agenda.invitedDelegates === 41, "invited != 41");
 check(s.agenda.topics.length === MOTIONS_DE.length, "topic count");
 check(s.closing.results.length === MOTIONS_DE.length, "vote count");
 for (const r of s.closing.results) {
   check(r.ja + r.nein + r.enth === Object.keys(r.votes).length, "tally mismatch " + r.motionId);
   check((r.outcome === "ANGENOMMEN") === (r.ja > r.nein), "outcome rule " + r.motionId);
 }
-check(/^[0-9]+ von 38$/.test(s.closing.attendance), "attendance format");
+check(/^[0-9]+ von 41$/.test(s.closing.attendance), "attendance format");
 check(s.closing.topicBullets.length === MOTIONS_DE.length, "bullets");
 check(s.dispatches.length > 0 && s.dispatches.every((d) => d.text.length > 0), "dispatches");
 check(s.closing.redeprotokoll.length > 0, "transcript");

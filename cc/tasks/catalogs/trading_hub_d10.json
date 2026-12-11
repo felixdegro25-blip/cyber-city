@@ -1,0 +1,11 @@
+{
+  "version": 5,
+  "source": "Felix-approved: D10 Trade Hub, Mercator Academy, 50k paper sandbox (parallel batch)",
+  "tasks": [
+    {"id":"TRD-01","title":"Mercator Academy curriculum: Aktien, Krypto, Risikomanagement tracks with pass mark 75","phase":"OPS","category":"TRADING_MARKET","source":"POKE","priority":"HIGH","dependsOn":[],"note":"Target squad: T4, peer review by T5. Uses city/academy_exam.ts certification with category TRADING_MARKET."},
+    {"id":"TRD-02","title":"Paper-trading ledger: 50,000 EUR sandbox account per team, no overdraft","phase":"OPS","category":"TRADING_MARKET","source":"POKE","priority":"HIGH","dependsOn":["TRD-01"],"note":"Target squad: T1, peer review by T2. trading/paper_ledger.ts. Paper only, no real money."},
+    {"id":"TRD-03","title":"Order book with price-time priority for paper stock and crypto orders","phase":"OPS","category":"TRADING_MARKET","source":"POKE","priority":"NORMAL","dependsOn":["TRD-02"],"note":"Target squad: T2, peer review by T4. trading/order_book.ts. No external feed."},
+    {"id":"TRD-04","title":"Strategy evaluation and backtest harness (moving-average cross, return and drawdown)","phase":"OPS","category":"TRADING_MARKET","source":"POKE","priority":"NORMAL","dependsOn":["TRD-03"],"note":"Target squad: T3, peer review by T6. trading/strategy_eval.ts. Backtests only."},
+    {"id":"TRD-05","title":"Trade Hub D10 district charter and paper-only market rules","phase":"OPS","category":"TRADING_MARKET","source":"POKE","priority":"HIGH","dependsOn":[],"note":"Target squad: T5, peer review by T3. trading/trade_hub.ts. Real-world trading stays disconnected."}
+  ]
+}

@@ -49,10 +49,10 @@ check("queue counts: totals equal item count", Object.values(counts).reduce((a, 
 check("queue counts: empty queue gives empty counts", Object.keys(countByStatus([])).length === 0);
 
 // Static page checks: lightweight, no external deps, pure black and neon palette, and no network calls except the local snapshot.
-const html = readFileSync("/workspace/user/cc/index.html", "utf8");
+const html = ["index.html", "hud/web/style.css", "hud/web/engine_a.js", "hud/web/engine_b.js", "hud/web/app.js"].map((f) => readFileSync("/workspace/user/cc/" + f, "utf8")).join("\n");
 check("page: pure OLED black background", /#000\b|#000000/.test(html));
 check("page: neon red and neon blue are defined", html.indexOf("#FF0000") >= 0 && html.indexOf("#0000FF") >= 0);
-check("page: no external script or stylesheet dependencies", !/<script[^>]+src=|<link[^>]+href=["']https?:/i.test(html));
+check("page: no external script or stylesheet dependencies", !/<(script|link)[^>]+(src|href)=["']https?:/i.test(html));
 check("page: size stays lightweight (under 150 KB)", html.length < 150 * 1024, String(html.length));
 
 console.log("hud: " + pass + " passed, " + fail + " failed");

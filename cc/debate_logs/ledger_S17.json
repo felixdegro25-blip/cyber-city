@@ -1,0 +1,25 @@
+[
+  {
+    "no": "GBl. 022",
+    "motionId": "M-022A",
+    "title": "Apex Supervisor and Morale Core (ASMC): Einrichtung und Dauerbesetzung",
+    "yes": 9,
+    "no_votes": 7,
+    "abstain": 6,
+    "outcome": "ANGENOMMEN",
+    "sessionId": "S17",
+    "note": "Heuristic backend. Ratification pending Felix confirmation of unit name and privacy review (D6)."
+  },
+  {
+    "no": "GBl. 023",
+    "motionId": "M-022B",
+    "title": "Bedarfsanforderung 300 bis 500 Arbeitseinheiten",
+    "yes": 10,
+    "no_votes": 5,
+    "abstain": 7,
+    "outcome": "ANGENOMMEN",
+    "sessionId": "S17",
+    "note": "Heuristic backend. Quota LOCKED at 500 units by Felix (APEX-00) on 2026-12-10 (see quota_M022B_500.json). Costs unverified.",
+    "quota": 500
+  }
+]

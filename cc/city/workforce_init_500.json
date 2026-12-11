@@ -1,0 +1,42 @@
+{
+  "version": 1,
+  "motionId": "M-022B",
+  "gbl": "GBl. 023",
+  "quota": 500,
+  "district": "D9",
+  "office": "Nexus Work & Career AG",
+  "entryTier": "Junior",
+  "tierSalaries": {
+    "Junior": 300,
+    "Mid": 450,
+    "Specialist": 650,
+    "Lead": 900
+  },
+  "trainingTicks": 8,
+  "payIntervalTicks": 4,
+  "employers": [
+    "Mint Dynamics",
+    "RailCore",
+    "Parlamentarix",
+    "Dr. Snail Holding"
+  ],
+  "unitIdFormat": "WRK-{NNNN}, NNNN = 0001 to 0500",
+  "rosterTemplate": {
+    "id": "WRK-0001",
+    "status": "FREE",
+    "tier": "Junior",
+    "certificates": [
+      "Junior"
+    ],
+    "district": "D9",
+    "employer": null,
+    "source": "M-022B quota"
+  },
+  "distribution": {
+    "Mint Dynamics": 125,
+    "RailCore": 125,
+    "Parlamentarix": 125,
+    "Dr. Snail Holding": 125
+  },
+  "note": "Equal split of 125 per employer CONFIRMED by Felix (APEX-00). Roster in workforce_roster_500.json. Not yet written to live state."
+}

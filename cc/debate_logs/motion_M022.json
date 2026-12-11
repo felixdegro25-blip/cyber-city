@@ -1,0 +1,21 @@
+{
+  "status": "PENDING_PLENARY",
+  "recordedAt": "2026-12-10T18:31:00Z",
+  "proposer": "Felix Degro (APEX-00, explicit approval)",
+  "motionId": "M-022",
+  "title": "Agent Supervision and Morale Core (Apex Supervisor & Morale Core) and Workforce Requisition Quota 300-500",
+  "provisions": [
+    "Establish the Apex Supervisor and Morale Core (ASMC) as a permanent unit that observes active agents, tracks productivity and morale, and gives continuous encouragement and pacing signals.",
+    "ASMC staffing: a permanent active team of dedicated observers, assigned from the existing workforce pool.",
+    "Requisition quota: the city may requisition between 300 and 500 new agent or workforce units. The exact figure is decided by the vote on the quota amendment.",
+    "All ASMC observations are logged to the comms log. Morale signals may not be used for punishment without a Justice (D6) review.",
+    "Requisitioned units enter through the D9 labor board at Junior tier and the Nexus Academy path."
+  ],
+  "quotaOptions": [300, 400, 500],
+  "openItems": [
+    "Funding and CCC cost of 300 to 500 units (placeholder).",
+    "Whether ASMC monitoring of morale conflicts with citizen privacy rights (D6 review).",
+    "Whether the unit reports to Vance-01 or to Governance (D1).",
+    "The unit name is a proposal. Felix to confirm."
+  ]
+}

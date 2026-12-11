@@ -561,7 +561,7 @@ export function seedState(nowIso: string): SimState {
 }
 
 // ---- Parliamentary Assembly (Bundestag / Plenum) ----
-// 38 members: 30 delegates (Abgeordnete) in six factions, 5 Discussion Leaders (Gesprächsführer), 3 Protocol Keepers (Schriftführer).
+// 41 members: 30 delegates (Abgeordnete) in six factions, 5 Discussion Leaders (Gesprächsführer), 3 Protocol Keepers (Schriftführer), plus 3 district chairs (Vorstände) for D7, D8, D9 (DECREE APEX00_002, ratified).
 // Session state machine: INTRODUCTIONS -> PROPOSAL -> DEBATE -> VOTING -> RATIFIED.
 // Only delegates vote. A motion passes when YES exceeds NO. Passed motions become statutes in the registry (Gesetzesblatt).
 // Pure functions, like the rest of this file. index.html carries a vanilla JS port with the same names (parl prefix).
@@ -636,6 +636,13 @@ export const PARL_FACTION_JURISDICTION: Record<Faction, string> = {
   Recon: "external reconnaissance and API bridges",
 };
 
+// Permanent district chairs (Vorstände). Rule: every new district receives one voting chair seat on creation.
+export const DISTRICT_CHAIRS: { id: string; name: string; district: string }[] = [
+  { id: "vs-07", name: "Kael-07", district: "D7" },
+  { id: "vs-08", name: "Vex-08", district: "D8" },
+  { id: "vs-09", name: "Orion-09", district: "D9" },
+];
+
 export const PARLIAMENT_ROSTER: ParlMember[] = (() => {
   const out: ParlMember[] = [];
   PARL_FACTIONS.forEach((f) => {
@@ -651,6 +658,10 @@ export const PARLIAMENT_ROSTER: ParlMember[] = (() => {
   for (let i = 1; i <= 3; i++) {
     out.push({ id: "sf-0" + i, name: "Protocol Keeper " + i, kind: "SCRIBE", rank: "Schriftführer", faction: null,
       district: "governance", jurisdiction: "transcript, vote record and statute registry" });
+  }
+  for (const c of DISTRICT_CHAIRS) {
+    out.push({ id: c.id, name: c.name, kind: "LEADER", rank: "Vorstand", faction: null,
+      district: c.district, jurisdiction: "district " + c.district + " affairs and seat in the Assembly" });
   }
   return out;
 })();

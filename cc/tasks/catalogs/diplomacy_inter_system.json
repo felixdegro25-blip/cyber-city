@@ -1,0 +1,41 @@
+{
+  "version": 4,
+  "category": "DIPLOMACY_INTER_SYSTEM",
+  "source": "catalog_v4_expansion.json",
+  "tasks": [
+    {
+      "id": "DIP-01",
+      "title": "Inter-system treaty template and ratification workflow",
+      "phase": "OPS",
+      "category": "DIPLOMACY_INTER_SYSTEM",
+      "source": "APEX00",
+      "priority": "HIGH",
+      "dependsOn": [],
+      "note": "APEX-00 review required. Template only, no signing."
+    },
+    {
+      "id": "DIP-02",
+      "title": "Envoy schedule and neutral-ground protocol",
+      "phase": "OPS",
+      "category": "DIPLOMACY_INTER_SYSTEM",
+      "source": "APEX00",
+      "priority": "NORMAL",
+      "dependsOn": [
+        "DIP-01"
+      ],
+      "note": "APEX-00 review required."
+    },
+    {
+      "id": "DIP-03",
+      "title": "Trade-embargo simulation for inter-system disputes",
+      "phase": "OPS",
+      "category": "DIPLOMACY_INTER_SYSTEM",
+      "source": "APEX00",
+      "priority": "NORMAL",
+      "dependsOn": [
+        "DIP-02"
+      ],
+      "note": "APEX-00 review required. Simulation only."
+    }
+  ]
+}

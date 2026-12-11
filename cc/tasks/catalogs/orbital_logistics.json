@@ -1,0 +1,41 @@
+{
+  "version": 4,
+  "category": "ORBITAL_LOGISTICS",
+  "source": "catalog_v4_expansion.json",
+  "tasks": [
+    {
+      "id": "ORB-01",
+      "title": "Comm-satellite relay schedule and link budget model",
+      "phase": "OPS",
+      "category": "ORBITAL_LOGISTICS",
+      "source": "POKE",
+      "priority": "NORMAL",
+      "dependsOn": [],
+      "note": "Target squad: T4, peer review by T2. Model only."
+    },
+    {
+      "id": "ORB-02",
+      "title": "Orbital cargo manifest tracker tied to district supply lines",
+      "phase": "OPS",
+      "category": "ORBITAL_LOGISTICS",
+      "source": "POKE",
+      "priority": "NORMAL",
+      "dependsOn": [
+        "ORB-01"
+      ],
+      "note": "Target squad: T2, peer review by T4."
+    },
+    {
+      "id": "ORB-03",
+      "title": "Launch-window conflict check against the Reallife calendar",
+      "phase": "OPS",
+      "category": "ORBITAL_LOGISTICS",
+      "source": "POKE",
+      "priority": "LOW",
+      "dependsOn": [
+        "ORB-01"
+      ],
+      "note": "Target squad: T5, peer review by T1. Reads calendar, never writes it."
+    }
+  ]
+}

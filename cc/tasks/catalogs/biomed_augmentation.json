@@ -1,0 +1,41 @@
+{
+  "version": 4,
+  "category": "BIOMED_AUGMENTATION",
+  "source": "catalog_v4_expansion.json",
+  "tasks": [
+    {
+      "id": "BIO-01",
+      "title": "Augmentation consent and medical-record schema",
+      "phase": "OPS",
+      "category": "BIOMED_AUGMENTATION",
+      "source": "APEX00",
+      "priority": "HIGH",
+      "dependsOn": [],
+      "note": "APEX-00 review required. Consent must be recorded before any augmentation is modelled."
+    },
+    {
+      "id": "BIO-02",
+      "title": "Augmentation risk register and burnout interaction model",
+      "phase": "OPS",
+      "category": "BIOMED_AUGMENTATION",
+      "source": "APEX00",
+      "priority": "NORMAL",
+      "dependsOn": [
+        "BIO-01"
+      ],
+      "note": "APEX-00 review required. Links to District Vital Grid burnout data."
+    },
+    {
+      "id": "BIO-03",
+      "title": "Post-augmentation recovery and rehab schedule",
+      "phase": "OPS",
+      "category": "BIOMED_AUGMENTATION",
+      "source": "APEX00",
+      "priority": "LOW",
+      "dependsOn": [
+        "BIO-02"
+      ],
+      "note": "APEX-00 review required."
+    }
+  ]
+}

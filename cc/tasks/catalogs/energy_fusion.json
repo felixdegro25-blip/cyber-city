@@ -1,0 +1,41 @@
+{
+  "version": 4,
+  "category": "ENERGY_FUSION",
+  "source": "catalog_v4_expansion.json",
+  "tasks": [
+    {
+      "id": "FUS-01",
+      "title": "Fusion reactor load-following model for the city grid",
+      "phase": "OPS",
+      "category": "ENERGY_FUSION",
+      "source": "POKE",
+      "priority": "NORMAL",
+      "dependsOn": [],
+      "note": "Target squad: T4, peer review by T1. Model only."
+    },
+    {
+      "id": "FUS-02",
+      "title": "Fusion plant maintenance window scheduler",
+      "phase": "OPS",
+      "category": "ENERGY_FUSION",
+      "source": "POKE",
+      "priority": "NORMAL",
+      "dependsOn": [
+        "FUS-01"
+      ],
+      "note": "Target squad: T5, peer review by T2."
+    },
+    {
+      "id": "FUS-03",
+      "title": "Grid fallback plan when fusion output drops below demand",
+      "phase": "OPS",
+      "category": "ENERGY_FUSION",
+      "source": "POKE",
+      "priority": "HIGH",
+      "dependsOn": [
+        "FUS-01"
+      ],
+      "note": "Target squad: T3, peer review by T6. Coordinates with Chaos Simulator drills."
+    }
+  ]
+}

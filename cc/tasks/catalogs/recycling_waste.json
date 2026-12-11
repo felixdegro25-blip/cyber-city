@@ -1,0 +1,41 @@
+{
+  "version": 4,
+  "category": "RECYCLING_WASTE",
+  "source": "catalog_v4_expansion.json",
+  "tasks": [
+    {
+      "id": "REC-01",
+      "title": "District waste-stream map for D1-D9 with collection frequency",
+      "phase": "OPS",
+      "category": "RECYCLING_WASTE",
+      "source": "POKE",
+      "priority": "NORMAL",
+      "dependsOn": [],
+      "note": "Target squad: T2. Routine data task."
+    },
+    {
+      "id": "REC-02",
+      "title": "Recycling-rate KPI tracked per district",
+      "phase": "OPS",
+      "category": "RECYCLING_WASTE",
+      "source": "POKE",
+      "priority": "NORMAL",
+      "dependsOn": [
+        "REC-01"
+      ],
+      "note": "Target squad: T1. Feeds Citizen Pulse Index."
+    },
+    {
+      "id": "REC-03",
+      "title": "Repair-before-discard incentive rules for citizens",
+      "phase": "OPS",
+      "category": "RECYCLING_WASTE",
+      "source": "POKE",
+      "priority": "LOW",
+      "dependsOn": [
+        "REC-02"
+      ],
+      "note": "Target squad: T6. Incentives are proposed, not paid, until Treasury Autopilot reviews."
+    }
+  ]
+}

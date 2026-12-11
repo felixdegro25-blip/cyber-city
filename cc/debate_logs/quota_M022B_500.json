@@ -1,0 +1,16 @@
+{
+  "motionId": "M-022B",
+  "gbl": "GBl. 023",
+  "decision": "QUOTA_MAX_500",
+  "quotaUnits": 500,
+  "quotaRange": [300, 500],
+  "selectedBy": "Felix Degro (APEX-00)",
+  "selectedOn": "2026-12-10",
+  "labor": { "district": "D9", "office": "Nexus Work & Career AG", "entryTier": "Junior", "salaryCCC": 300, "trainingTicks": 8, "payIntervalTicks": 4 },
+  "status": "LOCKED_IN_RECORD. Units not yet instantiated in live state.",
+  "openItems": [
+    "Cost and funding of 500 units not verified (Junior salary 300 CCC each, pay interval 4 ticks, before 12 percent tax).",
+    "Heuristic backend vote: ratification by Felix still required.",
+    "Citizen roster capacity and D9 district registration (LABOR_DISTRICT is a constant, not a full citizen district)."
+  ]
+}

@@ -1,0 +1,41 @@
+{
+  "version": 4,
+  "category": "ARCHITECTURE_CIVIC",
+  "source": "catalog_v4_expansion.json",
+  "tasks": [
+    {
+      "id": "ARC-03",
+      "title": "Civic district master plan: block layout for D1-D9 with transit access",
+      "phase": "OPS",
+      "category": "ARCHITECTURE_CIVIC",
+      "source": "POKE",
+      "priority": "NORMAL",
+      "dependsOn": [],
+      "note": "Target squad: T6, peer review by T3."
+    },
+    {
+      "id": "ARC-04",
+      "title": "Public-square and park placement rules per district population",
+      "phase": "OPS",
+      "category": "ARCHITECTURE_CIVIC",
+      "source": "POKE",
+      "priority": "NORMAL",
+      "dependsOn": [
+        "ARC-03"
+      ],
+      "note": "Target squad: T3, peer review by T6."
+    },
+    {
+      "id": "ARC-05",
+      "title": "Heritage and landmark register for civic buildings",
+      "phase": "OPS",
+      "category": "ARCHITECTURE_CIVIC",
+      "source": "POKE",
+      "priority": "LOW",
+      "dependsOn": [
+        "ARC-03"
+      ],
+      "note": "Target squad: T4, peer review by T5."
+    }
+  ]
+}

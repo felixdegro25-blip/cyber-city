@@ -191,12 +191,14 @@ import { PARLIAMENT_ROSTER, parlCreateSession, parlRunIntroductions, parlTableMo
 import type { ParliamentSession } from "./supervisor.ts";
 const PT = "2026-12-08T22:00:00.000Z";
 function parlIntro(): ParliamentSession { return parlRunIntroductions(parlCreateSession(2, "Test"), PT); }
-check("parliament roster: 38 members, 30 delegates, 5 leaders, 3 scribes", () => {
-  if (PARLIAMENT_ROSTER.length !== 38) fail("total " + PARLIAMENT_ROSTER.length);
+check("parliament roster: 41 members, 30 delegates, 8 leaders (5 + 3 district chairs), 3 scribes", () => {
+  if (PARLIAMENT_ROSTER.length !== 41) fail("total " + PARLIAMENT_ROSTER.length);
   if (PARLIAMENT_ROSTER.filter((m) => m.kind === "DELEGATE").length !== 30) fail("delegates");
-  if (PARLIAMENT_ROSTER.filter((m) => m.kind === "LEADER").length !== 5) fail("leaders");
+  if (PARLIAMENT_ROSTER.filter((m) => m.kind === "LEADER").length !== 8) fail("leaders");
   if (PARLIAMENT_ROSTER.filter((m) => m.kind === "SCRIBE").length !== 3) fail("scribes");
-  if (new Set(PARLIAMENT_ROSTER.map((m) => m.id)).size !== 38) fail("unique ids");
+  if (new Set(PARLIAMENT_ROSTER.map((m) => m.id)).size !== 41) fail("unique ids");
+  const chairs = PARLIAMENT_ROSTER.filter((m) => m.rank === "Vorstand").map((m) => m.district).sort().join(",");
+  if (chairs !== "D7,D8,D9") fail("district chairs " + chairs);
 });
 check("parliament session state machine is strict", () => {
   if (parlCanTransition("INTRODUCTIONS", "VOTING")) fail("skip allowed");
@@ -204,10 +206,10 @@ check("parliament session state machine is strict", () => {
   try { parlTableMotion(parlCreateSession(1, "Test"), PARL_DEMO_MOTIONS[0], PT); } catch { threw = true; }
   if (!threw) fail("motion before PROPOSAL must throw");
 });
-check("constituent session: all 38 introduce, state PROPOSAL", () => {
+check("constituent session: all 41 introduce, state PROPOSAL", () => {
   const s = parlSeed(PT);
   if (s.number !== 0 || s.state !== "PROPOSAL") fail("state " + s.state);
-  if (s.transcript.filter((e) => e.kind === "INTRO").length !== 38) fail("38 introductions");
+  if (s.transcript.filter((e) => e.kind === "INTRO").length !== 41) fail("41 introductions");
 });
 check("full cycle: motion, debate, vote, ratified statute", () => {
   let s = parlStep(parlSeed(PT), PT);

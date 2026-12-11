@@ -1,0 +1,41 @@
+{
+  "version": 4,
+  "category": "BLACK_MARKET",
+  "source": "catalog_v4_expansion.json",
+  "tasks": [
+    {
+      "id": "BMK-01",
+      "title": "Underground D8 economy map: fenced demand and supply model (simulation)",
+      "phase": "OPS",
+      "category": "BLACK_MARKET",
+      "source": "APEX00",
+      "priority": "NORMAL",
+      "dependsOn": [],
+      "note": "APEX-00 review required. Simulation only, no real-world effects."
+    },
+    {
+      "id": "BMK-02",
+      "title": "Contraband detection rules for D8 inspection drills",
+      "phase": "OPS",
+      "category": "BLACK_MARKET",
+      "source": "APEX00",
+      "priority": "NORMAL",
+      "dependsOn": [
+        "BMK-01"
+      ],
+      "note": "APEX-00 review required. Drill outputs feed Chaos Simulator only."
+    },
+    {
+      "id": "BMK-03",
+      "title": "Amnesty and reintegration path for D8 participants",
+      "phase": "OPS",
+      "category": "BLACK_MARKET",
+      "source": "APEX00",
+      "priority": "LOW",
+      "dependsOn": [
+        "BMK-02"
+      ],
+      "note": "APEX-00 review required. Policy design, no enforcement."
+    }
+  ]
+}
